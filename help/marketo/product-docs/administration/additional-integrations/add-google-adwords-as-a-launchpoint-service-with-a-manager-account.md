@@ -1,7 +1,7 @@
 ---
 unique-page-id: 7504893
-description: Integrieren mehrerer [!DNL Google AdWords] mit Marketo mithilfe eines Manager-Kontos in LaunchPoint.
-title: Hinzufügen von [!DNL Google AdWords] as a [!DNL Launchpoint] Service mit einem Manager-Konto
+description: Integrieren mehrerer [!DNL Google AdWords] Konten mit Marketo mithilfe eines Manager-Kontos in LaunchPoint.
+title: '[!DNL Google AdWords] als [!DNL Launchpoint] Service mit einem Manager-Konto hinzufügen'
 exl-id: aac106f4-6615-49d5-a561-0dd965c7b0ff
 feature: Administration, Integrations
 TQID: https://experienceleague.adobe.com/fQYFZRLEULbnvJnYh1Yp9ziGIz1KPYwUPSqeo5Et63Y
@@ -20,18 +20,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '313'
 ht-degree: 3%
 ---
-# Hinzufügen von [!DNL Google AdWords] as a [!DNL Launchpoint] Service mit einem Manager-Konto {#add-google-adwords-as-a-launchpoint-service-with-a-manager-account}
+# [!DNL Google AdWords] als [!DNL Launchpoint] Service mit einem Manager-Konto hinzufügen {#add-google-adwords-as-a-launchpoint-service-with-a-manager-account}
 
-Verknüpfen Sie Ihr [!DNL Google AdWords] mit Marketo, um Offline-Konversionsdaten automatisch von Marketo in [!DNL Google AdWords] hochzuladen. In der [!DNL AdWords]-Benutzeroberfläche können Sie dann sehen, welche Klicks zu qualifizierten Leads, Chancen und neuen Kunden (oder zu welchen Umsatzstadien Sie verfolgen möchten) geführt haben, nachdem Sie [benutzerdefinierte Spalten hinzufügen](https://support.google.com/adwords/answer/3073556){target="_blank"} in [!DNL AdWords] hinzugefügt haben. Diese Informationen werden nicht in der Marketo-Benutzeroberfläche angezeigt.
+Verknüpfen Sie Ihr [!DNL Google AdWords]-Konto mit Marketo, um Offline-Konversionsdaten automatisch von Marketo in [!DNL Google AdWords] hochzuladen. Anschließend können Sie in der Benutzeroberfläche von [!DNL AdWords] sehen, welche Klicks zu qualifizierten Leads, Opportunities und neuen Kunden geführt haben (oder welche Umsatzphasen Sie verfolgen möchten), nachdem Sie [benutzerdefinierte Spalten hinzugefügt haben](https://support.google.com/adwords/answer/3073556){target="_blank"} in [!DNL AdWords]. Diese Informationen werden nicht in der Marketo-Benutzeroberfläche angezeigt.
 
-Wenn Sie über mehrere [!DNL Google Adwords]-Konten verfügen, können Sie diese mit einer [[!DNL Google AdWords Manager Account]](https://www.google.com/adwords/manager-accounts/){target="_blank"} (früher als [!DNL My Client Center] bezeichnet) in Marketo integrieren.
+Wenn Sie über mehrere [!DNL Google Adwords] Konten verfügen, können Sie ein [[!DNL Google AdWords Manager Account]](https://www.google.com/adwords/manager-accounts/){target="_blank"} (früher als [!DNL My Client Center] bezeichnet) verwenden, um sie in Marketo zu integrieren.
 
-Erfahren Sie mehr über die Offline-Konversions-Importfunktion von [&#128279;](https://support.google.com/adwords/answer/2998031?hl=en){target="_blank"}.
+Erfahren Sie mehr über die Offline-Konversions-Importfunktion von [Google](https://support.google.com/adwords/answer/2998031?hl=en){target="_blank"}.
 
 >[!AVAILABILITY]
 >
@@ -43,25 +43,23 @@ Erfahren Sie mehr über die Offline-Konversions-Importfunktion von [&#128279;](h
 
 >[!NOTE]
 >
->Sie können auch ein [Standalone-Konto [!DNL Google AdWords]  als  [!DNL Launchpoint] -Service &#x200B;](/help/marketo/product-docs/administration/additional-integrations/add-google-adwords-as-a-launchpoint-service.md){target="_blank"}.
+>Sie können auch ein [eigenständiges [!DNL Google AdWords] Konto als  [!DNL Launchpoint] Dienst](/help/marketo/product-docs/administration/additional-integrations/add-google-adwords-as-a-launchpoint-service.md){target="_blank"} integrieren.
 
-1. Klicken Sie in „Mein Marketo&quot; auf **[!UICONTROL Admin]**.
+1. Klicken Sie in „Meine Marketo&quot; auf **[!UICONTROL Admin]**.
+
+1. **[!UICONTROL LaunchPoint]** auswählen.
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-1.png)
 
-1. Wählen Sie **[!UICONTROL LaunchPoint]** aus.
+1. Klicken Sie auf die Dropdown-Liste **[!UICONTROL Neu]** und wählen Sie **[!UICONTROL Neuer Service]**.
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-2.png)
 
-1. Klicken Sie auf **[!UICONTROL Neu]** und wählen Sie **[!UICONTROL Neuer Service]**.
-
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-3.png)
-
-1. Geben Sie einen **[!UICONTROL Anzeigenamen]** ein und wählen Sie **[!UICONTROL Google AdWords]**.
+1. Geben Sie einen **[!UICONTROL Anzeigenamen]** ein und wählen Sie **[!UICONTROL Google AdWords]** aus.
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-4.png)
 
-1. Wählen Sie **[!UICONTROL Marketo autorisieren]** aus.
+1. Wählen Sie **[!UICONTROL Marketo autorisieren]**.
 
    >[!NOTE]
    >
@@ -69,34 +67,34 @@ Erfahren Sie mehr über die Offline-Konversions-Importfunktion von [&#128279;](h
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-5.png)
 
-1. Wählen Sie Ihr Konto aus, das mit **[!DNL Google AdWords]** verknüpft ist.
+1. Konto auswählen, das mit **[!DNL Google AdWords]** verknüpft ist.
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-6.png)
 
-1. Klicken Sie **[!UICONTROL Akzeptieren]**.
+1. Klicken Sie auf **[!UICONTROL Akzeptieren]**.
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-7.png)
 
-1. Der Status wird als **[!UICONTROL Erfolg]** angezeigt. Klicken Sie auf **[!UICONTROL Weiter]**.
+1. Status wird als **[!UICONTROL Erfolg]** angezeigt. Klicken Sie auf **[!UICONTROL Weiter]**.
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-8.png)
 
-1. Laden Sie Ihre Offline-Konversionen von Marketo in [!DNL Google AdWords] **[!UICONTROL wöchentlich]** oder **[!UICONTROL täglich]** hoch.
+1. Laden Sie Ihre Offline-Konversionen von Marketo in [!DNL Google AdWords] **[!UICONTROL Wöchentlich]** oder **[!UICONTROL Täglich]** hoch.
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-9.png)
 
-1. Attributkonvertierung in „Erster **[!UICONTROL &quot;]** &quot;**[!UICONTROL letzten]**&quot;.
+1. Attributkonvertierung zum **[!UICONTROL ersten Klick]** oder **[!UICONTROL letzten Klick]**.
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-10.png)
 
    | Typ | Definition |
    |---|---|
-   | [!UICONTROL Erster Klick] | Offline-Konversionen werden der ersten [!DNL AdWords]-Anzeige zugeordnet, auf die eine Person in den letzten 90 Tagen geklickt hat |
-   | [!UICONTROL Letzter Klick] | Offline-Konversionen werden der letzten [!DNL AdWords] zugeordnet, auf die eine Person geklickt hat |
+   | [!UICONTROL Erster Klick] | Offline-Konversionen werden der ersten [!DNL AdWords] Anzeige zugeordnet, auf die eine Person in den letzten 90 Tagen geklickt hat |
+   | [!UICONTROL Letzter Klick] | Offline-Konversionen werden der letzten [!DNL AdWords] Anzeige zugeordnet, auf die eine Person geklickt hat |
 
    >[!NOTE]
    >
-   >[Automatisches Tagging](https://support.google.com/adwords/answer/1752125?hl=en){target="_blank"} muss ausgewählt sein, damit diese Funktion funktioniert. Sie muss in [!DNL AdWords] aktiviert werden.
+   >[Automatisches Tagging](https://support.google.com/adwords/answer/1752125?hl=en){target="_blank"} muss ausgewählt sein, damit diese Funktion funktioniert. Muss in [!DNL AdWords] aktiviert werden.
 
 1. Klicken Sie auf **[!UICONTROL Weiter]**.
 
@@ -106,4 +104,4 @@ Erfahren Sie mehr über die Offline-Konversions-Importfunktion von [&#128279;](h
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-12.png)
 
-   Im entsprechenden Artikel unten finden Sie Informationen zum Zuordnen [!DNL AdWords] Offline-Konversionen in Ihrem Umsatzmodell.
+   Im entsprechenden Artikel unten finden Sie Informationen zum Zuordnen von [!DNL AdWords] Offline-Konversionen in Ihrem Umsatzmodell.
