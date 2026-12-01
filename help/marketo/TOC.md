@@ -4,7 +4,7 @@ user-guide-title: Marketo-Handbuch
 user-guide-description: Marketo-Produktdokumentation
 feature-set: Marketo Engage
 nudge: toc-retry
-source-git-commit: a30f1b345b1f1df875e6bb1b9a4624de050747d8
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
 source-wordcount: '8954'
 ht-degree: 96%
@@ -499,8 +499,8 @@ ht-degree: 96%
       + [Leads untersuchen](product-docs/coworker-for-marketo/skills/investigate-leads.md)
       + [Leads importieren](product-docs/coworker-for-marketo/skills/import-leads.md)
       + [Programme validieren](product-docs/coworker-for-marketo/skills/validate-programs.md)
-      + {hide-from-toc}[Beobachtbarkeit](product-docs/coworker-for-marketo/skills/observability.md)
-    + [MARKETO MCP](https://experienceleague.adobe.com/de/docs/marketo-developer/marketo/mcp-server)
+      + [Beobachtbarkeit](product-docs/coworker-for-marketo/skills/observability.md)
+    + [MARKETO MCP](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/mcp-server)
   + CX Enterprise Coworker Panel {#coworker-panel}
     + {hide-from-toc}[Übersicht](product-docs/coworker-panel/overview.md)
   + CRM-Synchronisierung {#crm-sync}
@@ -753,7 +753,7 @@ ht-degree: 96%
         + [Bearbeiten eines Formulars](product-docs/demand-generation/forms/form-actions/edit-a-form.md)
         + [Einbetten eines Formulars in Ihre Website](product-docs/demand-generation/forms/form-actions/embed-a-form-on-your-website.md)
         + {hide-from-toc}[Ausfüllen eines Social-Media-Formulars in einem Formular aktivieren](product-docs/demand-generation/forms/form-actions/enable-social-form-fill-on-a-form.md)
-        + {hide-from-toc}[Häufig gestellte Fragen zum Ausfüllen von LinkedIn-Social-Media-Formularen](product-docs/demand-generation/forms/form-actions/linkedin-social-form-fill-faqs.md)
+        + Häufig gestellte Fragen zum Ausfüllen von {hide-from-toc}[LinkedIn-Social-Media-Formularen](product-docs/demand-generation/forms/form-actions/linkedin-social-form-fill-faqs.md)
         + [Anzeigen eines benutzerdefinierten HTML-Formulars für bekannte Personen](product-docs/demand-generation/forms/form-actions/show-custom-html-form-for-known-people.md)
         + [Verwenden eines Formulars in einer Lightbox](product-docs/demand-generation/forms/form-actions/use-a-form-in-a-lightbox.md)
       + Formular-Design {#form-design}

@@ -26,9 +26,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 10%
 ---
 # Versionshinweise: November 2026 {#release-notes-nov-26}
@@ -39,7 +39,7 @@ Die Versionshinweise speziell für Adobe Dynamic Chat [finden Sie hier](/help/ma
 
 ## Funktionen aus dem standardmäßigen Veröffentlichungszyklus {#standard-release-cycle-features}
 
-Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszyklus und werden ab dem 6. **2026 veröffentlicht** wobei die verbleibenden Funktionen in den folgenden Wochen schrittweise eingeführt werden. Funktionen und Veröffentlichungstermine können sich ändern. Überprüfen Sie neben jeder Funktion ihren Status.
+Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszyklus und werden ab dem **6. November 2026** veröffentlicht. Die verbleibenden Funktionen werden in den folgenden Wochen schrittweise bereitgestellt. Funktionen und Veröffentlichungstermine können sich ändern. Überprüfen Sie neben jeder Funktion ihren Status.
 
 <table style="table-layout:auto">
  <tbody>
@@ -49,7 +49,7 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
    <th style="width:25%">Dokumentation</th>
   </tr>
   <tr>
-   <td><strong>E-Mail-Tracking auf Personenebene</strong>: Mit Überschreibungen der E-Mail-Tracking-Funktion auf Personenebene können Sie das E-Mail-, Öffnungs- und Klick-Tracking für eine einzelne Person steuern und so Einverständnis- und Datenschutzanforderungen unterstützen.</td>
+   <td><strong>E-Mail-Tracking auf Personenebene</strong>: Mit Überschreibungen der E-Mail-Tracking-Funktion auf Personenebene können Sie das E-Mail-Öffnungs- und Klick-Tracking für eine einzelne Person steuern und so Einverständnis- und Datenschutzanforderungen unterstützen.</td>
    <td>Freigegeben</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">E-Mail-Tracking auf Personenebene</a></td>
   </tr>
@@ -59,7 +59,17 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
    <td> </td>
   </tr>
   <tr>
-   <td><strong>Kampagnenkompetenz planen</strong>: CX Enterprise Coworker für Marketo Engage kann jetzt eine Kampagnenbeschreibung in ein vollständiges Dokument zur Einrichtung von Marketo Engage-Programmen umwandeln. Das Dokument enthält die Ordnerstruktur, intelligente Kampagnen, E-Mail-Konfigurationen, Token und eine QS-Checkliste. Dies hilft Teams, Kampagnen schneller zu starten und die Programmeinrichtung zu standardisieren. Die Qualifikation kann über Markdown konfiguriert werden.</td>
+   <td><strong>Beobachtungsfähigkeiten</strong>: Stellen Sie Fragen in einfacher Sprache, um die Aktivitäten in Ihrer Marketo Engage-Umgebung zu verstehen (z. B., was das Feld einer Person geändert hat, warum eine Kampagne gehandelt hat oder nicht, usw.).</td>
+   <td>Freigegeben</td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Beobachtbarkeit</a></td>
+  </tr>
+  <tr>
+   <td> </td>
+   <td> </td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><strong>Kampagnen-Kenntnisse planen</strong>: CX Enterprise Coworker für Marketo Engage kann jetzt eine Kampagnenbeschreibung in ein vollständiges Dokument zur Einrichtung von Marketo Engage-Programmen umwandeln. Das Dokument enthält die Ordnerstruktur, intelligente Kampagnen, E-Mail-Konfigurationen, Token und eine QS-Checkliste. Dies hilft Teams, Kampagnen schneller zu starten und die Programmeinrichtung zu standardisieren. Die Qualifikation kann über Markdown konfiguriert werden.</td>
    <td>Freigegeben</td>
    <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/plan-campaigns.md" target="_blank">Kampagnen planen</a></td>
   </tr>
@@ -69,7 +79,7 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
    <td> </td>
   </tr>
   <tr>
-   <td><strong>Aufrufbare Agenten</strong>: Erstellen Sie KI-Agenten, die als Flussschritt in Ihren Smart-Kampagnen ausgeführt werden und auf der Grundlage von Anweisungen, die Sie in einfacher Sprache schreiben, auf einen Lead-Datensatz reagieren. Beispielsweise kann ein Agent die Daten eines Leads normalisieren oder Bots als wahrscheinlich kennzeichnen und dann das Ergebnis zurück in die Felder auf dem Lead schreiben. Dadurch wird eine auf dem Urteilsvermögen basierende Lead-Verarbeitung ohne benutzerdefinierten Code in Ihre Kampagnen integriert.</td>
+   <td><strong>Aufrufbare Agenten</strong>: Erstellen Sie KI-Agenten, die in Ihren Smart-Kampagnen als Flussschritt ausgeführt werden und basierend auf Anweisungen, die Sie in einfacher Sprache schreiben, auf einen Lead-Datensatz reagieren. Beispielsweise kann ein Agent die Daten eines Leads normalisieren oder Bots als wahrscheinlich kennzeichnen und dann das Ergebnis zurück in die Felder auf dem Lead schreiben. Dadurch wird eine auf dem Urteilsvermögen basierende Lead-Verarbeitung ohne benutzerdefinierten Code in Ihre Kampagnen integriert.</td>
    <td>Freigegeben</td>
    <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/callable-agents.md" target="_blank">Aufrufbare Agenten</a></td>
   </tr>
@@ -79,7 +89,7 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
    <td> </td>
   </tr>
   <tr>
-   <td><strong>In dieses Programm/diesen Ordner klonen</strong>: Klonvorgänge in Marketo Engage bieten jetzt durchgängig die Option „Dieser Ordner“ oder „Dieses Programm“ als erste Option bei der Auswahl des Ziels des geklonten Assets. Bei Auswahl dieser Option wird das Asset in das übergeordnete Programm oder den Ordner des aktuellen Assets geklont.</td>
+   <td><strong>In dieses Programm/diesen Ordner klonen</strong>: Bei Klonvorgängen in Marketo Engage wird jetzt durchgängig die Option „Dieser Ordner“ oder „Dieses Programm“ als erste Option bei der Auswahl des Ziels des geklonten Assets angezeigt. Bei Auswahl dieser Option wird das Asset in das übergeordnete Programm oder den Ordner des aktuellen Assets geklont.</td>
    <td>Freigegeben</td>
    <td>Nicht zutreffend</td>
   </tr>
@@ -90,7 +100,7 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
   </tr>
   <tr>
    <tr>
-   <td><strong>Sofortiger Warnhinweis bei CRM-Synchronisierung</strong>: Durch Aktivieren oder Deaktivieren der nativen CRM-Synchronisierung für eine Umgebung erhalten Benutzerinnen und Trigger, die sich für den CRM-Benachrichtigungskanal angemeldet haben, jetzt eine Benachrichtigung.</td>
+   <td><strong>Sofortiger Warnhinweis bei CRM-Synchronisierung</strong>: Durch Aktivieren oder Deaktivieren der nativen CRM-Synchronisierung für eine Umgebung wird jetzt eine Benachrichtigung an Benutzende Trigger, die den CRM-Benachrichtigungskanal abonniert haben.</td>
    <td>Freigegeben</td>
    <td>Nicht zutreffend</td>
   </tr>
@@ -101,10 +111,10 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
 
 ## Ankündigungen {#announcements}
 
-* **Einstellung der klassischen Benutzeroberfläche**: Die Benutzeroberfläche von Marketo Engage hat jetzt ein aktualisiertes Aussehen, einschließlich aktualisierter Menüs, Symbole und Layouts, um ein saubereres, moderneres Erlebnis zu bieten. Es handelt sich lediglich um eine visuelle Aktualisierung. Vorhandene Funktionen oder Workflows werden nicht geändert. Sie können derzeit über ein Dropdown-Menü zwischen der klassischen und der aktualisierten Benutzeroberfläche wechseln, aber die klassische Benutzeroberfläche wird bis Ende der Version vom Januar 2027 eingestellt (das genaue Datum wird in Kürze festgelegt).
+* **Einstellung der klassischen Benutzeroberfläche**: Die Marketo Engage-Benutzeroberfläche hat jetzt ein aktualisiertes Erscheinungsbild, einschließlich aktualisierter Menüs, Symbole und Layouts, um ein saubereres, moderneres Erlebnis zu bieten. Es handelt sich lediglich um eine visuelle Aktualisierung. Vorhandene Funktionen oder Workflows werden nicht geändert. Sie können derzeit über ein Dropdown-Menü zwischen der klassischen und der aktualisierten Benutzeroberfläche wechseln, aber die klassische Benutzeroberfläche wird bis Ende der Version vom Januar 2027 eingestellt (das genaue Datum wird in Kürze festgelegt).
 
-* **Einstellung der Erfassung von Bildern aus dem Web**: Um den modernen Best Practices für Sicherheit und Datenschutz zu entsprechen, wird die Funktion [Erfassen von Bildern aus &#x200B;](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/demand-generation/images-and-files/grab-the-images-from-a-web-page){target="_blank"}Web) ab der November-Version eingestellt.
+* **Einstellung der Erfassung von Bildern aus dem Web**: Um den modernen Best Practices für Sicherheit und Datenschutz zu entsprechen, wird die Funktion [Abrufen von Bildern aus dem Web](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/images-and-files/grab-the-images-from-a-web-page){target="_blank"} ab der November-Version eingestellt.
 
 * **API-Namensbeschränkungen für benutzerdefinierte Aktivitätsattribute**: API-Namen für benutzerdefinierte Aktivitätsattribute, die über die API oder die Benutzeroberfläche erstellt wurden, dürfen jetzt nur alphanumerische Zeichen und Unterstriche enthalten und müssen mit einem alphanumerischen Zeichen beginnen.
 
-* **Statische Listengrößenbeschränkungen für Lead-Aktivitäten abrufen und Lead-Änderungen abrufen**: Seit dem 30. September 2026 schlagen Aufrufe an die Endpunkte „Lead-Aktivitäten abrufen“ oder „Lead-Änderungen abrufen“, die den `listId`-Parameter enthalten, mit einem 1003-Fehler-Code fehl (was bedeutet, dass die statische Zielliste zu viele Datensätze enthält), wenn die Ziellisten 10.000 oder mehr Leads enthalten. Weitere Informationen finden Sie [Migrationshandbuch](https://experienceleague.adobe.com/de/docs/marketo-developer/marketo/rest/lead-database/migration){target="_blank"} .
+* **Größenbeschränkungen für statische Listen für Lead-Aktivitäten abrufen und Lead-Änderungen abrufen**: Seit dem 30. September 2026 schlagen Aufrufe an die Endpunkte „Lead-Aktivitäten abrufen“ oder „Lead-Änderungen abrufen“, die den Parameter `listId` enthalten, mit einem 1003-Fehler-Code fehl (was bedeutet, dass die statische Target-Liste zu viele Datensätze enthält), wenn die Target-Listen 10.000 oder mehr Leads enthalten. Weitere Informationen finden Sie im [Migrationshandbuch](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/rest/lead-database/migration){target="_blank"}.
