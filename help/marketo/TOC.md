@@ -4,9 +4,9 @@ user-guide-title: Marketo-Handbuch
 user-guide-description: Marketo-Produktdokumentation
 feature-set: Marketo Engage
 nudge: toc-retry
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: a30f1b345b1f1df875e6bb1b9a4624de050747d8
 workflow-type: tm+mt
-source-wordcount: '8953'
+source-wordcount: '8954'
 ht-degree: 96%
 ---
 
@@ -30,7 +30,7 @@ ht-degree: 96%
   + Was Sie wissen sollten {#things-to-know}
     + [Marketo Engage-Glossar](getting-started/things-to-know/marketo-engage-glossary.md)
     + [Symbol-Glossar](getting-started/things-to-know/icon-glossary.md)
-    + {hide-from-toc}[Glossar mit dem klassischen Symbol](getting-started/things-to-know/classic-icon-glossary.md)
+    + {hide-from-toc}[Glossar des klassischen Symbols](getting-started/things-to-know/classic-icon-glossary.md)
     + [Hilfezentrum](getting-started/things-to-know/help-center.md)
     + [Abonnieren von Systemstatusbenachrichtigungen](getting-started/things-to-know/system-status-notifications.md)
     + [AWS-Migration](getting-started/things-to-know/aws-migration.md)
@@ -60,12 +60,12 @@ ht-degree: 96%
   + Zusätzliche Apps {#additional-apps}
     + SEO {#seo}
       + Keywords {#keywords}
-        + {hide-from-toc}[SEO - Exportieren von Keyword-Ergebnissen](product-docs/additional-apps/seo/keywords/seo-exporting-keyword-results.md)
+        + {hide-from-toc}[SEO - Keyword-Ergebnisse exportieren](product-docs/additional-apps/seo/keywords/seo-exporting-keyword-results.md)
       + Seiten {#pages}
         + {hide-from-toc}[SEO - Probleme in CSV exportieren](product-docs/additional-apps/seo/pages/seo-export-issues-to-csv.md)
       + Berichte {#reports}
-        + {hide-from-toc}[SEO - Verwenden Sie den Bericht „KW-Trends des Wettbewerbers“](product-docs/additional-apps/seo/reports/seo-use-the-competitor-kw-trends-report.md)
-        + {hide-from-toc}[SEO - Verwenden des Berichts Keyword-Trends](product-docs/additional-apps/seo/reports/seo-use-the-keyword-trends-report.md)
+        + {hide-from-toc}[SEO - Verwenden des Berichts „KW-Trends des Mitbewerbers“](product-docs/additional-apps/seo/reports/seo-use-the-competitor-kw-trends-report.md)
+        + {hide-from-toc}[SEO - Bericht „Keyword-Trends“ verwenden](product-docs/additional-apps/seo/reports/seo-use-the-keyword-trends-report.md)
   + Administration {#administration}
     + Einrichten {#setup}
       + [Ermitteln, welche Berechtigungen Sie haben](product-docs/administration/setup-administration/find-out-what-permissions-you-have.md)
@@ -172,7 +172,7 @@ ht-degree: 96%
       + [Aktivieren personalisierter URLs für Ihr Konto](product-docs/administration/settings/enable-personalized-urls-for-your-account.md)
       + [Globale Formularvalidierungsregeln](product-docs/administration/settings/global-form-validation-rules.md)
       + [Header der Landingpage](product-docs/administration/settings/landing-page-headers.md)
-      + {hide-from-toc}[Dashboards zur Produktnutzung](product-docs/administration/settings/product-usage-dashboards.md)
+      + {hide-from-toc}[Produktnutzungs-Dashboards](product-docs/administration/settings/product-usage-dashboards.md)
       + [Beschränken von Marketo-Anmeldungen auf Grundlage von IP-Adressen](product-docs/administration/settings/restrict-marketo-logins-based-on-ip.md)
       + [Zeitzone ändern](product-docs/administration/settings/change-time-zone.md)
       + [Festlegen einer Fallback-Seite](product-docs/administration/settings/set-a-fallback-page.md)
@@ -192,7 +192,7 @@ ht-degree: 96%
       + [Erstellen einer Nur-API-Benutzerrolle](product-docs/administration/users-and-roles/create-an-api-only-user-role.md)
       + [Erstellen von Nur-API-Benutzenden&#x200B;](product-docs/administration/users-and-roles/create-api-only-user.md)
       + [Erstellen, Löschen, Bearbeiten und Ändern von Benutzerrollen](product-docs/administration/users-and-roles/create-delete-edit-and-change-a-user-role.md)
-      + [Bearbeiten von Benutzer-Arbeitsbereichen](product-docs/administration/users-and-roles/edit-user-workspaces.md)
+      + [Benutzer-Workspaces bearbeiten](product-docs/administration/users-and-roles/edit-user-workspaces.md)
       + [Exportieren einer Liste der Benutzenden und der zugehörigen Rollen&#x200B;](product-docs/administration/users-and-roles/export-a-list-of-users-and-roles.md)
       + [Verwalten von Benutzerrollen und -berechtigungen](product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md)
       + [Exportieren von Benutzerrollen und -berechtigungen](product-docs/administration/users-and-roles/export-roles-and-permissions.md)
@@ -261,7 +261,7 @@ ht-degree: 96%
         + [Löschen von Person](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/delete-person.md)
         + [Ausführen von Kampagne](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/execute-campaign.md)
         + [Flussschritt-Service](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/flow-step-service.md)
-        + {hide-from-toc}[Gutschrift an Werber](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/give-credit-to-referrer.md)
+        + {hide-from-toc}[Empfehlende Person anrechnen](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/give-credit-to-referrer.md)
         + [Interessanter Moment](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/interesting-moment.md)
         + [Entfernen aus Fluss](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/remove-from-flow.md)
         + [Entfernen aus Liste](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/remove-from-list.md)
@@ -269,7 +269,7 @@ ht-degree: 96%
         + [Anfordern von Kampagne](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/request-campaign.md)
         + [Senden von Alarm](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/send-alert.md)
         + [Senden von E-Mail](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/send-email.md)
-        + {hide-from-toc}[Einzelflussaktionen auf der Seite „Personendetails“](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/single-flow-actions-from-person-detail-page.md)
+        + {hide-from-toc}[Einzelflussaktionen von der Seite „Personendetails“](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/single-flow-actions-from-person-detail-page.md)
         + [Trigger und Filter für intelligente Mobile-Kampagnen](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/triggers-and-filters-for-mobile-smart-campaigns.md)
         + [Verwenden eines Webhooks in einer intelligenten Kampagne&#x200B;](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/use-a-webhook-in-a-smart-campaign.md)
         + [Verwenden von „Auswahl hinzufügen“ in einem Flussschritt](product-docs/core-marketo-concepts/smart-campaigns/flow-actions/use-add-choice-in-a-flow-step.md)
@@ -466,7 +466,7 @@ ht-degree: 96%
           + [Senden eines Beispiels](product-docs/core-marketo-concepts/mobile-apps/marketo-moments/working-with-moments/sending-a-sample.md)
           + [Teilen eines Moments](product-docs/core-marketo-concepts/mobile-apps/marketo-moments/working-with-moments/sharing-a-moment.md)
     + Sonstiges {#miscellaneous}
-      + {hide-from-toc}[Konfigurieren der Adobe Experience Manager-Integration](product-docs/core-marketo-concepts/miscellaneous/configuring-adobe-experience-manager-integration.md)
+      + {hide-from-toc}[Adobe Experience Manager-Integration konfigurieren](product-docs/core-marketo-concepts/miscellaneous/configuring-adobe-experience-manager-integration.md)
       + [Erstellen eines neuen Kampagnenordners](product-docs/core-marketo-concepts/miscellaneous/create-new-campaign-folder.md)
       + {hide-from-toc}[Glossar zu Tastaturbefehlen](product-docs/core-marketo-concepts/miscellaneous/keyboard-shortcuts-glossary.md)
       + [Marketo-Sandbox](product-docs/core-marketo-concepts/miscellaneous/marketo-sandbox.md)
@@ -492,13 +492,14 @@ ht-degree: 96%
     + Skills {#skills}
       + [Produktkenntnisse](product-docs/coworker-for-marketo/skills/product-knowledge.md)
       + [Aufrufbare Agenten](product-docs/coworker-for-marketo/skills/callable-agents.md)
-      + {hide-from-toc}[Surface-Einblicke](product-docs/coworker-for-marketo/skills/surface-insights.md)
+      + {hide-from-toc}[Oberflächeneinblicke](product-docs/coworker-for-marketo/skills/surface-insights.md)
       + [Erstellen von Programmen](product-docs/coworker-for-marketo/skills/build-programs.md)
       + [Kampagnen planen](product-docs/coworker-for-marketo/skills/plan-campaigns.md)
       + {hide-from-toc}[Programm klonen](product-docs/coworker-for-marketo/skills/clone-program.md)
       + [Leads untersuchen](product-docs/coworker-for-marketo/skills/investigate-leads.md)
       + [Leads importieren](product-docs/coworker-for-marketo/skills/import-leads.md)
       + [Programme validieren](product-docs/coworker-for-marketo/skills/validate-programs.md)
+      + {hide-from-toc}[Beobachtbarkeit](product-docs/coworker-for-marketo/skills/observability.md)
     + [MARKETO MCP](https://experienceleague.adobe.com/de/docs/marketo-developer/marketo/mcp-server)
   + CX Enterprise Coworker Panel {#coworker-panel}
     + {hide-from-toc}[Übersicht](product-docs/coworker-panel/overview.md)
@@ -679,7 +680,7 @@ ht-degree: 96%
         + [Ereignispartner](product-docs/demand-generation/events/understanding-events/event-partners.md)
         + [Grundlegendes zu Ereignisprogrammen](product-docs/demand-generation/events/understanding-events/understanding-event-programs.md)
         + {hide-from-toc}[Festlegen einer Ereignisbegrenzung](product-docs/demand-generation/events/understanding-events/setting-an-event-cap.md)
-        + {hide-from-toc}[Festlegen von Ereigniszielen](product-docs/demand-generation/events/understanding-events/setting-event-goals.md)
+        + {hide-from-toc}[Ereignisziele festlegen](product-docs/demand-generation/events/understanding-events/setting-event-goals.md)
       + Erstellen eines Ereignisses {#create-an-event}
         + [Erstellen eines Ereignisses mit Adobe Connect](product-docs/demand-generation/events/create-an-event/create-an-event-with-adobe-connect.md)
         + [Erstellen eines Ereignisses mit GoToWebinar](product-docs/demand-generation/events/create-an-event/create-an-event-with-gotowebinar.md)
@@ -751,8 +752,8 @@ ht-degree: 96%
         + [Deaktivieren des Ausfüllens von Social-Media-Formularen](product-docs/demand-generation/forms/form-actions/disable-social-form-fill.md)
         + [Bearbeiten eines Formulars](product-docs/demand-generation/forms/form-actions/edit-a-form.md)
         + [Einbetten eines Formulars in Ihre Website](product-docs/demand-generation/forms/form-actions/embed-a-form-on-your-website.md)
-        + {hide-from-toc}[Ausfüllen eines Formulars mit Social Media aktivieren](product-docs/demand-generation/forms/form-actions/enable-social-form-fill-on-a-form.md)
-        + {hide-from-toc}[Häufig gestellte Fragen zum Ausfüllen von Social Media](product-docs/demand-generation/forms/form-actions/linkedin-social-form-fill-faqs.md)
+        + {hide-from-toc}[Ausfüllen eines Social-Media-Formulars in einem Formular aktivieren](product-docs/demand-generation/forms/form-actions/enable-social-form-fill-on-a-form.md)
+        + {hide-from-toc}[Häufig gestellte Fragen zum Ausfüllen von LinkedIn-Social-Media-Formularen](product-docs/demand-generation/forms/form-actions/linkedin-social-form-fill-faqs.md)
         + [Anzeigen eines benutzerdefinierten HTML-Formulars für bekannte Personen](product-docs/demand-generation/forms/form-actions/show-custom-html-form-for-known-people.md)
         + [Verwenden eines Formulars in einer Lightbox](product-docs/demand-generation/forms/form-actions/use-a-form-in-a-lightbox.md)
       + Formular-Design {#form-design}
@@ -778,9 +779,9 @@ ht-degree: 96%
         + [Einrichten von reCAPTCHA v3](product-docs/demand-generation/forms/using-captcha/setting-up-recaptcha-v3.md)
         + [Aktivieren von CAPTCHA in Marketo-Formularen](product-docs/demand-generation/forms/using-captcha/enable-captcha-in-marketo-forms.md)
     + Bilder und Dateien {#images-and-files}
-      + {hide-from-toc}[Neues Dokument zum Hinzufügen von Bildern](product-docs/demand-generation/images-and-files/new-add-images-doc.md)
+      + {hide-from-toc}[Neue Bilder hinzufügen Doc](product-docs/demand-generation/images-and-files/new-add-images-doc.md)
       + [Hinzufügen von Bildern und Dateien zu Marketo](product-docs/demand-generation/images-and-files/add-images-and-files-to-marketo.md)
-      + {hide-from-toc}[Bearbeiten von Assets mit Adobe Express](product-docs/demand-generation/images-and-files/edit-assets-with-adobe-express.md)
+      + {hide-from-toc}[Assets mit Adobe Express bearbeiten](product-docs/demand-generation/images-and-files/edit-assets-with-adobe-express.md)
       + [C2PA-Metadaten in Marketo Engage](product-docs/demand-generation/images-and-files/c2pa-metadata.md)
       + [Löschen von hochgeladenen Bildern oder Dateien](product-docs/demand-generation/images-and-files/delete-an-uploaded-image-or-file.md)
       + [Suchen der URL eines hochgeladenen Bilds oder einer hochgeladenen Datei](product-docs/demand-generation/images-and-files/find-the-url-of-an-uploaded-image-or-file.md)
@@ -1005,7 +1006,7 @@ ht-degree: 96%
         + [Markenthemen](product-docs/email-marketing/email-designer/brands/brand-themes.md)
         + {hide-from-toc}[Marke anwenden](product-docs/email-marketing/email-designer/brands/apply-brand.md)
         + [Marken erstellen und verwalten](product-docs/email-marketing/email-designer/brands/manage-brands.md)
-        + {hide-from-toc}[Personalisieren von Marken](product-docs/email-marketing/email-designer/brands/personalize-brands.md)
+        + {hide-from-toc}[Marken personalisieren](product-docs/email-marketing/email-designer/brands/personalize-brands.md)
         + [Markenbewertung](product-docs/email-marketing/email-designer/brands/brand-score.md)
       + [Überblick](product-docs/email-marketing/email-designer/overview.md)
       + [Funktionsvergleich](product-docs/email-marketing/email-designer/feature-comparison.md)
@@ -1075,8 +1076,8 @@ ht-degree: 96%
         + [Grundlegendes zur E-Mail-Ereignisprotokollierung](product-docs/email-marketing/general/understanding-the-email-editor/understanding-email-event-logging.md)
         + [Verwenden des Rich-Text-Editors](product-docs/email-marketing/general/understanding-the-email-editor/using-the-rich-text-editor.md)
       + Neuer E-Mail-Designer (Beta) {#beta-new-email-designer}
-        + {hide-from-toc}[Übersicht über Email Designer (Betaversion)](product-docs/email-marketing/general/beta-new-email-designer/overview.md)
-        + {hide-from-toc}[E-Mail-Authoring](product-docs/email-marketing/general/beta-new-email-designer/email-authoring.md)
+        + {hide-from-toc}[Übersicht über den neuen E-Mail-Designer (Betaversion)](product-docs/email-marketing/general/beta-new-email-designer/overview.md)
+        + {hide-from-toc}[E-Mail-Bearbeitung](product-docs/email-marketing/general/beta-new-email-designer/email-authoring.md)
         + {hide-from-toc}[E-Mail-Vorlagen](product-docs/email-marketing/general/beta-new-email-designer/email-templates.md)
       + Erstellen einer E-Mail {#creating-an-email}
         + [Genehmigen einer E-Mail](product-docs/email-marketing/general/creating-an-email/approve-an-email.md)
@@ -1370,12 +1371,12 @@ ht-degree: 96%
         + [Anzeigen der Kampagnenliste als andere Benutzerin bzw. anderer Benutzer](product-docs/marketo-sales-insight/actions/campaigns/view-campaigns-list-as-another-user.md)
       + CRM {#crm}
         + Anpassung von Salesforce {#salesforce-customization}
-          + {hide-from-toc}[doc](product-docs/marketo-sales-insight/actions/crm/salesforce-customization/doc.md)
+          + {hide-from-toc}[Dok](product-docs/marketo-sales-insight/actions/crm/salesforce-customization/doc.md)
         + Salesforce-Integration {#salesforce-integration}
           + [Konfigurieren der Anpassung für Salesforce-Aktivitätsdetails](product-docs/marketo-sales-insight/actions/crm/salesforce-integration/configure-salesforce-activity-detail-customization.md)
           + [Verbinden Ihres Sales Insight Actions-Kontos mit Salesforce](product-docs/marketo-sales-insight/actions/crm/salesforce-integration/connect-your-sales-insight-actions-account-to-salesforce.md)
-          + {hide-from-toc}[Trennen von Salesforce von Insight-Vertriebsaktionen](product-docs/marketo-sales-insight/actions/crm/salesforce-integration/disconnect-salesforce-from-sales-insight-actions.md)
-          + {hide-from-toc}[Antwortprotokollierung](product-docs/marketo-sales-insight/actions/crm/salesforce-integration/reply-logging.md)
+          + {hide-from-toc}[Salesforce von Sales Insight-Aktionen trennen](product-docs/marketo-sales-insight/actions/crm/salesforce-integration/disconnect-salesforce-from-sales-insight-actions.md)
+          + {hide-from-toc}[Protokollierung von Antworten](product-docs/marketo-sales-insight/actions/crm/salesforce-integration/reply-logging.md)
           + [Salesforce-Diagnose](product-docs/marketo-sales-insight/actions/crm/salesforce-integration/salesforce-diagnostics.md)
           + [Einrichten einer Sandbox für Sales Insight Actions](product-docs/marketo-sales-insight/actions/crm/salesforce-integration/set-up-a-sales-insight-actions-sandbox.md)
           + [Synchronisieren von Verkaufsaktivitäten mit Salesforce](product-docs/marketo-sales-insight/actions/crm/salesforce-integration/sync-sales-activities-to-salesforce.md)
@@ -1408,7 +1409,7 @@ ht-degree: 96%
         + Verwenden des Fensters „Verfassen“ {#using-the-compose-window}
           + [Hinzufügen eines Anhangs oder verfolgbarer Inhalte zu einer E-Mail](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/add-an-attachment-or-trackable-content-to-your-email.md)
           + [Optionen für Massen-E-Mails](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/bulk-emailing-options.md)
-          + {hide-from-toc}[Erstellen von Massen-E-Mails mit Auswählen und Senden](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/composing-bulk-emails-with-select-and-send.md)
+          + {hide-from-toc}[Massen-E-Mails erstellen mit Auswählen und Senden](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/composing-bulk-emails-with-select-and-send.md)
           + [Senden von E-Mails per Gruppen-E-Mail](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/sending-emails-via-group-email.md)
           + [Verwenden einer Vorlage im Fenster „Verfassen“](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/using-a-template-in-the-compose-window.md)
       + E-Mail-Integrationen {#email-integrations}
@@ -1446,9 +1447,9 @@ ht-degree: 96%
         + [Sichtbarmachen einer Kampagne für Sales Connect-Benutzende](product-docs/marketo-sales-insight/actions/marketo/make-a-marketing-campaign-visible-in-sales-insight-actions.md)
         + [Auslöser und Filter für Vertriebsaktivitäten](product-docs/marketo-sales-insight/actions/marketo/sales-activity-triggers-and-filters.md)
         + [Glossar der Sales Insight Actions-Aktivitäten](product-docs/marketo-sales-insight/actions/marketo/sales-insight-actions-activity-glossary.md)
-        + {hide-from-toc}[Einrichten der Marketo-Verbindung](product-docs/marketo-sales-insight/actions/marketo/set-up-your-marketo-connection.md)
+        + {hide-from-toc}[Marketo-Verbindung einrichten](product-docs/marketo-sales-insight/actions/marketo/set-up-your-marketo-connection.md)
       + Personen {#people}
-        + {hide-from-toc}[Personendetailansicht](product-docs/marketo-sales-insight/actions/people/person-detail-view.md)
+        + {hide-from-toc}[Personen-Detailansicht](product-docs/marketo-sales-insight/actions/people/person-detail-view.md)
         + [Sales Insight Actions und DSGVO-Compliance](product-docs/marketo-sales-insight/actions/people/sales-insight-actions-and-gdpr-compliance.md)
         + Verwalten von Kontakten {#managing-contacts}
           + [Massenaktionen für Personen](product-docs/marketo-sales-insight/actions/people/managing-contacts/bulk-actions-on-people.md)
@@ -1474,7 +1475,7 @@ ht-degree: 96%
         + {hide-from-toc}[Vorlagenkategorien verwalten](product-docs/marketo-sales-insight/actions/templates/manage-template-categories.md)
         + [Empfohlene Vorlagen](product-docs/marketo-sales-insight/actions/templates/recommended-templates.md)
         + [Verwenden von HTML](product-docs/marketo-sales-insight/actions/templates/using-html.md)
-        + {hide-from-toc}[Vorlagenliste als ein anderer Benutzer anzeigen](product-docs/marketo-sales-insight/actions/templates/view-template-list-as-another-user.md)
+        + {hide-from-toc}[Vorlagenliste als einen anderen Benutzer anzeigen](product-docs/marketo-sales-insight/actions/templates/view-template-list-as-another-user.md)
     + Verwenden von MSI {#using-msi}
       + [Protokollieren eingehender E-Mails von Leads in Marketo](product-docs/marketo-sales-insight/using-msi/log-inbound-mail-from-your-leads-in-marketo.md)
     + MSI Chrome-Plug-in {#msi-chrome-plugin}
@@ -1669,7 +1670,7 @@ ht-degree: 96%
       + [Bearbeiten von prädiktiven Inhalten für die Empfehlungsleiste](product-docs/predictive-content/working-with-predictive-content/edit-predictive-content-for-the-recommendation-bar.md)
   + Berichterstellung {#reporting}
     + [Berichterstellung – Überblick](product-docs/reporting/reporting-overview.md)
-    + {hide-from-toc}[Richtlinie zur Datenaufbewahrung bei Marketo-Aktivitäten](product-docs/reporting/data-retention.md)
+    + {hide-from-toc}[Richtlinie zur Datenaufbewahrung auf Marketo-Aktivitäten](product-docs/reporting/data-retention.md)
     + Grundlegende Berichterstattung {#basic-reporting}
       + Erstellen von Berichten {#creating-reports}
         + [Erstellen eines Berichts in einem Programm](product-docs/reporting/basic-reporting/creating-reports/create-a-report-in-a-program.md)
@@ -1924,9 +1925,9 @@ ht-degree: 96%
   + [Aktuelle Version](release-notes/current.md)
   + {hide-from-toc}[Aktuelle Release-TEMP](release-notes/current-temp.md)
   + [Dynamic Chat-Version](release-notes/dynamic-chat.md)
-  + {hide-from-toc}[Dynamic Chat-VERSIONSTEMPERATUR](release-notes/dynamic-chat-temp.md)
+  + {hide-from-toc}[Dynamic Chat-VERSIONSTEMP](release-notes/dynamic-chat-temp.md)
   + [Frühere Versionen](release-notes/previous-releases.md)
-  + {hide-from-toc}Frühere Versionen  {#previous-releases}
+  + {hide-from-toc} frühere Versionen {#previous-releases}
     + 2026 {#2026}
       + [Versionshinweise: Januar &#39;26](release-notes/previous-releases/2026/release-notes-jan-26.md)
       + [Versionshinweise: Februar &#39;26](release-notes/previous-releases/2026/release-notes-feb-26.md)
