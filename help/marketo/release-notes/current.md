@@ -26,10 +26,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 10%
+source-wordcount: '604'
+ht-degree: 9%
 ---
 # Versionshinweise: November 2026 {#release-notes-nov-26}
 
@@ -59,9 +59,9 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
    <td> </td>
   </tr>
   <tr>
-   <td><strong>Beobachtungsfähigkeiten</strong>: Stellen Sie Fragen in einfacher Sprache, um die Aktivitäten in Ihrer Marketo Engage-Umgebung zu verstehen (z. B., was das Feld einer Person geändert hat, warum eine Kampagne gehandelt hat oder nicht, usw.).</td>
+   <td><strong>Kenntnis der Oberflächeneinblicke</strong>: Stellen Sie Fragen in einfacher Sprache, um Ihre Marketo Engage-Daten zu verstehen. Erkunden Sie Reporting und Analysen, untersuchen Sie die Asset- und Kampagnennutzung und vieles mehr.</td>
    <td>Freigegeben</td>
-   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Beobachtbarkeit</a></td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/surface-insights.md" target="_blank">Surface-Einblicke</a></td>
   </tr>
   <tr>
    <td> </td>
@@ -113,8 +113,8 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
 
 * **Einstellung der klassischen Benutzeroberfläche**: Die Marketo Engage-Benutzeroberfläche hat jetzt ein aktualisiertes Erscheinungsbild, einschließlich aktualisierter Menüs, Symbole und Layouts, um ein saubereres, moderneres Erlebnis zu bieten. Es handelt sich lediglich um eine visuelle Aktualisierung. Vorhandene Funktionen oder Workflows werden nicht geändert. Sie können derzeit über ein Dropdown-Menü zwischen der klassischen und der aktualisierten Benutzeroberfläche wechseln, aber die klassische Benutzeroberfläche wird bis Ende der Version vom Januar 2027 eingestellt (das genaue Datum wird in Kürze festgelegt).
 
-* **Einstellung der Erfassung von Bildern aus dem Web**: Um den modernen Best Practices für Sicherheit und Datenschutz zu entsprechen, wird die Funktion [Abrufen von Bildern aus dem Web](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/demand-generation/images-and-files/grab-the-images-from-a-web-page){target="_blank"} ab der November-Version eingestellt.
+* **Einstellung der Erfassung von Bildern aus dem Web**: Um den modernen Best Practices für Sicherheit und Datenschutz zu entsprechen, wird die Funktion [Abrufen von Bildern aus dem Web](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/images-and-files/grab-the-images-from-a-web-page){target="_blank"} ab der November-Version eingestellt.
 
 * **API-Namensbeschränkungen für benutzerdefinierte Aktivitätsattribute**: API-Namen für benutzerdefinierte Aktivitätsattribute, die über die API oder die Benutzeroberfläche erstellt wurden, dürfen jetzt nur alphanumerische Zeichen und Unterstriche enthalten und müssen mit einem alphanumerischen Zeichen beginnen.
 
-* **Größenbeschränkungen für statische Listen für Lead-Aktivitäten abrufen und Lead-Änderungen abrufen**: Seit dem 30. September 2026 schlagen Aufrufe an die Endpunkte „Lead-Aktivitäten abrufen“ oder „Lead-Änderungen abrufen“, die den Parameter `listId` enthalten, mit einem 1003-Fehler-Code fehl (was bedeutet, dass die statische Target-Liste zu viele Datensätze enthält), wenn die Target-Listen 10.000 oder mehr Leads enthalten. Weitere Informationen finden Sie im [Migrationshandbuch](https://experienceleague.adobe.com/de/docs/marketo-developer/marketo/rest/lead-database/migration){target="_blank"}.
+* **Größenbeschränkungen für statische Listen für Lead-Aktivitäten abrufen und Lead-Änderungen abrufen**: Seit dem 30. September 2026 schlagen Aufrufe an die Endpunkte „Lead-Aktivitäten abrufen“ oder „Lead-Änderungen abrufen“, die den Parameter `listId` enthalten, mit einem 1003-Fehler-Code fehl (was bedeutet, dass die statische Target-Liste zu viele Datensätze enthält), wenn die Target-Listen 10.000 oder mehr Leads enthalten. Weitere Informationen finden Sie im [Migrationshandbuch](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/rest/lead-database/migration){target="_blank"}.
