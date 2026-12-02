@@ -1,7 +1,7 @@
 ---
 unique-page-id: 7512272
-description: Hinzufügen [!DNL Webex] Webinare als LaunchPoint-Service, um Registrierung und Teilnahme mit Marketo zu synchronisieren.
-title: Hinzufügen von [!DNL Webex] as a [!DNL LaunchPoint] Service
+description: Hinzufügen von [!DNL Webex] Webinaren als LaunchPoint-Service, um Registrierung und Teilnahme mit Marketo zu synchronisieren.
+title: '[!DNL Webex] als [!DNL LaunchPoint]-Service hinzufügen'
 exl-id: 2c2cedde-d38f-4d53-a760-104b517afc4c
 feature: Administration, Integrations
 TQID: https://experienceleague.adobe.com/usUuncd-iS8bP6trbho6Y9aO-idLgQsYmSIgNCq7g2I
@@ -16,12 +16,12 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: a1d03d3aa38dbc3bac35338fefbd3368c2db5611
 workflow-type: tm+mt
-source-wordcount: '117'
-ht-degree: 4%
+source-wordcount: '105'
+ht-degree: 2%
 ---
-# Hinzufügen von [!DNL Webex] as a [!DNL LaunchPoint] Service {#add-webex-as-a-launchpoint-service}
+# [!DNL Webex] als [!DNL LaunchPoint]-Service hinzufügen {#add-webex-as-a-launchpoint-service}
 
 Marketo Engage verwaltet die Registrierung und Teilnahme an [!DNL Webex] Webinaren. Sie müssen über ein vorhandenes Abonnement für [[!UICONTROL WebEx]](https://www.webex.com/) verfügen.
 
@@ -29,37 +29,31 @@ Marketo Engage verwaltet die Registrierung und Teilnahme an [!DNL Webex] Webinar
 >
 >**Admin-Berechtigungen erforderlich**
 
-1. Klicken Sie in „Mein Marketo&quot; auf **[!UICONTROL Admin]**.
+1. Klicken Sie in „Meine Marketo&quot; auf **[!UICONTROL Admin]**.
+
+1. Klicken Sie auf **[!UICONTROL LaunchPoint]**.
 
    ![](assets/add-webex-as-a-launchpoint-service-1.png)
 
-1. Klicken Sie **[!UICONTROL LaunchPoint]**.
+1. Select **[!UICONTROL Neu]** und dann **[!UICONTROL Neuer Service]**.
 
    ![](assets/add-webex-as-a-launchpoint-service-2.png)
 
-1. Wählen Sie **[!UICONTROL Neu]** und dann **[!UICONTROL Neuer Service]** aus.
+1. Geben Sie einen **[!UICONTROL Anzeigenamen]** ein. Wählen Sie in der Dropdown-Liste **[!UICONTROL Dienst]** **[!UICONTROL Webinare]** aus.
 
    ![](assets/add-webex-as-a-launchpoint-service-3.png)
 
-1. Geben Sie einen **[!UICONTROL Anzeigenamen]** ein. Wählen Sie in **[!UICONTROL Dropdown]** Service die Option **[!UICONTROL Webinare]** aus.
+1. Klicken Sie auf **[!UICONTROL Bei WebEx-Webinaren anmelden]**.
 
    ![](assets/add-webex-as-a-launchpoint-service-4.png)
 
-1. Klicken Sie auf **[!UICONTROL Bei WebEx-Webinaren anmelden]**.
+1. WebEx wird auf einer neuen Registerkarte geöffnet. Melden Sie sich mit Ihren WebEx-Anmeldeinformationen an.
+
+1. Klicken Sie nach erfolgreicher WebEx-Anmeldung im Marketo-Modal auf **[!UICONTROL Erstellen]**.
 
    ![](assets/add-webex-as-a-launchpoint-service-5.png)
 
-1. WebEx wird auf einer neuen Registerkarte geöffnet. Melden Sie sich mit Ihren WebEx-Anmeldeinformationen an.
-
-   ![](assets/add-webex-as-a-launchpoint-service-6.png)
-
-1. Nach erfolgreicher Anmeldung wird die Registerkarte geschlossen und das Modal _Neuer Service_ in Marketo Engage lautet „Das WebEx-Webinar-Konto ist eingerichtet“. Klicken Sie auf **[!UICONTROL Erstellen]**.
-
-   ![](assets/add-webex-as-a-launchpoint-service-7.png)
-
 Ihr **[!DNL Webex]** ist jetzt mit Marketo synchronisiert.
-
-![](assets/add-webex-as-a-launchpoint-service-8.png)
 
 >[!MORELIKETHIS]
 >
