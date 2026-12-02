@@ -1,7 +1,7 @@
 ---
 unique-page-id: 17728028
-description: Fügen Sie [!DNL Zoom] als LaunchPoint-Service hinzu, damit Marketo die Registrierung und Teilnahme für Webinare verwalten kann.
-title: Hinzufügen von [!DNL Zoom] as a [!DNL LaunchPoint] Service
+description: '[!DNL Zoom] als LaunchPoint-Service hinzufügen, damit Marketo die Registrierung und Teilnahme für Webinare verwalten kann.'
+title: '[!DNL Zoom] als [!DNL LaunchPoint]-Service hinzufügen'
 exl-id: f5ea016e-d4ca-4adf-be29-14810e9f509c
 feature: Administration, Integrations
 TQID: https://experienceleague.adobe.com/b0mxXTjrJjwRWHpeCdcNYu6JjY6qcHM7NX7ghiqMLaw
@@ -16,14 +16,14 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: a1d03d3aa38dbc3bac35338fefbd3368c2db5611
 workflow-type: tm+mt
-source-wordcount: '135'
+source-wordcount: '127'
 ht-degree: 2%
 ---
-# Hinzufügen von [!DNL Zoom] as a [!DNL LaunchPoint] Service {#add-zoom-as-a-launchpoint-service}
+# [!DNL Zoom] als [!DNL LaunchPoint]-Service hinzufügen {#add-zoom-as-a-launchpoint-service}
 
-Marketo verwaltet die Registrierung und die Teilnahme an [!DNL Zoom].
+Marketo verwaltet die Registrierung und Teilnahme für [!DNL Zoom].
 
 >[!NOTE]
 >
@@ -31,37 +31,33 @@ Marketo verwaltet die Registrierung und die Teilnahme an [!DNL Zoom].
 
 >[!NOTE]
 >
->Für diesen Schritt ist ein vorhandenes Abonnement von [!DNL Zoom]- und Administratorrechten erforderlich. Halten Sie die E-Mail-Adresse und das Passwort bereit, mit denen Sie sich bei [!DNL Zoom] anmelden.
+>Für diesen Schritt sind ein vorhandenes Abonnement für [!DNL Zoom] und Administratorrechte erforderlich. Halten Sie die E-Mail-Adresse und das Passwort bereit, mit denen Sie sich bei [!DNL Zoom] anmelden.
 
-1. Klicken Sie in „Mein Marketo&quot; auf **[!UICONTROL Admin]**.
+1. Klicken Sie in „Meine Marketo&quot; auf **[!UICONTROL Admin]**.
+
+1. Klicken Sie auf **[!UICONTROL LaunchPoint]**.
 
    ![](assets/add-zoom-as-a-launchpoint-service-1.png)
 
-1. Klicken Sie **[!UICONTROL LaunchPoint]**.
+1. Select **[!UICONTROL Neu]** und dann **[!UICONTROL Neuer Service]**.
 
    ![](assets/add-zoom-as-a-launchpoint-service-2.png)
 
-1. Wählen Sie **[!UICONTROL Neu]** und dann **[!UICONTROL Neuer Service]** aus.
+1. Geben Sie einen **[!UICONTROL Anzeigenamen]** ein. Wählen Sie unter **[!UICONTROL Dienst]** **[!UICONTROL Zoom]** aus.
 
    ![](assets/add-zoom-as-a-launchpoint-service-3.png)
 
-1. Geben Sie einen **[!UICONTROL Anzeigenamen]** ein. Wählen **[!UICONTROL unter]** Dienst **[!UICONTROL die Option Zoom]** aus.
+1. Klicken Sie auf **[!UICONTROL Anmelden bei Zoom]**.
 
    ![](assets/add-zoom-as-a-launchpoint-service-4.png)
 
-1. Klicken Sie auf **[!UICONTROL Beim Zoom anmelden]**.
+1. Geben Sie im Anmeldefenster [!DNL Zoom] Ihre [!DNL Zoom]-Anmeldedaten ein und klicken Sie auf **[!UICONTROL Anmelden]**.
+
+1. Nachdem das Fenster geschlossen wurde, klicken Sie auf **[!UICONTROL Erstellen]**.
 
    ![](assets/add-zoom-as-a-launchpoint-service-5.png)
 
-1. Geben Sie im Fenster [!DNL Zoom] Ihre [!DNL Zoom] ein und klicken Sie auf **[!UICONTROL Anmelden]**.
-
-   ![](assets/add-zoom-as-a-launchpoint-service-6.png)
-
-1. Klicken Sie nach dem Schließen des Fensters auf **[!UICONTROL Erstellen]**.
-
-   ![](assets/add-zoom-as-a-launchpoint-service-7.png)
-
-Ihr [!DNL Zoom]-Konto wird jetzt mit Marketo synchronisiert und befindet sich im Bereich [!UICONTROL LaunchPoint].
+Ihr [!DNL Zoom]-Konto ist jetzt mit Marketo synchronisiert.
 
 >[!CAUTION]
 >
@@ -69,4 +65,4 @@ Ihr [!DNL Zoom]-Konto wird jetzt mit Marketo synchronisiert und befindet sich im
 
 >[!MORELIKETHIS]
 >
->Erfahren Sie, wie Sie [ein Ereignis mit erstellen [!DNL Zoom]](/help/marketo/product-docs/demand-generation/events/create-an-event/create-an-event-with-zoom.md).
+>Erfahren Sie, wie Sie [ein Ereignis mit [!DNL Zoom]](/help/marketo/product-docs/demand-generation/events/create-an-event/create-an-event-with-zoom.md) erstellen.
