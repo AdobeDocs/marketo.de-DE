@@ -47,10 +47,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e8a199f7105f301b7328def28ea172da00285da9
+source-git-commit: b7516e5be62107018699918237adcb7777f71777
 workflow-type: tm+mt
-source-wordcount: '1338'
-ht-degree: 18%
+source-wordcount: '1384'
+ht-degree: 20%
 ---
 # Beschreibungen der Rollenberechtigungen {#descriptions-of-role-permissions}
 
@@ -64,7 +64,7 @@ Einige zusätzliche Informationen zu Berechtigungen:
 
 ## Verfügbare Berechtigungen {#available-permissions}
 
-Wenn Sie [eine Rolle erstellen oder bearbeiten](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md) können Sie durch Aktivieren der entsprechenden Kontrollkästchen auswählen, welche der folgenden Berechtigungen für diese Rolle zulässig sein sollen.
+Wenn Sie [eine Rolle erstellen oder bearbeiten](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md), können Sie durch Aktivieren der entsprechenden Kontrollkästchen auswählen, welche der folgenden Berechtigungen für diese Rolle zulässig sein sollen.
 
 ![](assets/descriptions-of-role-permissions-1.png)
 
@@ -81,8 +81,8 @@ Einstellungen im Abschnitt Mein Konto von Admin anzeigen und ändern.
 * Zugriff auf CAPTCHA - Zugriff auf den CAPTCHA-Bildschirm
 * Zugriff auf Kanäle - Ermöglicht Benutzenden nur Zugriff, um das Kanal-Tag zu ändern, nicht auf andere benutzerdefinierte Tags
 * Kommunikationsbeschränkung - Ermöglicht Benutzenden Zugriff, um eine Kommunikationsbeschränkung in Admin zu aktivieren
-* Zugriff auf CRM : Ermöglicht Benutzenden in Admin Zugriff auf das CRM, z. B. [!DNL Salesforce] oder [!DNL Microsoft Dynamics]
-* `Data.com` - Ermöglicht Benutzern Zugriff auf die Flussaktion Data.com
+* Zugriff auf CRM - Ermöglicht Benutzenden Zugriff auf das CRM, z. B. [!DNL Salesforce] oder [!DNL Microsoft Dynamics], in Admin
+* Zugriff `Data.com` - Ermöglicht Benutzern Zugriff auf die Flussaktion Data.com
 * Zugriff auf E-Mail-Admin : Ermöglicht Benutzenden den Zugriff auf E-Mail-Admin, um Standardeinstellungen wie Abmelde- und Branding-Domains zu ändern
 * Zugriff auf Event-Partner : Ermöglicht Benutzern Zugriff auf LaunchPoint in Admin
 * Zugriff auf Experience Cloud Audience Sharing : Ermöglicht Benutzenden den Zugriff zum Synchronisieren einer Audience von Adobe Experience Cloud mit Marketo Engage
@@ -95,7 +95,7 @@ Einstellungen im Abschnitt Mein Konto von Admin anzeigen und ändern.
 * Zugriff auf ein neues Erlebnis - Ermöglicht Benutzenden den Zugriff auf den Bildschirm Neues Erlebnis .
 * Zugriff auf benutzerdefinierte Marketo-Aktivitäten - Ermöglicht Benutzenden Zugriff auf benutzerdefinierte Marketo-Aktivitäten in Admin
 * Zugriff auf benutzerdefiniertes Marketo-Objekt - Ermöglicht Benutzern Zugriff auf benutzerdefinierte Marketo-Objekte in Admin
-* [!DNL Munchkin] - Ermöglicht Benutzenden Zugriff auf [!DNL Munchkin] in Admin, um Trackingcode, Personenverfolgung und API-Konfiguration festzulegen
+* Zugriff [!DNL Munchkin] - Ermöglicht Benutzenden Zugriff auf [!DNL Munchkin] in Admin, um Trackingcode, Personenverfolgung und API-Konfiguration zu aktivieren
 * Zugriff auf prädiktive Zielgruppen : Ermöglicht Benutzern Zugriff auf den Bildschirm Prädiktive Zielgruppen .
 * Zugriff auf die Analyse des Umsatzzyklus : Ermöglicht Benutzern den Zugriff auf die Analyse des Umsatzzyklus in Admin, um die Synchronisierungszusammenfassung und -zuordnung festzulegen
 * Zugriffsrollen - Ermöglicht Benutzenden Zugriff zum Verwalten und Bearbeiten von Rollen, jedoch nicht Benutzern
@@ -113,7 +113,10 @@ Einstellungen im Abschnitt Mein Konto von Admin anzeigen und ändern.
 
 Ermöglicht Benutzenden mit der **Nur API** **Rolle** Zugriff auf die unten aufgeführten einzelnen APIs.
 
+* Zugriff auf User Management-API
+* Kampagne aktivieren
 * Assets genehmigen
+* Kampagne deaktivieren
 * Ausführen von Kampagne
 * Schreibgeschützte Aktivität
 * Metadaten der schreibgeschützten Aktivität
@@ -121,9 +124,13 @@ Ermöglicht Benutzenden mit der **Nur API** **Rolle** Zugriff auf die unten aufg
 * Schreibgeschützte Kampagne
 * Schreibgeschütztes Unternehmen
 * Schreibgeschütztes benutzerdefiniertes Objekt
-* Schreibgeschützte Person
+* Schreibgeschützter benutzerdefinierter Objekttyp
 * Schreibgeschütztes benanntes Konto
+* Schreibgeschützte Liste benannter Konten
 * Schreibgeschützte Geschäftschance
+* Schreibgeschützte Person
+* Schreibgeschützte Platform Insight-Metriken
+* Schreibgeschützte Umleitungsregeln
 * Schreibgeschützter Vertriebsmitarbeiter
 * Aktivität mit Lese-/Schreibzugriff
 * Metadaten der Aktivität mit Lese-/Schreibzugriff
@@ -131,10 +138,14 @@ Ermöglicht Benutzenden mit der **Nur API** **Rolle** Zugriff auf die unten aufg
 * Kampagne mit Lese-/Schreibzugriff
 * Unternehmen mit Lese-/Schreibzugriff
 * Objekt mit Lese-/Schreibzugriff
-* Lese-/Schreib-Person
 * Benanntes Konto mit Lese-/Schreibzugriff
+* Liste benannter Konten mit Lese-/Schreibzugriff
 * Vertriebschance mit Lese-/Schreibzugriff
+* Lese-/Schreib-Person
+* Schreib-Lese-Umleitungsregeln
 * Vertriebsmitarbeiter mit Lese-/Schreibzugriff
+* Schema mit Lese-/Schreibzugriff – Benutzerdefiniertes Feld
+* Standardfeld für Lese-/Schreibschemas
 
 ## Auf Analytics zugreifen {#access-analytics}
 
@@ -157,7 +168,7 @@ Ermöglicht Benutzenden den Zugriff auf die Registerkarte „Design Studio“ un
 
 * Auf E-Mail zugreifen
   * E-Mail bearbeiten - Ermöglicht Benutzern das Bearbeiten, Erstellen und Klonen von E-Mails
-    * Operative E-Mails erstellen und bearbeiten - Ermöglicht Benutzern das Erstellen und/oder Bearbeiten operativer E-Mails. Siehe: [E-Mail funktionsfähig machen](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/make-an-email-operational.md)
+    * Operative E-Mails erstellen und bearbeiten - Ermöglicht Benutzern das Erstellen und/oder Bearbeiten operativer E-Mails. Siehe: [E-Mail betriebsbereit machen](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/make-an-email-operational.md)
 
     * E-Mail genehmigen - Ermöglicht Benutzern das Genehmigen von E-Mails.
     * E-Mail löschen - Ermöglicht Benutzern das Löschen von E-Mails.
@@ -224,7 +235,7 @@ Anzeigen der Datenbank sowie Anzeigen und Bearbeiten von Smart-/Static-Listen.
 * Benutzerdefiniertes Objekt importieren
 * Liste importieren
 * Personen zusammenführen
-* Einzelflussaktionen ausführen - Ermöglicht Benutzern das Ausführen **Flussschritts „Datenwert ändern** für Personen aus der Datenbank
+* Einzelflussaktionen ausführen - Ermöglicht Benutzern das Ausführen des Flussschritts **Datenwert ändern** für Personen aus der Datenbank
 
 * Opportunity-Daten anzeigen - Blendet die Opportunity-Informationen auf der Personendetailseite aus.
 
