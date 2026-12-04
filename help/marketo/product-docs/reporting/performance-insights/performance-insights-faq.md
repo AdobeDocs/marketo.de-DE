@@ -23,14 +23,12 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 1391
-ht-degree: 1%
-
+source-wordcount: '1388'
+ht-degree: 0%
 ---
-
-# [!UICONTROL Performance Insights] FAQs {#performance-insights-faq}
+# [!UICONTROL Häufig gestellte Fragen zu Performance Insights] {#performance-insights-faq}
 
 ## Was ist die Definition von „Erfolg“ auf der Registerkarte [!UICONTROL Interaktion]? {#what-is-the-definition-of-success-in-the-engagement-tab}
 
@@ -72,13 +70,13 @@ Sie erhalten Zugriff auf Attributionseinstellungen, wenn Sie MPI haben, unabhän
 
 MPI berechnet, ob alle Ihre Opportunitys in Analytics einbezogen werden oder nicht. Andernfalls werden Sie aufgefordert, eine Änderung Ihrer Attributionseinstellungen (explizit, implizit, Hybrid) zu erwägen, um weitere Opportunitys einzuschließen.
 
-Möglicherweise fehlen auch Opportunitys aufgrund fehlender Programmkosten in Ihren Programmen. Überprüfen Sie das Analytics-Verhalten Ihrer Programme. Sie können Folgendes sein:
+Möglicherweise fehlen auch Opportunities aufgrund fehlender Programmkosten in Ihren Programmen. Überprüfen Sie das Analytics-Verhalten Ihrer Programme. Sie können Folgendes sein:
 
 1. Standard : Das Standardverhalten ist, dass das Programm NUR dann in MPI enthalten ist, wenn mindestens ein Zeitraum mit Kosten verbunden ist, auch wenn ein Zeitraum ohne Dollarzuweisung vorhanden ist.
 
 1. Inklusiv : Mit dieser Option wird sichergestellt, dass das Programm in MPI verfügbar ist, unabhängig davon, ob Sie einen Kostenzeitraum einbezogen haben oder nicht.
 
-1. [Operativ](/help/marketo/product-docs/core-marketo-concepts/programs/working-with-programs/best-practice-how-to-organize-your-programs.md#operational-programs) - Diese Option führt dazu, dass das Programm nicht im MPI angezeigt wird.
+1. [Operativ](/help/marketo/product-docs/core-marketo-concepts/programs/working-with-programs/best-practice-how-to-organize-your-programs.md#operational-programs) - Diese Option führt dazu, dass das Programm nicht in MPI angezeigt wird.
 
 >[!NOTE]
 >
@@ -93,7 +91,7 @@ Zwei Hauptgründe, warum Sie Chancen in MPI verpassen könnten, sind:
 
 MPI berechnet, ob alle Ihre Opportunitys in Analytics einbezogen werden oder nicht. Andernfalls werden Sie aufgefordert, eine Änderung Ihrer Attributionseinstellungen (explizit, implizit, Hybrid) zu erwägen, um weitere Opportunitys einzuschließen.
 
-Möglicherweise fehlen auch Opportunitys aufgrund fehlender Programmkosten in Ihren Programmen. Der Warnhinweis wird angezeigt, zeigt Ihnen jedoch nicht an, welche Programme Kosten vermissen. Bitte überprüfen Sie Ihre Programmeinrichtung, um Kosten einzubeziehen, um sicherzustellen, dass alle Ihre Programme und Möglichkeiten im MPI enthalten sind.
+Möglicherweise fehlen auch Opportunities aufgrund fehlender Programmkosten in Ihren Programmen. Der Warnhinweis wird angezeigt, zeigt Ihnen jedoch nicht an, welche Programme Kosten vermissen. Bitte überprüfen Sie Ihre Programmeinrichtung, um Kosten einzubeziehen, um sicherzustellen, dass alle Ihre Programme und Möglichkeiten im MPI enthalten sind.
 
 ## Warum werden im Interaktions-Dashboard keine benutzerdefinierten Felder, Opportunity-Typen und ABM-Filter angezeigt? {#why-do-i-not-see-custom-fields-opportunity-type-and-abm-filters-on-the-engagement-dashboard}
 
@@ -101,7 +99,7 @@ Benutzerdefinierte Felder, Opportunity-Typ und ABM-Filter sind alle Attribute, d
 
 ## Ich möchte ein benutzerdefiniertes Salesforce-Opportunity-Feld anstelle des standardmäßigen Salesforce-Opportunity-Summenfelds für die Umsatzberichterstattung verwenden. Erlaubt mir das MPI? {#i-want-to-use-a-custom-salesforce-opportunity-field-for-revenue-reporting-instead-of-the-standard-salesforce-opportunity-amount-field-will-mpi-allow-me-to-do-that}
 
-Ja. [Der Marketo-](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de) kann das Feld „Opportunity-Betrag“ von Marketo einem benutzerdefinierten Salesforce-Opportunity-Feld zuordnen, solange der Feldtyp „Währung“ ist. Da MPI auf das Marketo Opportunity-Summenfeld verweist, kann MPI die Daten aus dem neu zugeordneten benutzerdefinierten Salesforce-Feld verwenden.
+Ja. Der [Marketo-Support](https://experienceleague.adobe.com/support/v2/) kann das Feld „Opportunity-Betrag“ von Marketo einem benutzerdefinierten Salesforce-Opportunity-Feld zuordnen, solange der Feldtyp „Währung“ ist. Da MPI auf das Marketo Opportunity-Summenfeld verweist, kann MPI die Daten aus dem neu zugeordneten benutzerdefinierten Salesforce-Feld verwenden.
 
 >[!NOTE]
 >
@@ -123,7 +121,7 @@ Ja. MPI lässt sich mit [Marketo TAM](https://docs.marketo.com/display/DOCS/Acco
 
 ## Ist Attribution beim Kauf von MPI sofort verfügbar? {#is-attribution-instantly-available-when-i-purchase-mpi}
 
-Die Attributionsfunktionen von Marketo stehen unseren Kunden beim Kauf von MPI zur Verfügung. Es [&#x200B; jedoch eine &#x200B;](/help/marketo/product-docs/reporting/performance-insights/setting-up-performance-insights.md) Einrichtung erforderlich, um sicherzustellen, dass Opportunities und Programmdaten korrekt in das MPI fließen.
+Die Attributionsfunktionen von Marketo stehen unseren Kunden beim Kauf von MPI zur Verfügung. [Es ist jedoch eine ordnungsgemäße Einrichtung](/help/marketo/product-docs/reporting/performance-insights/setting-up-performance-insights.md) erforderlich, um sicherzustellen, dass Opportunities und Programmdaten ordnungsgemäß in das MPI fließen.
 
 ## Was muss ich tun, um Attribution einzurichten? {#what-do-i-have-to-do-to-set-up-attribution}
 
@@ -144,7 +142,7 @@ Die Attributionsfunktionen von Marketo stehen unseren Kunden beim Kauf von MPI z
 
 >[!TIP]
 >
->Alle erforderlichen Einrichtungsschritte werden in [diesem Artikel) &#x200B;](/help/marketo/product-docs/reporting/performance-insights/setting-up-performance-insights.md).
+>Alle erforderlichen Einrichtungsschritte werden in [diesem Artikel](/help/marketo/product-docs/reporting/performance-insights/setting-up-performance-insights.md) beschrieben.
 
 ## Was ist der Unterschied zwischen MPI und dem Programm-Analyzer? {#whats-the-difference-between-mpi-and-the-program-analyzer}
 

@@ -22,12 +22,12 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '416'
-ht-degree: 3%
+source-wordcount: '413'
+ht-degree: 2%
 ---
-# [!DNL Sales Insight] für Marketo-Administratoren {#sales-insight-page-for-marketo-admins}
+# [!DNL Sales Insight]-Seite für Marketo-Administratoren {#sales-insight-page-for-marketo-admins}
 
 Marketo-Administratoren verfügen über bestimmte Berechtigungen in [!DNL Sales Insight]. Erfahren Sie unten, was sie sind.
 
@@ -45,24 +45,24 @@ Diese Anmeldeinformationen werden verwendet, um Ihr [!DNL Salesforce]-Konto mit 
 
 ## Einstellungen für Personenbewertung {#person-score-settings}
 
-* **[!UICONTROL Sterne]**: Sterne stehen für den Gesamtwert aller Leads im Vergleich zu anderen Leads.
+* **[!UICONTROL Sterne]**: Sterne stellen im Vergleich zu anderen Leads die Gesamtbewertung dar.
 * **[!UICONTROL Flammen]**: Flammen stellen eine Dringlichkeit dar - wie sehr sich die Bewertung eines Leads in letzter Zeit geändert hat.
 
 Standardmäßig verwendet [!DNL Marketo Sales Insight] das Feld Lead-Bewertung zur Berechnung von Sternen und Flammen. Wenn Sie jedoch ein anderes Feld auswählen möchten, sehen Sie folgendes:
 
-1. Klicken Sie im **[!UICONTROL Admin]**-Bereich von Marketo auf **[!UICONTROL Sales Insight]**.
+1. Klicken Sie im Bereich **[!UICONTROL Admin]** von Marketo auf **[!UICONTROL Sales Insight]**.
 
    ![](assets/four.png)
 
-1. Klicken [!UICONTROL &#x200B; unter „Lead]Bewertungseinstellungen“ auf **[!UICONTROL Bearbeiten]**.
+1. Klicken Sie unter [!UICONTROL Lead-Bewertungseinstellungen] auf **[!UICONTROL Bearbeiten]**.
 
    ![](assets/five.png)
 
-1. Wählen Sie das Feld aus, das Sie für Sterne verwenden möchten.
+1. Select : Das Feld, das Sie für Sterne verwenden möchten.
 
    ![](assets/six.png)
 
-1. Wählen Sie das Feld aus, das Sie für Flammen verwenden möchten.
+1. Select : Das Feld, das Sie für Flammen verwenden möchten.
 
    ![](assets/seven.png)
 
@@ -72,7 +72,7 @@ Standardmäßig verwendet [!DNL Marketo Sales Insight] das Feld Lead-Bewertung z
 
    >[!TIP]
    >
-   >Wenn Sie noch keine benutzerdefinierten Bewertungsfelder haben, sehen Sie hier, wie Sie [erstellen](/help/marketo/product-docs/administration/field-management/create-a-custom-field-in-marketo.md).
+   >Wenn Sie noch keine benutzerdefinierten Bewertungsfelder haben, sehen Sie hier, wie Sie sie [erstellen](/help/marketo/product-docs/administration/field-management/create-a-custom-field-in-marketo.md).
 
    >[!MORELIKETHIS]
    >
@@ -84,24 +84,24 @@ Standardmäßig verwendet [!DNL Marketo Sales Insight] das Feld Lead-Bewertung z
 
 **Abmeldeeinstellungen:**
 
-Sie können aus den folgenden Abmeldeeinstellungen für „Keine Vorlage, &quot;[!UICONTROL Standard-E-Mails] und [!UICONTROL Operative E-Mails“ &#x200B;]
+Folgende Abmeldeeinstellungen stehen für [!UICONTROL Keine Vorlage], [!UICONTROL Standard-E-Mails] und [!UICONTROL Operative E-Mails] zur Auswahl
 
-* [!UICONTROL Respektieren Sie die Abmeldeeinstellung]
-* [!UICONTROL Respektieren Sie die Abmeldeeinstellungen, wenn mehr als 1 Empfänger vorhanden ist]
-* [!UICONTROL Respektieren Sie die Abmeldeeinstellungen, wenn mehr als 5 Empfänger]
+* [!UICONTROL Einstellung zum Abmelden respektieren]
+* [!UICONTROL Abmeldeeinstellungen berücksichtigen, wenn mehr als 1 Empfänger]
+* [!UICONTROL Einstellungen für die Abmeldung respektieren, wenn mehr als 5 Empfänger]
 * [!UICONTROL Abmeldeeinstellungen ignorieren]
 
-**Sperren von Vorlagen aktivieren:**
+**Möglichkeit zum Sperren von Vorlagen aktivieren:**
 
 Wenn diese Option aktiviert ist, können MSI-Benutzer beim Senden von E-Mails über [!DNL Salesforce] keine Vorlagen bearbeiten
 
 **RSS-Feed aktivieren:**
 
-Wenn diese Option aktiviert ist, können MSI-Benutzer ihren Lead-Feed in einem RSS-Feed anzeigen (zusätzlich zum Lead-Feed in [!DNL Salesforce]). RSS-Feed kann nur funktionieren, wenn die Funktion &quot;[!UICONTROL Token-]&quot; deaktiviert ist.
+Wenn diese Option aktiviert ist, können MSI-Benutzer ihren Lead-Feed in einem RSS-Feed anzeigen (zusätzlich zum Lead-Feed in [!DNL Salesforce]). Der RSS-Feed kann nur funktionieren, wenn die Funktion &quot;[!UICONTROL Token-Gültigkeit]&quot; deaktiviert ist.
 
-**Token-Ablauf:**
+Gültigkeit des **Tokens:**
 
-Der Ablauf von Token wird im Feature Manager gesteuert. Um ihn aktivieren/deaktivieren zu lassen, wenden Sie sich an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de). Wenn diese Option aktiviert ist, laufen alle Marketo-Token innerhalb von 10 Minuten ab. Wenn deaktiviert, laufen Marketo-Token nicht ab.
+Der Ablauf von Token wird im Feature Manager gesteuert. Wenden Sie sich zur Aktivierung/Deaktivierung an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/). Wenn diese Option aktiviert ist, laufen alle Marketo-Token innerhalb von 10 Minuten ab. Wenn deaktiviert, laufen Marketo-Token nicht ab.
 
 Token, die vor der Aktivierung der Token-Gültigkeit generiert wurden, müssen nicht über eine Ablaufzeit verfügen, um sie zu validieren, sodass sie nicht ablaufen, selbst wenn die Funktion derzeit aktiviert ist.
 

@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Data quality
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '234'
-ht-degree: 5%
+source-wordcount: '231'
+ht-degree: 2%
 ---
 # Modelle und Erkenntnisse {#models-and-insights}
 
@@ -30,13 +30,13 @@ Die Leistung Ihrer Modelle hängt von der Qualität und Vollständigkeit der Ein
 
 Verwenden Sie Folgendes, um den Zustand Ihres Modells zu bewerten.
 
-Navigieren Sie im Bereich **[!UICONTROL Admin]** von Marketo Engage zum Abschnitt **[!UICONTROL Modelle]** **[!UICONTROL Datenintegrität]** unter Prädiktive Zielgruppen. Hier werden alle Modelle und deren Status angezeigt.
+Navigieren Sie im Bereich **[!UICONTROL Admin]** von Marketo Engage zum Abschnitt **[!UICONTROL Modelle und Datenintegrität]** unter **[!UICONTROL Prognostizierende Zielgruppen]**. Hier werden alle Modelle und deren Status angezeigt.
 
 ![Bild eins](assets/models-and-insights-1.png)
 
-* **Trainings-Status**: Gibt an, ob Ihr Modell aktiv trainiert (Prognosen werden verbessert). Das Training findet automatisch alle zwei Wochen statt. Bei allen Modellen, die _Verarbeitung_ aufweisen, kann die Fertigstellung bis zu 24 Stunden dauern. Wenden _sich bei (fehlgeschlagenen_ Modellen an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de){target="_blank"}.
+* **Trainings-Status**: Gibt an, ob Ihr Modell aktiv trainiert (Prognosen werden verbessert). Das Training findet automatisch alle zwei Wochen statt. Bei allen Modellen, die _verarbeitet werden_, kann die Fertigstellung bis zu 24 Stunden dauern. Wenden Sie sich bei _fehlgeschlagenen_ Modellen an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 * **Scoring-Status**: Gibt an, ob Ihr Modell aktiv Prognosen (Wahrscheinlichkeitsprozentsätze) für Programmmitglieder berechnet.
-* **Leistung**: Kategorisierung der Modellintegrität auf der Grundlage von Datenvollständigkeit und Datenqualität (siehe unten).
+* **Leistung**: Kategorisierung der Konsistenz Ihres Modells auf der Grundlage von Datenvollständigkeit und Datenqualität (siehe unten).
 * **Datenvollständigkeit**: Prozentsatz der Datenattribute, die vorhanden/vollständig sind.
 * **Datenqualität**: Prozentsatz der Attribute, die gute, verwendbare Daten enthalten.
 * **Zuletzt trainiert**: Das Datum des Modells, das aus der Bewertung zwischen dem aktuellen Modell und dem neuen Modell, das alle zwei Wochen trainiert wird, am besten hervorgeht.

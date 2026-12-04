@@ -33,10 +33,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '553'
-ht-degree: 76%
+source-wordcount: '547'
+ht-degree: 74%
 ---
 # Grundlegendes zu Arbeitsbereichen und Personen-Partitionen&#x200B; {#understanding-workspaces-and-person-partitions}
 
@@ -44,7 +44,7 @@ ht-degree: 76%
 
 >[!CAUTION]
 >
->Die Einrichtung von Arbeitsbereichen kann komplex sein. Wenden Sie sich an den [Marketo](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de)Support, um herauszufinden, ob er für Sie geeignet ist.
+>Die Einrichtung von Arbeitsbereichen kann komplex sein. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/), um herauszufinden, ob er für Sie geeignet ist.
 
 Arbeitsbereiche sind separate Bereiche in Marketo, die Marketing-Assets wie Programme, Landingpages, E-Mails und mehr enthalten. Sie können von mehreren Personen verwendet werden. Jede Benutzerin und jeder Benutzer hat Zugriff auf einen oder mehrere Arbeitsbereiche.
 
@@ -61,7 +61,7 @@ Arbeitsbereiche sind separate Bereiche in Marketo, die Marketing-Assets wie Prog
 
 >[!NOTE]
 >
->Erfahren Sie, wie [einen neuen Arbeitsbereich erstellen](/help/marketo/product-docs/administration/workspaces-and-person-partitions/create-a-new-workspace.md).
+>Erfahren Sie, wie Sie [einen neuen Arbeitsbereich erstellen](/help/marketo/product-docs/administration/workspaces-and-person-partitions/create-a-new-workspace.md).
 
 ## Freigeben über Arbeitsbereiche hinweg {#sharing-across-workspaces}
 
@@ -136,7 +136,7 @@ Um Assets in einen neuen Arbeitsbereich zu verschieben, legen Sie sie in einem O
 
 ## Personen-Partitionen {#person-partitions}
 
-Personen-Partitionen funktionieren wie separate Datenbanken. Jede Partition enthält ihre eigenen Personen, die nicht dedupliziert oder mit anderen Partitionen vermischt werden. Wenn für Ihren geschäftlichen Anwendungsfall doppelte Einträge mit derselben E-Mail-Adresse erforderlich sind, wenden Sie sich an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de).
+Personen-Partitionen funktionieren wie separate Datenbanken. Jede Partition enthält ihre eigenen Personen, die nicht dedupliziert oder mit anderen Partitionen vermischt werden. Wenn für Ihren geschäftlichen Anwendungsfall doppelte Einträge mit derselben E-Mail-Adresse erforderlich sind, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/).
 
 Sie können Personen-Partitionen [Arbeitsbereichen](create-a-new-workspace.md) in den folgenden Konfigurationen zuweisen:
 

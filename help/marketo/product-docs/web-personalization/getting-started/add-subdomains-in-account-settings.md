@@ -18,20 +18,20 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '168'
-ht-degree: 8%
+source-wordcount: '165'
+ht-degree: 4%
 ---
 # Hinzufügen von Subdomains in [!UICONTROL Kontoeinstellungen] {#add-subdomains-in-account-settings}
 
-So fügen Sie in den Kontoeinstellungen Subdomains zu Ihren primären [!UICONTROL &#x200B; hinzu]. Auf diese Weise können Sie Subdomains verwalten, die sich auf das spezifische RTP-JavaScript Ihrer primären Domain beziehen. Es wird empfohlen, das [!DNL Javascript]-Tag für alle hinzugefügten Subdomains bereitzustellen.
+So fügen Sie in den [!UICONTROL Kontoeinstellungen] Subdomains zu Ihren primären Domains hinzu: Auf diese Weise können Sie Subdomains verwalten, die sich auf das spezifische RTP-JavaScript Ihrer primären Domain beziehen. Es wird empfohlen, das Tag [!DNL Javascript] für alle hinzugefügten Subdomains bereitzustellen.
 
-1. Navigieren Sie in Web Personalization zu **[!UICONTROL Kontoeinstellungen]**.
+1. Wechseln Sie in Web Personalization zu **[!UICONTROL Kontoeinstellungen]**.
 
    ![](assets/image2014-12-1-23-3-12.png)
 
-1. Auf der Seite „Domain-Konfiguration“ wird eine Liste aller primären Domains angezeigt, die mit Ihrem Konto verknüpft sind. In jedem Abschnitt wird zuerst die primäre Domain aufgeführt (siehe unten), gefolgt von allen Subdomains. Klicken Sie **[!UICONTROL Subdomain hinzufügen]**.
+1. Auf der Seite „Domain-Konfiguration“ wird eine Liste aller primären Domains angezeigt, die mit Ihrem Konto verknüpft sind. In jedem Abschnitt wird zuerst die primäre Domain aufgeführt (siehe unten), gefolgt von allen Subdomains. Klicken Sie auf **[!UICONTROL Subdomain hinzufügen]**.
 
    ![](assets/highlightprimary2.png)
 
@@ -39,7 +39,7 @@ So fügen Sie in den Kontoeinstellungen Subdomains zu Ihren primären [!UICONTRO
 
    ![](assets/add.png)
 
-1. Geben Sie die Subdomain-URL ein. Klicken Sie auf **[!UICONTROL Hinzufügen]** oder **[!UICONTROL Löschen]**, um Ihre Liste der Subdomains zu verwalten, und klicken Sie anschließend **[!UICONTROL OK]**, wenn Sie fertig sind.
+1. Geben Sie die Subdomain-URL ein. Klicken Sie auf **[!UICONTROL Hinzufügen]** oder **[!UICONTROL Löschen]**, um Ihre Liste der Subdomains zu verwalten, und klicken Sie anschließend auf **[!UICONTROL OK]**.
 
    ![](assets/newsubdomain.png)
 
@@ -49,4 +49,4 @@ So fügen Sie in den Kontoeinstellungen Subdomains zu Ihren primären [!UICONTRO
 
    >[!NOTE]
    >
-   >Wenn Sie Ihrem Konto _primäre_ Domains hinzufügen möchten, wenden Sie sich an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de).
+   >Wenn Sie _primäre_ Domains zu Ihrem Konto hinzufügen möchten, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/).

@@ -21,13 +21,11 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 255
-ht-degree: 5%
-
+source-wordcount: '252'
+ht-degree: 2%
 ---
-
 # Genehmigen einer Segmentierung {#approve-a-segmentation}
 
 Eine Segmentierung muss genehmigt werden, bevor sie verwendet werden kann.
@@ -35,29 +33,29 @@ Eine Segmentierung muss genehmigt werden, bevor sie verwendet werden kann.
 >[!PREREQUISITES]
 >
 >* [Segmentierung erstellen](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md)
->* [Definieren von Segmentregeln](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/define-segment-rules.md)
+>* [Segmentregeln definieren](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/define-segment-rules.md)
 
 >[!NOTE]
 >
 >Es können maximal 20 Segmentierungen gleichzeitig genehmigt werden.
 
-1. Navigieren Sie zur **[!UICONTROL Datenbank]**.
+1. Zur **[!UICONTROL Datenbank]** wechseln.
 
    ![](assets/approve-a-segmentation-1.png)
 
-1. Klicken Sie in der Segmentierung **[!UICONTROL Segmentierungsaktionen]** und dann **[!UICONTROL Genehmigen]**.
+1. Klicken Sie in der Segmentierung auf **[!UICONTROL Segmentierungsaktionen]** und dann auf **[!UICONTROL Genehmigen]**.
 
    ![](assets/approve-a-segmentation-2.png)
 
    >[!NOTE]
    >
-   >Der Status ändert sich in _Genehmigend_ während die Genehmigung ausgeführt wird.
+   >Der Status ändert sich in _Wird genehmigt_, während die Genehmigung ausgeführt wird.
 
    >[!CAUTION]
    >
    >Die Validierung kann je nach Größe der Datenbank einige Minuten bis zu einem oder zwei Tage dauern.
 
-1. Nach der Genehmigung ändert [!UICONTROL Status] von [!UICONTROL Genehmigend] in [!UICONTROL Genehmigt].
+1. Nach der Genehmigung ändert sich der [!UICONTROL Status] von [!UICONTROL Genehmigend] zu [!UICONTROL Genehmigt].
 
    ![](assets/approve-a-segmentation-3.png)
 
@@ -65,7 +63,7 @@ Eine Segmentierung muss genehmigt werden, bevor sie verwendet werden kann.
    >
    >Die Anzahl der Personen in jedem Segment wird in Klammern neben dem Segmentnamen angezeigt.
 
-1. Die **[!UICONTROL Personen]** in **[!UICONTROL Segment]** zeigt jetzt die endgültige Liste der Personen für das Segment an.
+1. Die Registerkarte **[!UICONTROL Personen]** im **[!UICONTROL Segment]** zeigt jetzt die endgültige Liste der Personen für das Segment an.
 
    ![](assets/approve-a-segmentation-4.png)
 
@@ -73,8 +71,8 @@ Eine Segmentierung muss genehmigt werden, bevor sie verwendet werden kann.
 >
 >Die Gesamtzahl der Segmente, die Sie in einer Segmentierung erstellen können, hängt von der Anzahl und dem Typ der verwendeten Filter sowie davon ab, wie komplex die Logik Ihrer Segmente ist. Sie können zwar mithilfe von Standardfeldern bis zu 100 Segmente erstellen, aber die Verwendung anderer Filtertypen kann die Komplexität erhöhen, und Ihre Segmentierung kann möglicherweise nicht genehmigt werden. Einige Beispiele sind: benutzerdefinierte Felder, Felder für Mitglieder der Liste, Felder für Lead-Inhaber und Umsatzstadien.
 >
->Wenn Sie während der Genehmigung eine Fehlermeldung erhalten und Unterstützung beim Reduzieren der Komplexität Ihrer Segmentierung benötigen, wenden Sie sich an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de).
+>Wenn Sie während der Genehmigung eine Fehlermeldung erhalten und Unterstützung beim Reduzieren der Komplexität Ihrer Segmentierung benötigen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/).
 
 >[!MORELIKETHIS]
 >
->[Verwenden von Segmentfiltern in einer Smart-Liste](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/use-segment-filters-in-a-smart-list.md)
+>[Segmentfilter in einer Smart-Liste verwenden](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/use-segment-filters-in-a-smart-list.md)

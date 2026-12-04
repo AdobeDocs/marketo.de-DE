@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '680'
-ht-degree: 36%
+source-wordcount: '677'
+ht-degree: 35%
 ---
 # E-Mail-Designer – Überblick {#overview}
 
@@ -47,7 +47,7 @@ E-Mail-Designer bietet eine moderne Alternative zum alten E-Mail-Editor mit eine
 
 +++Erfahren Sie, wie Sie auf den E-Mail-Designer zugreifen.
 
-Um auf die E-Mail-Designer zugreifen zu können, muss Ihr Marketo Engage-Abonnement auf das [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview) migriert werden. Wenn Ihre noch nicht migriert wurde, wenden Sie sich bitte an das Adobe Account Team (Ihren Account Manager) oder an den [Marketo Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de).
+Um auf die E-Mail-Designer zugreifen zu können, muss Ihr Marketo Engage-Abonnement auf das [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview) migriert werden. Wenn Ihre noch nicht migriert wurde, wenden Sie sich bitte an das Adobe Account Team (Ihren Account Manager) oder an den [Marketo Support](https://experienceleague.adobe.com/support/v2/).
 
 ### Hinzufügen von Benutzenden {#add-users}
 
