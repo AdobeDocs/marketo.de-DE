@@ -49,4 +49,4 @@ So fügen Sie in den [!UICONTROL Kontoeinstellungen] Subdomains zu Ihren primär
 
    >[!NOTE]
    >
-   >Wenn Sie _primäre_ Domains zu Ihrem Konto hinzufügen möchten, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/).
+   >Wenn Sie _primäre_ Domains zu Ihrem Konto hinzufügen möchten, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).

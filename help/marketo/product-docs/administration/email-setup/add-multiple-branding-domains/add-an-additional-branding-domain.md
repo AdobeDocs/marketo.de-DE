@@ -52,7 +52,7 @@ Fügen Sie eine zusätzliche Branding-Domain hinzu, wenn Sie mehrere Marken von 
 >
 >* _Primäre Domain festlegen_: Legen Sie diese als primäre Domain fest. Alle bestehenden nicht gesendeten E-Mails, die auf „Standard“ eingestellt sind, und alle neu erstellten E-Mails werden standardmäßig auf die primäre Domain festgelegt. Sie können dies [pro E-Mail überschreiben](/help/marketo/product-docs/administration/email-setup/add-multiple-branding-domains/overwrite-primary-domain-for-emails.md){target="_blank"}.
 >
->* _SSL-Zertifikat generieren_: Sie können bei der Erstellung der Domain ein SSL (Secure Sockets Layer) erstellen. Die erste Tracking-Domain initiiert eine einmalige Einrichtung der Infrastruktur, die einige Stunden dauern kann. Sie werden nach Abschluss benachrichtigt, und Sie können dann die erste Domain einrichten. Um SSL zu Ihren bestehenden Domains hinzuzufügen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+>* _SSL-Zertifikat generieren_: Sie können bei der Erstellung der Domain ein SSL (Secure Sockets Layer) erstellen. Die erste Tracking-Domain initiiert eine einmalige Einrichtung der Infrastruktur, die einige Stunden dauern kann. Sie werden nach Abschluss benachrichtigt, und Sie können dann die erste Domain einrichten. Um SSL zu Ihren bestehenden Domains hinzuzufügen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}.
 
 ## SSLs für bestehende Domains bearbeiten
 
@@ -98,19 +98,19 @@ Führen Sie diese Schritte aus, um SSL für Ihre bestehenden Domains zu aktivier
   </tr>
   <tr>
     <td><i>Unerwarteter Fehler beim Erstellen einer Domain. Bitte wenden Sie sich an den Support, um Hilfe zu erhalten.</i></td>
-    <td>Ein unerwarteter Fehler ist aufgetreten. Sammeln Sie Protokolle und Fehlerdetails und eskalieren Sie das Problem an den <a href="https://experienceleague.adobe.com/support/v2/" target="_blank">Marketo-Support</a>.</td>
+    <td>Ein unerwarteter Fehler ist aufgetreten. Sammeln Sie Protokolle und Fehlerdetails und eskalieren Sie das Problem an den <a href="https://experienceleague.adobe.com/support/v2/?lang=de" target="_blank">Marketo-Support</a>.</td>
   </tr>
 </tbody></table>
 
 ## Zu beachtende Punkte {#things-to-note}
 
-* **DNS-Zuordnung für die Domain zu Marketo Engage**: Vor dem Hinzufügen von Domains in der Benutzeroberfläche müssen Sie [CNAMEs einer von Marketo bereitgestellten Domain zuordnen](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
+* **DNS-Zuordnung für die Domain zu Marketo Engage**: Vor dem Hinzufügen von Domains in der Benutzeroberfläche müssen Sie [CNAMEs einer von Marketo bereitgestellten Domain zuordnen](https://experienceleague.adobe.com/de/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
 
-* **Benutzerdefinierte SSLs**: Wenn Sie eine benutzerdefinierte SSL benötigen, senden Sie ein [Support-Ticket](https://experienceleague.adobe.com/support/v2/){target="_blank"}. Verwenden Sie nicht das Kontrollkästchen „Self-Service“ für die SSL-Erstellung.
+* **Benutzerdefinierte SSLs**: Wenn Sie eine benutzerdefinierte SSL benötigen, senden Sie ein [Support-Ticket](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}. Verwenden Sie nicht das Kontrollkästchen „Self-Service“ für die SSL-Erstellung.
 
-* **Vorhandene SSLs**: Beim Hinzufügen einer Domain sucht das System nach bereits vorhandenen SSLs, die möglicherweise zuvor manuell erstellt wurden. Wenn diese Validierung auftritt, erstellen Sie Ihre Domain, ohne die SSL-Erstellung auszuwählen, und wenden Sie sich an den [Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}, um sie verbinden zu lassen.
+* **Vorhandene SSLs**: Beim Hinzufügen einer Domain sucht das System nach bereits vorhandenen SSLs, die möglicherweise zuvor manuell erstellt wurden. Wenn diese Validierung auftritt, erstellen Sie Ihre Domain, ohne die SSL-Erstellung auszuwählen, und wenden Sie sich an den [Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}, um sie verbinden zu lassen.
 
-* **Löschen von Domains**: Beim automatischen Löschen einer Domain **wird das SSL-Zertifikat nicht** gelöscht. Diese Schutzmechanismen verhindern Benutzerfehler, die dazu führen, dass eine Website über keine SSL-Zertifikate verfügt. Wenn Sie die SSL-Zertifikate entfernen möchten, [wenden Sie sich an den Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+* **Löschen von Domains**: Beim automatischen Löschen einer Domain **wird das SSL-Zertifikat nicht** gelöscht. Diese Schutzmechanismen verhindern Benutzerfehler, die dazu führen, dass eine Website über keine SSL-Zertifikate verfügt. Wenn Sie die SSL-Zertifikate entfernen möchten, [wenden Sie sich an den Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}.
 
 * Wenn die von Ihnen hinzugefügte Domain nicht als CNAME aufgeführt ist, wird die Möglichkeit zum Hinzufügen weiterer Marken-Tracking-Domains ausgeschlossen. Sie müssen eine vorhandene Domain bearbeiten und sicherstellen, dass es sich um einen CNAME-Eintrag und nicht beispielsweise um einen A-Eintrag handelt. Mit der Schaltfläche Hinzufügen wird nur dynamisch nach CNAME gesucht.
 

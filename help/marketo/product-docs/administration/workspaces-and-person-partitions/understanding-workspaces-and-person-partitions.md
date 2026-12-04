@@ -44,7 +44,7 @@ ht-degree: 74%
 
 >[!CAUTION]
 >
->Die Einrichtung von Arbeitsbereichen kann komplex sein. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/), um herauszufinden, ob er für Sie geeignet ist.
+>Die Einrichtung von Arbeitsbereichen kann komplex sein. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de), um herauszufinden, ob er für Sie geeignet ist.
 
 Arbeitsbereiche sind separate Bereiche in Marketo, die Marketing-Assets wie Programme, Landingpages, E-Mails und mehr enthalten. Sie können von mehreren Personen verwendet werden. Jede Benutzerin und jeder Benutzer hat Zugriff auf einen oder mehrere Arbeitsbereiche.
 
@@ -136,7 +136,7 @@ Um Assets in einen neuen Arbeitsbereich zu verschieben, legen Sie sie in einem O
 
 ## Personen-Partitionen {#person-partitions}
 
-Personen-Partitionen funktionieren wie separate Datenbanken. Jede Partition enthält ihre eigenen Personen, die nicht dedupliziert oder mit anderen Partitionen vermischt werden. Wenn für Ihren geschäftlichen Anwendungsfall doppelte Einträge mit derselben E-Mail-Adresse erforderlich sind, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/).
+Personen-Partitionen funktionieren wie separate Datenbanken. Jede Partition enthält ihre eigenen Personen, die nicht dedupliziert oder mit anderen Partitionen vermischt werden. Wenn für Ihren geschäftlichen Anwendungsfall doppelte Einträge mit derselben E-Mail-Adresse erforderlich sind, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).
 
 Sie können Personen-Partitionen [Arbeitsbereichen](create-a-new-workspace.md) in den folgenden Konfigurationen zuweisen:
 

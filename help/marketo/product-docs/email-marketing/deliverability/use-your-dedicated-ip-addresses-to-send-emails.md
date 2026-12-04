@@ -55,4 +55,4 @@ Um die langfristige Zustellbarkeit zu maximieren, bieten die Zustellbarkeitsbera
 
 >[!CAUTION]
 >
->Wenn eine hohe Anzahl von Bounces oder andere Probleme auftreten, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/). Um gezielteren Support zu erhalten und zu erfahren, wie Sie eine saubere Datenbank verwalten und die Interaktion mit Ihrem Programm verbessern können, können die E-Mail-Zustellbarkeitsberater von Marketo für ein individuelles Service-Paket hinzugezogen werden.
+>Wenn eine hohe Anzahl von Bounces oder andere Probleme auftreten, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de). Um gezielteren Support zu erhalten und zu erfahren, wie Sie eine saubere Datenbank verwalten und die Interaktion mit Ihrem Programm verbessern können, können die E-Mail-Zustellbarkeitsberater von Marketo für ein individuelles Service-Paket hinzugezogen werden.

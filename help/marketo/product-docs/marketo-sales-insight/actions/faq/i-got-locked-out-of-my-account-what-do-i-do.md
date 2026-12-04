@@ -17,4 +17,4 @@ ht-degree: 34%
 ---
 # Ich wurde von meinem Konto ausgesperrt. Was kann ich tun? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-Zurzeit können Sie Ihr Konto nur entsperren, indem Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/#) wenden.
+Zurzeit können Sie Ihr Konto nur entsperren, indem Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de#) wenden.

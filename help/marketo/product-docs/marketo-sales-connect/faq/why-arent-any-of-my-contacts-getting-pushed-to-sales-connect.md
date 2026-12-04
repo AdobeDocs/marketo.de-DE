@@ -18,4 +18,4 @@ ht-degree: 12%
 ---
 # Warum werden keine meiner Kontakte an [!DNL Sales Connect] gepusht? {#why-arent-any-of-my-contacts-getting-pushed-to-sales-connect}
 
-Wenn keine Kontakte übertragen wurden, liegt möglicherweise eine ungültige Verbindung von [!DNL Salesforce] vor. Zu Ihren [[!DNL Salesforce] Einstellungen](https://toutapp.com/login) wechseln, die Verbindung trennen und dann erneut verbinden. Geben Sie ihm etwa 20 Minuten, um es vollständig zurückzusetzen. Wenn es danach immer noch null ist, [senden Sie eine Anfrage](https://experienceleague.adobe.com/support/v2/#) an den Support.
+Wenn keine Kontakte übertragen wurden, liegt möglicherweise eine ungültige Verbindung von [!DNL Salesforce] vor. Zu Ihren [[!DNL Salesforce] Einstellungen](https://toutapp.com/login) wechseln, die Verbindung trennen und dann erneut verbinden. Geben Sie ihm etwa 20 Minuten, um es vollständig zurückzusetzen. Wenn es danach immer noch null ist, [senden Sie eine Anfrage](https://experienceleague.adobe.com/support/v2/?lang=de#) an den Support.

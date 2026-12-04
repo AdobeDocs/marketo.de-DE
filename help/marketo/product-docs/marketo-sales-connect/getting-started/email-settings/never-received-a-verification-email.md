@@ -22,4 +22,4 @@ Haben Sie die Bestätigungs-E-Mail nicht von uns erhalten?
 
 Stellen Sie zunächst sicher, dass sie sich nicht in Ihrem Spam-Ordner befindet.
 
-Wenn Sie die E-Mail dort nicht finden, wenden Sie sich bitte an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/).
+Wenn Sie die E-Mail dort nicht finden, wenden Sie sich bitte an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).

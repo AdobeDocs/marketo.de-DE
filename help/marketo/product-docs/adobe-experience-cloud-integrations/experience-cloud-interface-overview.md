@@ -70,7 +70,7 @@ Klicken Sie auf das Profilsymbol, um Ihre Sprache oder andere Einstellungen für
 
 **Ich kann mich über die Experience Cloud-Oberfläche nicht bei [!DNL Marketo Engage] anmelden. Was könnte das Problem sein?**
 
-Wenn Sie sich bei Adobe Experience Cloud anmelden können, aber dann den Fehler „Fehler beim Laden der Seite“ sehen, könnte das Problem aufseiten von [!DNL Marketo Engage] liegen. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/), um Hilfe zu erhalten.
+Wenn Sie sich bei Adobe Experience Cloud anmelden können, aber dann den Fehler „Fehler beim Laden der Seite“ sehen, könnte das Problem aufseiten von [!DNL Marketo Engage] liegen. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de), um Hilfe zu erhalten.
 
 **Wo sind der Benutzerverlauf, die globale Suche, die Marketo-Benachrichtigungen und der Task-Tray geblieben?**
 

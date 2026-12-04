@@ -34,7 +34,7 @@ Navigieren Sie im Bereich **[!UICONTROL Admin]** von Marketo Engage zum Abschnit
 
 ![Bild eins](assets/models-and-insights-1.png)
 
-* **Trainings-Status**: Gibt an, ob Ihr Modell aktiv trainiert (Prognosen werden verbessert). Das Training findet automatisch alle zwei Wochen statt. Bei allen Modellen, die _verarbeitet werden_, kann die Fertigstellung bis zu 24 Stunden dauern. Wenden Sie sich bei _fehlgeschlagenen_ Modellen an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+* **Trainings-Status**: Gibt an, ob Ihr Modell aktiv trainiert (Prognosen werden verbessert). Das Training findet automatisch alle zwei Wochen statt. Bei allen Modellen, die _verarbeitet werden_, kann die Fertigstellung bis zu 24 Stunden dauern. Wenden Sie sich bei _fehlgeschlagenen_ Modellen an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}.
 * **Scoring-Status**: Gibt an, ob Ihr Modell aktiv Prognosen (Wahrscheinlichkeitsprozentsätze) für Programmmitglieder berechnet.
 * **Leistung**: Kategorisierung der Konsistenz Ihres Modells auf der Grundlage von Datenvollständigkeit und Datenqualität (siehe unten).
 * **Datenvollständigkeit**: Prozentsatz der Datenattribute, die vorhanden/vollständig sind.

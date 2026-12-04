@@ -85,7 +85,7 @@ Beispiel:
 
 Benachrichtigen Sie Ihr Marketing-Team, wenn Sie diesen Prozess abgeschlossen haben.
 
-`4` **Kontaktieren des [Adobe-Supports](https://experienceleague.adobe.com/support/v2/){target="_blank"} zum Starten des Prozesses der Bereitstellung eines SIL-Zertifikats.**
+`4` **Kontaktieren des [Adobe-Supports](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"} zum Starten des Prozesses der Bereitstellung eines SIL-Zertifikats.**
 
 Dieser Prozess kann bis zu 3 Werktage dauern.
 
@@ -295,7 +295,7 @@ Es gibt zwei Arten der Ausrichtung für DMARC: DKIM-Ausrichtung und SPF-Ausricht
 
   * Konfigurieren Sie DMARC für die Rücksendepfad-Domain mit Branding.
 
-* Wenn Sie E-Mails von Marketo Engage über eine dedizierte IP-Adresse senden und den gebrandeten Rückgabepfad noch nicht implementiert haben oder nicht sicher sind, ob Sie dies haben, eröffnen Sie bitte ein Ticket beim [Adobe-Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+* Wenn Sie E-Mails von Marketo Engage über eine dedizierte IP-Adresse senden und den gebrandeten Rückgabepfad noch nicht implementiert haben oder nicht sicher sind, ob Sie dies haben, eröffnen Sie bitte ein Ticket beim [Adobe-Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}.
 
 * Wenn Sie E-Mails von Marketo Engage über einen freigegebenen IP-Pool senden, können Sie durch [Anwendung hier](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html){target="_blank"} sehen, ob Sie sich für vertrauenswürdige IPs qualifizieren. Der Rücksendepfad mit Branding wird denjenigen kostenlos angeboten, die E-Mails von vertrauenswürdigen Marketo Engage-IP-Adressen senden. Wenn Ihr Antrag für eine Teilnahme an diesem Programm genehmigt wurde, wenden Sie sich an den Adobe-Support, um den Rücksendepfad mit Branding einzurichten.
 

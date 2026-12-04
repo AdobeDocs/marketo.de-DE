@@ -26,7 +26,7 @@ ht-degree: 0%
 
 >[!CAUTION]
 >
->Wenn Sie für Ihre [!DNL Dynamics]-Synchronisation die Multifaktor-Authentifizierung (MFA) aktiviert haben, müssen Sie sie deaktivieren, damit [!DNL Dynamics] ordnungsgemäß mit Marketo synchronisiert werden kann. Weitere Informationen erhalten Sie beim [Marketo-Support](https://experienceleague.adobe.com/support/v2/).
+>Wenn Sie für Ihre [!DNL Dynamics]-Synchronisation die Multifaktor-Authentifizierung (MFA) aktiviert haben, müssen Sie sie deaktivieren, damit [!DNL Dynamics] ordnungsgemäß mit Marketo synchronisiert werden kann. Weitere Informationen erhalten Sie beim [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).
 
 ## Ausführen von „Synchronisierung validieren“ in Marketo {#run-validate-sync-in-marketo}
 

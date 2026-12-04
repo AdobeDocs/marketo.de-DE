@@ -36,7 +36,7 @@ Zusätzlich zur Arbeit in [!DNL Sales Connect] in einem Browser ist die Integrat
 
 ## Integration von [!DNL Sales Connect] und [!DNL Highspot] aktivieren {#enabling-the-sales-connect-and-highspot-integration}
 
-Wenn Sie die Integration von [!DNL Highspot] für Ihr Team aktivieren möchten, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/#).
+Wenn Sie die Integration von [!DNL Highspot] für Ihr Team aktivieren möchten, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de#).
 
 ## Verwendung der Integration {#how-to-use-the-integration}
 

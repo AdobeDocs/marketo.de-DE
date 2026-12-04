@@ -56,4 +56,4 @@ Jetzt können Sie [alle zusätzlichen Branding-Domains](/help/marketo/product-do
 
 >[!NOTE]
 >
->Wenn Sie eine vorhandene SSL aktualisieren oder entfernen müssen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+>Wenn Sie eine vorhandene SSL aktualisieren oder entfernen müssen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}.

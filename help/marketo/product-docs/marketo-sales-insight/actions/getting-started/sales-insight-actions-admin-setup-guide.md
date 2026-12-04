@@ -27,7 +27,7 @@ ht-degree: 3%
 
 >[!PREREQUISITES]
 >
->* Vergewissern Sie sich beim Adobe Account Team (Ihrem Account Manager), dass MSI Actions für Ihr Marketo Engage Account aktiviert wurde (wenn Sie keinen Account Manager haben, wenden Sie sich an den [Marketo Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}).
+>* Vergewissern Sie sich beim Adobe Account Team (Ihrem Account Manager), dass MSI Actions für Ihr Marketo Engage Account aktiviert wurde (wenn Sie keinen Account Manager haben, wenden Sie sich an den [Marketo Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}).
 >* Die Synchronisierung von Marketo und Salesforce muss eingerichtet sein.
 
 <table>

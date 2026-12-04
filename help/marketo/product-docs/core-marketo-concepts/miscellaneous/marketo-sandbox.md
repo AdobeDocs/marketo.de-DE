@@ -49,7 +49,7 @@ Eine Marketo-Sandbox kann nicht mit Ihrem regulären CRM-System synchronisiert w
 
 ## Instanzkopie {#instance-copy}
 
-Sie können einen Support-Fall senden, in dem eine einmalige Instanzkopie zum Ausfüllen Ihrer Sandbox angefordert wird. Die Instanzkopie bringt jedoch nicht _alles_ mit. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/), um weitere Informationen zu erhalten.
+Sie können einen Support-Fall senden, in dem eine einmalige Instanzkopie zum Ausfüllen Ihrer Sandbox angefordert wird. Die Instanzkopie bringt jedoch nicht _alles_ mit. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de), um weitere Informationen zu erhalten.
 
 >[!NOTE]
 >

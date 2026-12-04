@@ -35,7 +35,7 @@ Gehen Sie wie folgt vor, um die Personenpartition und Arbeitsbereichszuweisungen
 
 >[!CAUTION]
 >
->Arbeitsbereiche und Personenpartitionen können komplex sein. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}, um Hilfe bei der Einrichtung zu erhalten.
+>Arbeitsbereiche und Personenpartitionen können komplex sein. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}, um Hilfe bei der Einrichtung zu erhalten.
 
 1. Klicken Sie in „Meine Marketo&quot; auf **[!UICONTROL Admin]**.
 

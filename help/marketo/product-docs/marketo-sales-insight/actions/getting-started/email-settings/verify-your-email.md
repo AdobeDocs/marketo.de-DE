@@ -41,4 +41,4 @@ Wenn Sie eine nicht verifizierte E-Mail-Identität haben, führen Sie die folgen
 
 >[!NOTE]
 >
->Wenn Sie die Bestätigungs-E-Mail nicht erhalten, überprüfen Sie Ihren Spam-Ordner. Ist er nicht vorhanden, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/).
+>Wenn Sie die Bestätigungs-E-Mail nicht erhalten, überprüfen Sie Ihren Spam-Ordner. Ist er nicht vorhanden, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).

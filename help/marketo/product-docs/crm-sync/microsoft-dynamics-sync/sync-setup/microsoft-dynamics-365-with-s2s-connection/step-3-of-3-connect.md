@@ -34,7 +34,7 @@ Dies ist der letzte Schritt der Synchronisierung.
 
 >[!IMPORTANT]
 >
->Wenn Sie ein Upgrade von der einfachen Authentifizierung auf [!DNL OAuth] durchführen, müssen Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/) wenden, um Hilfe beim Aktualisieren der zusätzlichen Parameter zu erhalten. Durch Aktivierung dieser Funktion wird die Synchronisierung vorübergehend angehalten, bis neue Anmeldeinformationen eingegeben werden und die Synchronisierung erneut aktiviert wird. Die Funktion kann deaktiviert werden (bis April 2022), wenn Sie zum alten Authentifizierungsmodus zurückkehren möchten.
+>Wenn Sie ein Upgrade von der einfachen Authentifizierung auf [!DNL OAuth] durchführen, müssen Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de) wenden, um Hilfe beim Aktualisieren der zusätzlichen Parameter zu erhalten. Durch Aktivierung dieser Funktion wird die Synchronisierung vorübergehend angehalten, bis neue Anmeldeinformationen eingegeben werden und die Synchronisierung erneut aktiviert wird. Die Funktion kann deaktiviert werden (bis April 2022), wenn Sie zum alten Authentifizierungsmodus zurückkehren möchten.
 
 >[!NOTE]
 >

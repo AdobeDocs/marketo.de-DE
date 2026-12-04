@@ -21,7 +21,7 @@ ht-degree: 0%
 ---
 # Installieren des Marketo-Add-ins für [!DNL Outlook] mit einem Unternehmensschlüssel {#install-the-marketo-add-in-for-outlook-with-an-enterprise-key}
 
-Vertriebsmitarbeiter verfügen häufig nicht über Administratorrechte für ihre Notebooks, und ihre IT-Teams sind für die Remote-Installation der gesamten Software verantwortlich. Das Marketo-Add-in für Outlook kann auf diese Weise mit Ihrem Unternehmensschlüssel installiert werden, der im Abschnitt Sales Insight von Admin zu finden ist. Wenn die Schaltfläche „Unternehmensschlüssel anzeigen“ nicht angezeigt wird, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/), um sie zu aktivieren.
+Vertriebsmitarbeiter verfügen häufig nicht über Administratorrechte für ihre Notebooks, und ihre IT-Teams sind für die Remote-Installation der gesamten Software verantwortlich. Das Marketo-Add-in für Outlook kann auf diese Weise mit Ihrem Unternehmensschlüssel installiert werden, der im Abschnitt Sales Insight von Admin zu finden ist. Wenn die Schaltfläche „Unternehmensschlüssel anzeigen“ nicht angezeigt wird, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de), um sie zu aktivieren.
 
 >[!PREREQUISITES]
 >

@@ -18,4 +18,4 @@ ht-degree: 29%
 ---
 # Ich wurde von meinem Konto ausgesperrt. Was kann ich tun? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-Wenn Sie die Anzahl der Anmeldeversuche überschritten haben, werden Sie von Ihrem Konto ausgeschlossen. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/#), um Unterstützung beim Entsperren zu erhalten.
+Wenn Sie die Anzahl der Anmeldeversuche überschritten haben, werden Sie von Ihrem Konto ausgeschlossen. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de#), um Unterstützung beim Entsperren zu erhalten.

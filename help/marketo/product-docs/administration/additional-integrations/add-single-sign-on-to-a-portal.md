@@ -79,7 +79,7 @@ SSO ist standardmäßig deaktiviert. Führen Sie diese Schritte aus, um SAML zu 
 
    >[!NOTE]
    >
-   >Wenn **[!UICONTROL Single Sign-On]** unter **[!UICONTROL Admin]** nicht angezeigt wird, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >Wenn **[!UICONTROL Single Sign-On]** unter **[!UICONTROL Admin]** nicht angezeigt wird, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}.
 
 1. Klicken Sie im Abschnitt **[!UICONTROL SAML-Einstellungen]** auf **[!UICONTROL Bearbeiten]**.
 

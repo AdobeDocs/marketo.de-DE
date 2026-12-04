@@ -36,7 +36,7 @@ ht-degree: 5%
 >
 >* Als Trigger, nicht als Filter
 >
->Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/), um die Trigger für benutzerdefinierte Objektänderungen aktivieren zu lassen.
+>Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de), um die Trigger für benutzerdefinierte Objektänderungen aktivieren zu lassen.
 
 In der Smart-Liste einer Smart-Kampagne können Sie eine Flussaktion mit Trigger versehen, wenn ein benutzerdefiniertes Objekt einer Person oder einem Unternehmen hinzugefügt wird. Sie können auch eine Smart-Liste erstellen, die eine _Änderung_ in einem benutzerdefinierten Objekt als Trigger verwendet. Verwenden Sie sie beispielsweise, um eine E-Mail zu senden, wenn ein Kursname aktualisiert wird.
 

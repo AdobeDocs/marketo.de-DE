@@ -26,4 +26,4 @@ Wenn Sie beim Senden einer E-Mail einen „unerwarteten Fehler“ in Gmail erhal
 
 1. Klicken Sie nach dem Trennen auf **[!UICONTROL Verbindung mit Google herstellen]**.
 
-   Sobald Sie wieder eine Verbindung hergestellt haben, gehen Sie zurück zu Gmail und aktualisieren Sie Ihre Seite und versuchen Sie erneut, Ihre E-Mail zu senden. Wenn es immer noch nicht funktioniert, [senden Sie ein Ticket](https://experienceleague.adobe.com/support/v2/) an unser Support-Team.
+   Sobald Sie wieder eine Verbindung hergestellt haben, gehen Sie zurück zu Gmail und aktualisieren Sie Ihre Seite und versuchen Sie erneut, Ihre E-Mail zu senden. Wenn es immer noch nicht funktioniert, [senden Sie ein Ticket](https://experienceleague.adobe.com/support/v2/?lang=de) an unser Support-Team.

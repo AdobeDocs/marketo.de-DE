@@ -25,7 +25,7 @@ Bevor Sie [!DNL Microsoft Dynamics] 365 und Marketo synchronisieren können, mü
 >[!CAUTION]
 >
 >* Aktivieren Sie die Synchronisierung benutzerdefinierter Entitäten nicht, bevor die erste Synchronisierung abgeschlossen ist. Sie werden per E-Mail benachrichtigt, sobald die erste Synchronisierung abgeschlossen ist.
->* Wenn Sie für Ihre [!DNL Dynamics]-Synchronisation die Multifaktor-Authentifizierung (MFA) aktiviert haben, müssen Sie sie deaktivieren, damit [!DNL Dynamics] ordnungsgemäß mit Marketo synchronisiert werden kann. Weitere Informationen erhalten Sie beim [Marketo-Support](https://experienceleague.adobe.com/support/v2/).
+>* Wenn Sie für Ihre [!DNL Dynamics]-Synchronisation die Multifaktor-Authentifizierung (MFA) aktiviert haben, müssen Sie sie deaktivieren, damit [!DNL Dynamics] ordnungsgemäß mit Marketo synchronisiert werden kann. Weitere Informationen erhalten Sie beim [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).
 
 >[!NOTE]
 >

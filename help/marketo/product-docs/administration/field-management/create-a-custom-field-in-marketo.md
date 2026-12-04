@@ -52,7 +52,7 @@ Erfahren Sie, wie Sie in Marketo Engage ein benutzerdefiniertes Feld erstellen, 
 
    >[!NOTE]
    >
-   >Sie können das Objekt _Unternehmen_ zwar nicht selbst auswählen, Sie können es aber anfordern, indem Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/){target="_blank"} wenden.
+   >Sie können das Objekt _Unternehmen_ zwar nicht selbst auswählen, Sie können es aber anfordern, indem Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"} wenden.
 
 1. Wählen Sie das Feld _[!UICONTROL Typ]_. Dadurch wird die Darstellung in Smart Lists und Formularen in Marketo geändert.
 

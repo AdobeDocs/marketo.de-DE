@@ -37,4 +37,4 @@ Führen Sie diese einfachen Schritte aus, um Ihre [!DNL MS Dynamics]-Synchronisi
 
    >[!NOTE]
    >
-   >Wird in Ihrer Instanz keine Schaltfläche [!UICONTROL Synchronisierung deaktivieren] angezeigt, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/).
+   >Wird in Ihrer Instanz keine Schaltfläche [!UICONTROL Synchronisierung deaktivieren] angezeigt, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).

@@ -17,4 +17,4 @@ ht-degree: 13%
 ---
 # Warum werden keine meiner Kontakte an [!DNL Sales Insight Actions] gepusht? {#why-arent-any-of-my-contacts-getting-pushed-to-sales-insight-actions}
 
-Wenn keine Kontakte übertragen wurden, liegt möglicherweise eine ungültige Verbindung von [!DNL Salesforce] vor. Zu Ihren [[!DNL Salesforce] Einstellungen](https://toutapp.com/login) wechseln, die Verbindung trennen und dann erneut verbinden. Geben Sie ihm etwa 20 Minuten, um es vollständig zurückzusetzen. Wenn es danach immer noch null ist, [senden Sie eine Anfrage](https://experienceleague.adobe.com/support/v2/#) an den Marketo-Support.
+Wenn keine Kontakte übertragen wurden, liegt möglicherweise eine ungültige Verbindung von [!DNL Salesforce] vor. Zu Ihren [[!DNL Salesforce] Einstellungen](https://toutapp.com/login) wechseln, die Verbindung trennen und dann erneut verbinden. Geben Sie ihm etwa 20 Minuten, um es vollständig zurückzusetzen. Wenn es danach immer noch null ist, [senden Sie eine Anfrage](https://experienceleague.adobe.com/support/v2/?lang=de#) an den Marketo-Support.

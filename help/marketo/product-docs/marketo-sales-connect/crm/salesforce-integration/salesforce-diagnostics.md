@@ -65,7 +65,7 @@ Teil unserer [!DNL Salesforce]-Integration ist eine Diagnoseseite für [!DNL Sal
 **Kategorie:** andere
 **Nachricht:** kann nicht auf konvertierten Lead verweisen
 **Vorgänge:** Wir versuchen, uns während der Protokollierung der letzten Aktivitäten für Kontakte und Leads bei einem konvertierten Lead anzumelden. Ich sah auch einige von diesen für Stellplätze.
-**Schritte zur Fehlerbehebung:** Melden Sie etwaige Vorfälle hiervon bitte unserem [Supportteam](https://experienceleague.adobe.com/support/v2/).
+**Schritte zur Fehlerbehebung:** Melden Sie etwaige Vorfälle hiervon bitte unserem [Supportteam](https://experienceleague.adobe.com/support/v2/?lang=de).
 
 <br> 
 

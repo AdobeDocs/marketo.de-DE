@@ -58,11 +58,11 @@ Da die Lead-Konto-Zuordnung von Marketo eine integrierte Funktion der [!UICONTRO
 
 >[!NOTE]
 >
->Wenn Sie LeanData in Salesforce für die Lead-Konto-Zuordnung verwenden, verfügt Marketo über eine Integration, die diese Übereinstimmungen mit Ihrer Marketo-Instanz synchronisiert. Wenden Sie sich zur Aktivierung dieser Funktion an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/). Wie Sie LeanData einrichten, erfahren Sie weiter unten.
+>Wenn Sie LeanData in Salesforce für die Lead-Konto-Zuordnung verwenden, verfügt Marketo über eine Integration, die diese Übereinstimmungen mit Ihrer Marketo-Instanz synchronisiert. Wenden Sie sich zur Aktivierung dieser Funktion an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de). Wie Sie LeanData einrichten, erfahren Sie weiter unten.
 
 ## LeanData für Lead-Konto-Zuordnung verwenden {#using-leandata-for-lead-to-account-matching}
 
-Nachdem der [Marketo-Support](https://experienceleague.adobe.com/support/v2/) LeanData für Ihr Konto aktiviert hat, führen Sie die folgenden Schritte aus, um es einzurichten.
+Nachdem der [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de) LeanData für Ihr Konto aktiviert hat, führen Sie die folgenden Schritte aus, um es einzurichten.
 
 1. Klicken Sie in Salesforce im linken Navigationsbereich auf **[!UICONTROL Startseite einrichten]**.
 

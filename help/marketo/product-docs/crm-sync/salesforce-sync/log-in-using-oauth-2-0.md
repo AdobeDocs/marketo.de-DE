@@ -85,7 +85,7 @@ Salesforce verwendet das OAuth-Protokoll, um Benutzenden von Programmen einen si
 >* Marketo Sync-Benutzer muss in Salesforce erstellt werden.
 >* Popup-Blocker sind deaktiviert.
 >* Die verbundene App wird erstellt und der [!UICONTROL Consumer Key] und das [!UICONTROL Consumer Secret] können verwendet werden.
->* Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/en/support), um die folgenden Funktionen aktivieren zu lassen: OAuth für SFDC-Synchronisierung aktivieren, Geheime Daten für Aktualisierungstoken-Fluss erfordern und Korrekturabzugsschlüssel für Code Exchange (PKCE).
+>* Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/de/support), um die folgenden Funktionen aktivieren zu lassen: OAuth für SFDC-Synchronisierung aktivieren, Geheime Daten für Aktualisierungstoken-Fluss erfordern und Korrekturabzugsschlüssel für Code Exchange (PKCE).
 
 >[!CAUTION]
 >
@@ -105,7 +105,7 @@ Salesforce verwendet das OAuth-Protokoll, um Benutzenden von Programmen einen si
 
    >[!CAUTION]
    >
-   >Wenn Sie Benutzername/Kennwort/Token-Felder sehen und nicht die Schaltfläche „Mit Salesforce anmelden“, ist Ihr Marketo-Abonnement für die Standardauthentifizierung aktiviert. Siehe [Einrichten von Marketo mit einfacher Authentifizierung](/help/marketo/product-docs/crm-sync/salesforce-sync/setup/enterprise-unlimited-edition/step-3-of-3-connect-marketo-and-salesforce-enterprise-unlimited.md){target="_blank"}. Sobald die Synchronisierung mit der Verwendung eines Satzes von Anmeldeinformationen beginnt, erfolgt kein Wechsel von Salesforce-Anmeldeinformationen oder -Abonnements. Um OAuth 2.0 für Ihre Salesforce-Authentifizierung einrichten zu lassen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >Wenn Sie Benutzername/Kennwort/Token-Felder sehen und nicht die Schaltfläche „Mit Salesforce anmelden“, ist Ihr Marketo-Abonnement für die Standardauthentifizierung aktiviert. Siehe [Einrichten von Marketo mit einfacher Authentifizierung](/help/marketo/product-docs/crm-sync/salesforce-sync/setup/enterprise-unlimited-edition/step-3-of-3-connect-marketo-and-salesforce-enterprise-unlimited.md){target="_blank"}. Sobald die Synchronisierung mit der Verwendung eines Satzes von Anmeldeinformationen beginnt, erfolgt kein Wechsel von Salesforce-Anmeldeinformationen oder -Abonnements. Um OAuth 2.0 für Ihre Salesforce-Authentifizierung einrichten zu lassen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}.
 
 1. Es wird ein Popup mit der Salesforce-Anmeldeseite angezeigt. Geben Sie die Anmeldeinformationen für den &quot;Marketo Sync User“ ein und melden Sie sich an.
 

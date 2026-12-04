@@ -27,7 +27,7 @@ Hier können Sie Ihren Namen und/oder Ihr Kennwort aktualisieren.
 
 >[!NOTE]
 >
->Ihre E-Mail-Adresse ist so eingestellt, dass nur sie angezeigt wird. Wenn Sie das ändern müssen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/).
+>Ihre E-Mail-Adresse ist so eingestellt, dass nur sie angezeigt wird. Wenn Sie das ändern müssen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).
 
 In diesem Abschnitt können Sie auch Ihr Kennwort ändern. Die Schritte werden in diesem Dokument beschrieben.
 

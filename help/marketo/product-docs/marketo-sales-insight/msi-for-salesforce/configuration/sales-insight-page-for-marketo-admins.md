@@ -101,7 +101,7 @@ Wenn diese Option aktiviert ist, können MSI-Benutzer ihren Lead-Feed in einem R
 
 Gültigkeit des **Tokens:**
 
-Der Ablauf von Token wird im Feature Manager gesteuert. Wenden Sie sich zur Aktivierung/Deaktivierung an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/). Wenn diese Option aktiviert ist, laufen alle Marketo-Token innerhalb von 10 Minuten ab. Wenn deaktiviert, laufen Marketo-Token nicht ab.
+Der Ablauf von Token wird im Feature Manager gesteuert. Wenden Sie sich zur Aktivierung/Deaktivierung an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de). Wenn diese Option aktiviert ist, laufen alle Marketo-Token innerhalb von 10 Minuten ab. Wenn deaktiviert, laufen Marketo-Token nicht ab.
 
 Token, die vor der Aktivierung der Token-Gültigkeit generiert wurden, müssen nicht über eine Ablaufzeit verfügen, um sie zu validieren, sodass sie nicht ablaufen, selbst wenn die Funktion derzeit aktiviert ist.
 

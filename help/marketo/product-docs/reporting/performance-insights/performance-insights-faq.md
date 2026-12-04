@@ -99,7 +99,7 @@ Benutzerdefinierte Felder, Opportunity-Typ und ABM-Filter sind alle Attribute, d
 
 ## Ich möchte ein benutzerdefiniertes Salesforce-Opportunity-Feld anstelle des standardmäßigen Salesforce-Opportunity-Summenfelds für die Umsatzberichterstattung verwenden. Erlaubt mir das MPI? {#i-want-to-use-a-custom-salesforce-opportunity-field-for-revenue-reporting-instead-of-the-standard-salesforce-opportunity-amount-field-will-mpi-allow-me-to-do-that}
 
-Ja. Der [Marketo-Support](https://experienceleague.adobe.com/support/v2/) kann das Feld „Opportunity-Betrag“ von Marketo einem benutzerdefinierten Salesforce-Opportunity-Feld zuordnen, solange der Feldtyp „Währung“ ist. Da MPI auf das Marketo Opportunity-Summenfeld verweist, kann MPI die Daten aus dem neu zugeordneten benutzerdefinierten Salesforce-Feld verwenden.
+Ja. Der [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de) kann das Feld „Opportunity-Betrag“ von Marketo einem benutzerdefinierten Salesforce-Opportunity-Feld zuordnen, solange der Feldtyp „Währung“ ist. Da MPI auf das Marketo Opportunity-Summenfeld verweist, kann MPI die Daten aus dem neu zugeordneten benutzerdefinierten Salesforce-Feld verwenden.
 
 >[!NOTE]
 >
