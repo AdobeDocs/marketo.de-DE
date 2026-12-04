@@ -341,9 +341,9 @@ Um eine Vorschau Ihres E-Mail-Inhalts anzuzeigen, klicken Sie auf **Inhalt simul
 
 Nachdem Sie eine E-Mail im neuen Editor erstellt haben, können Sie sie in Smart-Kampagnen und/oder Smart-Listen wie bei jeder anderen E-Mail referenzieren.
 
-* Verweisen Sie in einer Smart-Liste darauf, indem Sie [ die üblichen Schritte ausführen](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/creating-a-smart-list/create-a-smart-list.md).
+* Verweisen Sie in einer Smart-Liste darauf, indem Sie [&#x200B; die üblichen Schritte ausführen](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/creating-a-smart-list/create-a-smart-list.md).
 
-* Referenzieren Sie sie in einer Smart-Kampagne, indem Sie [ die üblichen Schritte ausführen](/help/marketo/product-docs/core-marketo-concepts/smart-campaigns/creating-a-smart-campaign/create-a-new-smart-campaign.md).
+* Referenzieren Sie sie in einer Smart-Kampagne, indem Sie [&#x200B; die üblichen Schritte ausführen](/help/marketo/product-docs/core-marketo-concepts/smart-campaigns/creating-a-smart-campaign/create-a-new-smart-campaign.md).
 
 >[!NOTE]
 >

@@ -32,7 +32,7 @@ Die Funktion für interaktive Webinare ist die integrierte Webinar-Plattform in 
 
 >[!IMPORTANT]
 >
->Interaktive Webinare basierend auf Adobe Connect sind eine Funktion mit nativer Integration in Adobe Connect. Für die Verwendung interaktiver Webinare gelten zusätzliche Geschäftsbedingungen.&#x200B; Lesen Sie Ihren Vertrag oder wenden Sie sich an Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"}, um weitere Informationen zu den zusätzlichen Geschäftsbedingungen zu erhalten.[
+>Interaktive Webinare basierend auf Adobe Connect sind eine Funktion mit nativer Integration in Adobe Connect. Für die Verwendung interaktiver Webinare gelten zusätzliche Geschäftsbedingungen.&#x200B; Lesen Sie Ihren Vertrag oder wenden Sie sich an Adobe[&#128279;](https://experienceleague.adobe.com/support/v2/){target="_blank"}, um weitere Informationen zu den zusätzlichen Geschäftsbedingungen zu erhalten.
 
 ## Was sind interaktive Webinare? {#what-is-interactive-webinars}
 

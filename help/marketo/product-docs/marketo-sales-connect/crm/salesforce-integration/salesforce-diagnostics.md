@@ -183,8 +183,8 @@ Teil unserer [!DNL Salesforce]-Integration ist eine Diagnoseseite für [!DNL Sal
 **Kategorie:** gelegentlich
 **Nachricht:**
 1 - ConcurrentPerOrgLongTxn-Limit überschritten
-2. Gesamtzahl der Anfragen überschritten
-3. ConcurrentRequest
+&#x200B;2. Gesamtzahl der Anfragen überschritten
+&#x200B;3. ConcurrentRequest
 **Was passiert:**
 1 - Das Limit für gleichzeitige Anfragen wurde überschritten, wahrscheinlich aufgrund eines ineffizienten Trigger-Codes.
 2 - Zu viele Integrationen führen dazu, dass die Organisation das 24-Stunden-Rollierfenster hinter sich lässt.

@@ -25,7 +25,7 @@ Vertriebsmitarbeiter verfügen häufig nicht über Administratorrechte für ihre
 
 >[!PREREQUISITES]
 >
->Der Administrator muss [ eine Marketo E-Mail-Add-In-Lizenz ](/help/marketo/product-docs/marketo-sales-insight/msi-outlook-plugin/issue-a-marketo-email-add-in-license.md) ausgestellt haben.
+>Der Administrator muss [&#x200B; eine Marketo E-Mail-Add-In-Lizenz &#x200B;](/help/marketo/product-docs/marketo-sales-insight/msi-outlook-plugin/issue-a-marketo-email-add-in-license.md) ausgestellt haben.
 
 >[!NOTE]
 >
