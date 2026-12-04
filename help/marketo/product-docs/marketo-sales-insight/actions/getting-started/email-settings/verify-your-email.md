@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '124'
-ht-degree: 10%
+source-wordcount: '121'
+ht-degree: 4%
 ---
 # Prüfen Ihrer E-Mail {#verify-your-email}
 
@@ -23,7 +23,7 @@ Wenn Sie eine nicht verifizierte E-Mail-Identität haben, führen Sie die folgen
 
    ![](assets/verify-your-email-1.png)
 
-1. Klicken [!UICONTROL &#x200B; unter „Mein &#x200B;]&quot; auf **[!UICONTROL E-Mail-Einstellungen]**.
+1. Klicken Sie unter [!UICONTROL Mein Konto] auf **[!UICONTROL E-Mail-Einstellungen]**.
 
    ![](assets/verify-your-email-2.png)
 
@@ -31,7 +31,7 @@ Wenn Sie eine nicht verifizierte E-Mail-Identität haben, führen Sie die folgen
 
    ![](assets/verify-your-email-3.png)
 
-1. Klicken Sie **[!UICONTROL Erneut senden]**.
+1. Klicken Sie auf **[!UICONTROL Erneut senden]**.
 
    ![](assets/verify-your-email-4.png)
 
@@ -41,4 +41,4 @@ Wenn Sie eine nicht verifizierte E-Mail-Identität haben, führen Sie die folgen
 
 >[!NOTE]
 >
->Wenn Sie die Bestätigungs-E-Mail nicht erhalten, überprüfen Sie Ihren Spam-Ordner. Ist er nicht vorhanden, wenden Sie sich an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de).
+>Wenn Sie die Bestätigungs-E-Mail nicht erhalten, überprüfen Sie Ihren Spam-Ordner. Ist er nicht vorhanden, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).

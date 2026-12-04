@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1786'
-ht-degree: 8%
+source-wordcount: '1783'
+ht-degree: 7%
 ---
 # E-Mail-Vorlagen {#email-templates}
 
@@ -44,7 +44,7 @@ Für einen beschleunigten und verbesserten Design-Prozess können Sie eigenstän
 
 >[!PREREQUISITES]
 >
->Um auf den neuen E-Mail-Designer zugreifen zu können, muss Ihr Marketo Engage-Abonnement auf das [Adobe Identity Management System (IMS) migriert &#x200B;](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Wenn dies noch nicht geschehen ist und Sie eine Beschleunigung dieses Prozesses wünschen, wenden Sie sich bitte an das Adobe-Accountteam (Ihre Kundenbetreuung) oder an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de).
+>Um auf den neuen E-Mail-Designer zugreifen zu können, muss Ihr Marketo Engage-Abonnement auf das [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview) migriert werden. Wenn dies noch nicht geschehen ist und Sie eine Beschleunigung dieses Prozesses wünschen, wenden Sie sich bitte an das Adobe-Accountteam (Ihre Kundenbetreuung) oder an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).
 
 >[!NOTE]
 >
@@ -58,11 +58,11 @@ Für einen beschleunigten und verbesserten Design-Prozess können Sie eigenstän
 
    ![](assets/create-an-email-template-1.png)
 
-1. Wählen Sie in der Struktur **E-Mail-Vorlagen (Neuer Editor)**.
+1. Wählen Sie in der Struktur **E-Mail-Vorlagen (neuer Editor)** aus.
 
    ![](assets/create-an-email-template-2.png)
 
-1. Klicken Sie auf **Schaltfläche „Vorlage erstellen**.
+1. Klicken Sie auf die Schaltfläche **Vorlage erstellen**.
 
    ![](assets/create-an-email-template-3.png)
 
@@ -72,7 +72,7 @@ Für einen beschleunigten und verbesserten Design-Prozess können Sie eigenstän
 
 ## Entwerfen einer Vorlage {#design-your-template}
 
-Auf der _Vorlage entwerfen_ können Sie aus einigen Optionen auswählen. [Erstellen Sie von Grund &#x200B;](#design-from-scratch), [importieren Sie Ihre eigene HTML](#import-html) oder [wählen Sie eine vorhandene Vorlage aus](#choose-a-template) (eines unserer Beispiele oder eines, das Sie bereits gespeichert haben).
+Auf der Seite _Vorlage entwerfen_ können Sie aus einigen Optionen auswählen. [Von Grund auf gestalten](#design-from-scratch), [Eigene HTML importieren](#import-html), oder [Vorhandene Vorlage auswählen](#choose-a-template) (eines unserer Beispiele oder eines, das Sie bereits gespeichert haben).
 
 ![](assets/design-your-template-1.png)
 
@@ -80,9 +80,9 @@ Auf der _Vorlage entwerfen_ können Sie aus einigen Optionen auswählen. [Erstel
 
 Definieren Sie Ihre Inhalte, indem Sie strukturelle Elemente mit einfachen Drag-and-Drop-Aktionen hinzufügen und verschieben.
 
-1. Wählen Sie auf _Seite_ Vorlage entwerfen“ **Erstellen von neuen Inhalten** aus.
+1. Wählen Sie auf der Seite _Vorlage entwerfen_ **Von Grund auf entwerfen**.
 
-1. Fügen Sie [Struktur und Inhalt](#add-structure-and-content) hinzu.
+1. [Struktur und Inhalt hinzufügen](#add-structure-and-content).
 
 ### HTML importieren {#import-your-html}
 
@@ -96,7 +96,7 @@ Sie können vorhandene HTML-Inhalte importieren, um Ihre E-Mail-Vorlagen zu entw
 >
 >Die Dateistruktur des komprimierten Ordners ist freigestellt. Verweise müssen jedoch relativ sein und mit der Baumstruktur des ZIP-Ordners übereinstimmen.
 
-1. Wählen Sie auf _Seite „Vorlage_&quot; **HTML importieren** aus.
+1. Wählen Sie auf der Seite _Vorlage entwerfen_ **HTML importieren**.
 
 1. Ziehen Sie die gewünschte HTML- oder ZIP-Datei per Drag-and-Drop (oder wählen Sie eine Datei auf Ihrem Computer aus) und klicken Sie auf **Importieren**.
 
@@ -106,7 +106,7 @@ Sie können vorhandene HTML-Inhalte importieren, um Ihre E-Mail-Vorlagen zu entw
    >
    >Wenn der HTML-Inhalt hochgeladen wird, befindet sich der Inhalt im Kompatibilitätsmodus . In diesem Modus können Sie nur Ihren Text personalisieren, Links hinzufügen oder Assets zu Ihren Inhalten hinzufügen.
 
-1. Um die Inhaltskomponenten von Email Designer nutzen zu können, klicken Sie auf die Registerkarte **HTML Converter** und dann auf **Convert**.
+1. Um die Inhaltskomponenten von Email Designer nutzen zu können, klicken Sie auf die Registerkarte **HTML Converter** und dann auf **Konvertieren**.
 
    >[!CAUTION]
    >
@@ -120,7 +120,7 @@ Es gibt zwei Arten von Vorlagen zur Auswahl.
 
 * **Beispielvorlagen**: Marketo Engage bietet vier vordefinierte E-Mail-Vorlagen.
 
-* **Gespeicherte Vorlagen**: Hierbei handelt es sich um Vorlagen, die Sie mithilfe des Menüs Vorlagen von Grund auf neu erstellt haben, oder um eine E-Mail, die Sie erstellt und als Vorlage gespeichert haben.
+* **Gespeicherte Vorlagen**: Hierbei handelt es sich um Vorlagen, die Sie im Menü Vorlagen von Grund auf neu erstellt haben, oder um eine E-Mail, die Sie erstellt und als Vorlage gespeichert haben.
 
 >[!BEGINTABS]
 
@@ -130,7 +130,7 @@ Wählen Sie eine der vordefinierten Vorlagen für einen Vorsprung beim Design Ih
 
 1. Die Registerkarte Beispielvorlagen ist standardmäßig geöffnet.
 
-1. Wählen Sie die Vorlage aus, die Sie verwenden möchten.
+1. Select : Die Vorlage, die Sie verwenden möchten.
 
    ![](assets/sample-templates-1.png)
 
@@ -142,7 +142,7 @@ Wählen Sie eine der vordefinierten Vorlagen für einen Vorsprung beim Design Ih
 
 >[!TAB Gespeicherte Vorlagen]
 
-1. Klicken Sie auf **Gespeicherte Vorlagen** und wählen Sie die gewünschte Vorlage aus.
+1. Klicken Sie auf die Registerkarte **Gespeicherte Vorlagen** und wählen Sie die gewünschte Vorlage aus.
 
    ![](assets/saved-templates-1.png)
 
@@ -160,7 +160,7 @@ Wählen Sie eine der vordefinierten Vorlagen für einen Vorsprung beim Design Ih
 
    >[!TIP]
    >
-   >Wählen Sie die Komponente n:n Spalte aus, um die Anzahl der Spalten zu definieren (3 bis 10). Sie können auch die Breite jeder Spalte definieren, indem Sie die Pfeile unter die Spalte verschieben.
+   >Select definiert mithilfe der Komponente n:n Spalte die Anzahl der Spalten (zwischen drei und 10). Sie können auch die Breite jeder Spalte definieren, indem Sie die Pfeile unter die Spalte verschieben.
 
    ![](assets/add-structure-and-content-1.png)
 
@@ -192,7 +192,7 @@ Fügen Sie Bilder hinzu, die im Abschnitt [Bilder und Dateien](/help/marketo/pro
 
    >[!NOTE]
    >
-   >Um ein vorhandenes Bild zu ersetzen, wählen Sie es aus und klicken Sie dann auf **Asset auswählen** auf der Registerkarte Einstellungen auf der rechten Seite.
+   >Um ein vorhandenes Bild zu ersetzen, wählen Sie es aus und klicken Sie dann auf der Registerkarte „Einstellungen“ auf **Asset für Select**.
 
 ### Ebenen, Einstellungen und Stile {#layers-settings-styles}
 
@@ -202,24 +202,24 @@ Fügen Sie Bilder hinzu, die im Abschnitt [Bilder und Dateien](/help/marketo/pro
 
 Im folgenden Beispiel werden Schritte zum Anpassen des Abstands und der vertikalen Ausrichtung innerhalb einer aus Spalten zusammengesetzten Strukturkomponente beschrieben.
 
-1. Wählen Sie die Spalte in der Strukturkomponente direkt auf der Arbeitsfläche aus oder verwenden Sie den _Navigationsbaum_ der links angezeigt wird.
+1. Select verwendet die Spalte in der Strukturkomponente direkt auf der Arbeitsfläche oder unter Verwendung des links angezeigten _Navigationsbaums_.
 
-1. Klicken Sie in der Spalten-Symbolleiste auf _[!UICONTROL Spalte auswählen]_ und wählen Sie das Tool aus, das Sie bearbeiten möchten.
+1. Klicken Sie in der Spaltensymbolleiste auf das Tool _[!UICONTROL Select a column]_ und wählen Sie das Tool aus, das Sie bearbeiten möchten.
 
    Sie können sie auch im Strukturbaum auswählen. Die bearbeitbaren Parameter für diese Spalte werden auf den Registerkarten _[!UICONTROL Einstellungen]_ und _[!UICONTROL Stile]_ auf der rechten Seite angezeigt.
 
    ![](assets/layers-settings-styles-2.png)
 
-1. Um die Spalteneigenschaften zu bearbeiten, klicken Sie auf die _[!UICONTROL Stile]_ Registerkarte auf der rechten Seite und ändern Sie sie entsprechend Ihren Anforderungen:
+1. Um die Spalteneigenschaften zu bearbeiten, klicken Sie auf die Registerkarte _[!UICONTROL Stile]_ auf der rechten Seite und ändern Sie sie entsprechend Ihren Anforderungen:
 
    * Für **[!UICONTROL Hintergrund]** ändern Sie die Hintergrundfarbe nach Bedarf.
 
-     Deaktivieren Sie das Kontrollkästchen für einen transparenten Hintergrund. Aktivieren Sie die **[!UICONTROL Hintergrundbild]**, um ein Bild anstelle einer Volltonfarbe als Hintergrund zu verwenden.
+     Deaktivieren Sie das Kontrollkästchen für einen transparenten Hintergrund. Aktivieren Sie die Einstellung **[!UICONTROL Hintergrundbild]**, um ein Bild anstelle einer Volltonfarbe als Hintergrund zu verwenden.
 
-   * Wählen **[!UICONTROL für]** das Symbol _Oben_, _Mitte_ oder _Unten_ aus.
-   * Definieren **[!UICONTROL für]** Abstand“ den Abstand für alle Seiten.
+   * Für **[!UICONTROL Ausrichtung]** wählen Sie das Symbol _Oben_, _Mitte_ oder _Unten_ aus.
+   * Für **[!UICONTROL Abstand]** definieren Sie den Abstand für alle Seiten.
 
-     Wählen Sie **[!UICONTROL Unterschiedlicher Abstand für jede Seite]** aus, wenn Sie den Abstand anpassen möchten. Klicken Sie auf _Sperrsymbol_, um die Synchronisierung aufzuheben.
+     Select **[!UICONTROL Unterschiedlicher Abstand für jede Seite]**, wenn Sie den Abstand anpassen möchten. Klicken Sie auf das Symbol _Sperren_, um die Synchronisierung aufzuheben.
 
    * Erweitern Sie den Abschnitt **[!UICONTROL Erweitert]**, um Inline-Stile für die Spalte zu definieren.
 
@@ -233,11 +233,11 @@ Im folgenden Beispiel werden Schritte zum Anpassen des Abstands und der vertikal
 
 Token funktionieren im neuen Editor genauso wie im alten, aber das Symbol sieht anders aus. Im folgenden Beispiel wird das Hinzufügen eines Vornamen-Tokens mit Fallback-Text beschrieben.
 
-1. Wählen Sie die Textkomponente aus. Platzieren Sie den Cursor an der gewünschten Stelle, und klicken Sie auf das Symbol **Personalisierung hinzufügen**.
+1. Select - die Textkomponente. Platzieren Sie den Cursor an der gewünschten Stelle, an der das Token angezeigt werden soll, und klicken Sie auf das Symbol **Personalisierung hinzufügen**.
 
    ![](assets/personalize-content-1.png)
 
-1. Klicken Sie auf den gewünschten [Tokentyp](/help/marketo/product-docs/demand-generation/landing-pages/personalizing-landing-pages/tokens-overview.md){target="_blank"}.
+1. Klicken Sie auf den gewünschten [Token-Typ](/help/marketo/product-docs/demand-generation/landing-pages/personalizing-landing-pages/tokens-overview.md){target="_blank"}.
 
    ![](assets/personalize-content-2.png)
 
@@ -265,7 +265,7 @@ Manchmal soll die Marketo-Tracking-URL nicht für einen Link in einer E-Mail akt
 
 1. Klicken Sie auf das Stiftsymbol, um das Tracking für beliebige Links zu bearbeiten.
 
-1. Klicken Sie auf **Tracking-Typ** und treffen Sie Ihre Auswahl.
+1. Klicken Sie auf die Dropdown-Liste **Tracking-Typ** und treffen Sie Ihre Auswahl.
 
    ![](assets/edit-url-tracking-2.png)
 
@@ -299,23 +299,23 @@ Nutzen Sie die Ansicht- und Inhaltsvalidierungsoptionen, die im visuellen E-Mail
 
   * Klicken Sie auf das Symbol Live-Ansicht (Auge) für die geräteübergreifende Inhaltsvorschau.
 
-  * Wählen Sie eines der standardmäßigen Geräte aus oder geben Sie benutzerdefinierte Dimensionen ein, um eine Vorschau Ihres Inhalts anzuzeigen.
+  * Select ist eines der Standardgeräte oder gibt benutzerdefinierte Dimensionen ein, um eine Vorschau Ihres Inhalts anzuzeigen.
 
 ### Mehr Optionen {#more-options}
 
-Über die **Mehr**-Optionen im Inhaltseditor können Sie die folgenden Aktionen ausführen:
+Unter den **Mehr** Optionen im Inhaltseditor können Sie die folgenden Aktionen durchführen:
 
 ![](assets/more-options-1.png)
 
-* **Vorlage zurücksetzen**: Wählen Sie diese Option, um die visuelle E-Mail-Designer-Arbeitsfläche zu leeren und die Inhaltserstellung neu zu starten.
+* **Vorlage zurücksetzen**: Select dies, um die visuelle E-Mail-Designer-Arbeitsfläche zu leeren und die Inhaltserstellung neu zu starten.
 
-* **Design ändern**: Kehren Sie zur Seite _Design Ihrer Vorlage_ zurück. Von hier aus können Sie jede Aktion ausführen, die im Abschnitt [Gestalten Ihrer Vorlage](#design-your-template) beschrieben wird.
+* **Design ändern**: Kehren Sie zur Seite _Vorlage entwerfen_ zurück. Von hier aus können Sie jede beliebige Aktion ausführen, wie im Abschnitt [Erstellen einer Vorlage](#design-your-template) beschrieben.
 
-* **HTML exportieren**: Laden Sie den Inhalt auf der visuellen Arbeitsfläche im HTML-Format in Form einer ZIP-Datei auf Ihr lokales System herunter.
+* **HTML exportieren**: Laden Sie den Inhalt auf der visuellen Arbeitsfläche in das lokale System im HTML-Format herunter, verpackt als ZIP-Datei.
 
 ## Vorlagendetails anzeigen {#view-template-details}
 
-Klicken Sie auf _Listenseite „E_ Mail-Vorlagen“ auf den Namen einer E-Mail-Vorlage, um deren Details anzuzeigen.
+Klicken Sie auf der Listenseite _E-Mail-Vorlagen_ auf den Namen einer E-Mail-Vorlage, um deren Details anzuzeigen.
 
 (assets/view-template-details-1.png
 
@@ -339,9 +339,9 @@ Klicken Sie in der E-Mail-Vorlagenübersicht auf die Registerkarte **Verwendet v
 
 Diese Aktion kann übernommen werden aus:
 
-* Klicken Sie auf der Registerkarte Details **E-Mail-Vorlage bearbeiten**.
+* Registerkarte „Details“ - Klicken Sie auf **E-Mail-Vorlage bearbeiten**.
 
-Diese Aktion führt Sie je _zuletzt gespeicherten Status der E_ Mail-Vorlage zur Seite „Vorlage gestalten“ oder zur Seite „Visual Content Editor“. Von hier aus können Sie den Inhalt Ihrer E-Mail-Vorlage nach Bedarf bearbeiten. Informationen zu den Bearbeitungsoptionen finden Sie unter Erstellen von E-Mail-Vorlagen .
+Diese Aktion führt Sie je nach dem zuletzt gespeicherten Status der E-Mail-Vorlage zur Seite _Vorlage entwerfen_ oder zur Seite des visuellen Inhaltseditors. Von hier aus können Sie den Inhalt Ihrer E-Mail-Vorlage nach Bedarf bearbeiten. Informationen zu den Bearbeitungsoptionen finden Sie unter Erstellen von E-Mail-Vorlagen .
 
 ## E-Mail-Vorlagen duplizieren {#duplicate-email-templates}
 
@@ -351,11 +351,11 @@ Es gibt zwei Möglichkeiten, eine E-Mail-Vorlage zu duplizieren:
 
   ![](assets/duplicate-email-templates-1.png)
 
-* Klicken Sie auf _Listenseite E_ Mail-Vorlagen auf das Symbol Mehr Aktionen (drei Punkte) der gewünschten E-Mail-Vorlage und wählen Sie **Duplizieren**.
+* Klicken Sie auf der Listenseite _E-Mail-Vorlagen_ auf das Symbol Mehr Aktionen (drei Punkte) der gewünschten E-Mail-Vorlage und wählen Sie **Duplizieren**.
 
-Geben Sie im Dialogfeld einen eindeutigen Namen und optional eine Beschreibung ein. Klicken Sie abschließend **Duplizieren**.
+Geben Sie im Dialogfeld einen eindeutigen Namen und optional eine Beschreibung ein. Klicken Sie abschließend auf **Duplizieren**.
 
-Die duplizierte E-Mail-Vorlage wird dann auf der _E-Mail-Vorlagen_ Auflistungsseite angezeigt.
+Die duplizierte E-Mail-Vorlage wird dann auf der Listenseite _E-Mail-Vorlagen_ angezeigt.
 
 ## E-Mail-Vorlagen löschen {#delete-email-templates}
 
@@ -369,14 +369,14 @@ Es gibt zwei Möglichkeiten, eine E-Mail-Vorlage zu löschen.
 
   ![](assets/delete-email-templates-1.png)
 
-* Klicken Sie auf _Listenseite E_ Mail-Vorlagen auf das Symbol Mehr Aktionen (drei Punkte) der gewünschten E-Mail-Vorlage und wählen Sie **Löschen**.
+* Klicken Sie auf der Listenseite _E-Mail-Vorlagen_ auf das Symbol Mehr Aktionen (drei Punkte) der gewünschten E-Mail-Vorlage und wählen Sie **Löschen**.
 
 ## Massenaktionen {#bulk-actions}
 
-Wählen Sie auf der _E_ Mail-Vorlagen“-Listenseite mehrere Vorlagen aus, indem Sie die Kontrollkästchen links auswählen. Unten wird ein Banner angezeigt.
+Wählen Sie auf der Listenseite _E-Mail-Vorlagen_ mehrere Vorlagen aus, indem Sie die Kontrollkästchen links auswählen. Unten wird ein Banner angezeigt.
 
 **Löschen**: Sie können maximal 20 Vorlagen gleichzeitig löschen. In einem Bestätigungsdialogfeld können Sie die Aktion abbrechen oder den Löschvorgang bestätigen.
 
 >[!MORELIKETHIS]
 >
->[E-Mail-Authoring](/help/marketo/product-docs/email-marketing/general/beta-new-email-designer/email-authoring.md){target="_blank"}: Erfahren Sie, wie Sie eine E-Mail im neuen Designer erstellen, gestalten und referenzieren.
+>[E-Mail-Authoring](/help/marketo/product-docs/email-marketing/general/beta-new-email-designer/email-authoring.md){target="_blank"}: Erfahren Sie, wie Sie im neuen Designer eine E-Mail erstellen, gestalten und auf sie verweisen.

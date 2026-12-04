@@ -17,9 +17,9 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 7480399d10794264471d53430c733147060664e0
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1153'
+source-wordcount: '1147'
 ht-degree: 1%
 ---
 # Backlog-Metriken bei der Salesforce-Synchronisierung  {#salesforce-sync-backlog-metrics}
@@ -28,11 +28,11 @@ Der Synchronisierungsrückstand ist der Name, der für die Einträge mit aussteh
 
 ## Zugriff {#how-to-access}
 
-1. Navigieren Sie in Marketo Engage zum Bereich **Admin** .
+1. Wechseln Sie in Marketo Engage zum Bereich **Admin**.
 
    ![](assets/salesforce-sync-backlog-metrics-1.png)
 
-1. **Salesforce**.
+1. Select **Salesforce**.
 
    ![](assets/salesforce-sync-backlog-metrics-2.png)
 
@@ -40,7 +40,7 @@ Der Synchronisierungsrückstand ist der Name, der für die Einträge mit aussteh
 
 Der Trend des Rückstands spiegelt Änderungen an den in den letzten 5 Tagen aufgezeichneten Rückständen wider. Der Rückstand wird in einem Zeitintervall von 4 Stunden angezeigt, das sich über 5 Tage erstreckt. Daher zeigt das Diagramm 6 Intervalle pro Tag mal 5 Tage an, was 30 Intervallen entspricht.
 
-Der Rückstand wird in einem bestimmten Zeitintervall von 4 Stunden auf der X-Achse beobachtet. Dieser Wert gilt für alle Objekte, die synchronisiert werden. Dies ist der gesamte Rückstand in Salesforce und Marketo Engage, der auf die Synchronisierung wartet.
+Der Rückstand wird in einem bestimmten Zeitintervall von 4 Stunden auf der x-Achse beobachtet. Dieser Wert gilt für alle Objekte, die synchronisiert werden. Dies ist der gesamte Rückstand in Salesforce und Marketo Engage, der auf die Synchronisierung wartet.
 
 ![](assets/salesforce-sync-backlog-metrics-3.png)
 
@@ -103,18 +103,18 @@ Wenn viele Aktualisierungen vorgenommen werden (z. B. durch Ändern eines Feldwe
 
 ## Best Practices für die Verwaltung von Synchronisierungsrückständen {#best-practices}
 
-**Für Synchronisierungsbenutzer sichtbare Felder**: Stellen Sie sicher, dass nur die für die Synchronisierung sichtbaren Felder synchronisiert werden müssen und für Marketing-Maßnahmen nützlich sind. Bei jeder Aktualisierung eines Datensatzes in Salesforce, der den zuletzt geänderten Zeitstempel aktualisiert, wird ein Datensatz in den Synchronisierungsrückstand eingereiht. Unnötige Felder zum Synchronisieren können bei der Synchronisierung wichtigere Felder verlangsamen. Wenn die unnötigen Felder für den Synchronisierungsbenutzer ausgeblendet werden, führen Aktualisierungen an diesen Feldern zu einem Überspringvorgang, der viel schneller ist als eine Aktualisierung. Wenden Sie sich an Ihren Salesforce-Administrator, um [Best Practices zu überprüfen](https://experienceleaguecommunities.adobe.com/adobe-marketo-engage-general-27/best-practices-for-determining-which-fields-to-sync-with-marketo-161224?profile.language=de&lang=de){target="_blank"} und zu aktualisieren, welche Felder für den Marketo Sync-Benutzer sichtbar sind.
+**Für Synchronisierungsbenutzer sichtbare Felder**: Stellen Sie sicher, dass nur die für die Synchronisierung sichtbaren Felder synchronisiert werden müssen und für Marketing-Maßnahmen nützlich sind. Bei jeder Aktualisierung eines Datensatzes in Salesforce, der den zuletzt geänderten Zeitstempel aktualisiert, wird ein Datensatz in den Synchronisierungsrückstand eingereiht. Unnötige Felder zum Synchronisieren können bei der Synchronisierung wichtigere Felder verlangsamen. Wenn die unnötigen Felder für den Synchronisierungsbenutzer ausgeblendet werden, führen Aktualisierungen an diesen Feldern zu einem Überspringvorgang, der viel schneller ist als eine Aktualisierung. Wenden Sie sich an Ihren Salesforce-Administrator, um [die Best Practices](https://experienceleaguecommunities.adobe.com/adobe-marketo-engage-general-27/best-practices-for-determining-which-fields-to-sync-with-marketo-161224?lang=de){target="_blank"} zu überprüfen und zu aktualisieren, welche Felder für den Marketo-Synchronisierungsbenutzer sichtbar sind.
 
-**Unnötige Datensätze ausblenden oder filtern**: Wenn ein Datensatz nicht marktfähig ist, kann es eine Verschwendung von Synchronisierungsressourcen sein. Wenn der Synchronisierungsbenutzer sie nicht sehen kann, verschwendet er keine Ressourcen, um sie zu synchronisieren. Der [Marketo Engage-Support](https://nation.marketo.com/t5/support/ct-p/Support#_blank){target="_blank"} kann beim Einrichten eines Synchronisierungsfilters helfen, um das Synchronisieren von Datensätzen basierend auf zusätzlichen Kriterien zu verhindern. Weitere Informationen zum Einrichten eines benutzerdefinierten Synchronisierungsfilters [finden Sie hier](https://nation.marketo.com/t5/product-blogs/instructions-for-creating-a-custom-sync-rule/ba-p/242758){target="_blank"}. Es wird dringend empfohlen, Indexfelder in Salesforce zu verwenden (kontaktieren Sie Salesforce für weitere Informationen).
+**Unnötige Datensätze ausblenden oder filtern**: Wenn ein Datensatz nicht vermarktbar ist, kann dies eine Verschwendung von Synchronisierungsressourcen sein. Wenn der Synchronisierungsbenutzer sie nicht sehen kann, verschwendet er keine Ressourcen, um sie zu synchronisieren. Der [Marketo Engage-Support](https://experienceleague.adobe.com/support/v2/?lang=de#_blank){target="_blank"} kann beim Einrichten eines Synchronisierungsfilters helfen, um das Synchronisieren von Datensätzen basierend auf zusätzlichen Kriterien zu verhindern. Weitere Informationen zum Einrichten eines benutzerdefinierten Synchronisierungsfilters [&#x200B; finden Sie hier](https://nation.marketo.com/t5/product-blogs/instructions-for-creating-a-custom-sync-rule/ba-p/242758){target="_blank"}. Es wird dringend empfohlen, Indexfelder in Salesforce zu verwenden (kontaktieren Sie Salesforce für weitere Informationen).
 
 **Massenaktualisierungen in nicht kritischen Stunden planen**: Überprüfen Sie Ihre Datensynchronisierungsmuster, um nicht kritische Zeiträume zu identifizieren. Überprüfen Sie nach Möglichkeit, ob Massenaktualisierungen in diesen nicht kritischen Zeiträumen geplant werden können.
 
-**Häufig aktualisierte Felder**: Einige Felder werden häufig aktualisiert. Zum Beispiel Währungsfelder, die Währungsänderungen unterliegen. Überprüfen Sie, ob diese synchronisiert werden müssen oder ob die Felder anders gestaltet werden sollen. Wenn Sie andere Felder haben, die häufig aktualisiert werden und nicht benötigt werden, blenden Sie diese aus dem Synchronisierungsbenutzer aus. Besprechen Sie mit Ihrem SFDC-Administrator Integrationen, die Felder möglicherweise aktualisieren.
+**Häufig aktualisierte Felder**: Einige Felder neigen zu häufigen Aktualisierungen. Zum Beispiel Währungsfelder, die Währungsänderungen unterliegen. Überprüfen Sie, ob diese synchronisiert werden müssen oder ob die Felder anders gestaltet werden sollen. Wenn Sie andere Felder haben, die häufig aktualisiert werden und nicht benötigt werden, blenden Sie diese aus dem Synchronisierungsbenutzer aus. Besprechen Sie mit Ihrem SFDC-Administrator Integrationen, die Felder möglicherweise aktualisieren.
 
-**Benutzerdefinierte Objekte**: Überprüfen Sie regelmäßig [benutzerdefinierte Objekte](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/crm-sync/salesforce-sync/sfdc-sync-details/sfdc-sync-custom-object-sync){target="_blank"}, die zum Synchronisieren und Deaktivieren nicht mehr synchronisierter Objekte aktiviert sind.
+**Benutzerdefinierte Objekte**: Überprüfen Sie regelmäßig [benutzerdefinierte Objekte](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/crm-sync/salesforce-sync/sfdc-sync-details/sfdc-sync-custom-object-sync){target="_blank"}, die für die Synchronisierung aktiviert sind, und deaktivieren Sie diejenigen, die nicht mehr synchronisiert werden müssen.
 
-**Aktivitäten**: [Überprüfen Sie, ob Aktivitäten aktiviert &#x200B;](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/crm-sync/salesforce-sync/setup/optional-steps/customize-activities-sync){target="_blank"}, die möglicherweise aus der Synchronisierung entfernt werden.  Diese Aktivitäten werden nur einmal pro Tag pro Lead synchronisiert.
+**Aktivitäten**: [Überprüfen, ob Aktivitäten](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/crm-sync/salesforce-sync/setup/optional-steps/customize-activities-sync){target="_blank"} die Synchronisierung aktiviert haben, die möglicherweise aus der Synchronisierung entfernt werden kann.  Diese Aktivitäten werden nur einmal pro Tag pro Lead synchronisiert.
 
-**Synchronisierungsfehler überprüfen**: Die Ausnahmebehandlung kann die Synchronisierung verlangsamen. Die Überprüfung von Benutzerbenachrichtigungen und die Behebung von Fehlern können den Synchronisierungsstatus verbessern.
+**Synchronisierungsfehler überprüfen**: Durch die Ausnahmebehandlung kann die Synchronisierung verlangsamt werden. Die Überprüfung von Benutzerbenachrichtigungen und die Behebung von Fehlern können den Synchronisierungsstatus verbessern.
 
-**Support kontaktieren**: Wenn Sie alle oben genannten Best Practices befolgen und immer noch erhebliche Rückstände aufweisen, wenden Sie sich an den [Marketo Engage-Support](https://nation.marketo.com/t5/support/ct-p/Support#_blank){target="_blank"}.
+**Support kontaktieren**: Wenn Sie alle oben genannten Best Practices befolgen und immer noch erhebliche Rückstände auftreten, wenden Sie sich an den [Marketo Engage-Support](https://experienceleague.adobe.com/support/v2/?lang=de#_blank){target="_blank"}.

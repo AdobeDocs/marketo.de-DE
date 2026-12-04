@@ -21,13 +21,11 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 403
-ht-degree: 3%
-
+source-wordcount: '400'
+ht-degree: 1%
 ---
-
 # Definieren von Segmentregeln {#define-segment-rules}
 
 Durch das Definieren von Segmentregeln können Sie Ihre Personen in verschiedene sich gegenseitig ausschließende Gruppen kategorisieren.
@@ -36,21 +34,21 @@ Durch das Definieren von Segmentregeln können Sie Ihre Personen in verschiedene
 >
 >[Segmentierung erstellen](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md)
 
-1. Navigieren Sie zur **[!UICONTROL Datenbank]**.
+1. Zur **[!UICONTROL Datenbank]** wechseln.
 
    ![](assets/image2017-3-28-14-3a7-3a42.png)
 
-1. Wählen Sie **[!UICONTROL Segmentierungen]** aus der Baumstruktur aus und klicken Sie dann auf ein bestimmtes **Segment**.
+1. Select **[!UICONTROL Segmentierungen]** in der Baumstruktur und anschließend auf ein bestimmtes **Segment** klicken.
 
    ![](assets/image2017-3-28-14-3a11-3a15.png)
 
-1. Klicken Sie auf **[!UICONTROL Smart-Liste]** und fügen Sie Filter hinzu.
+1. Klicken Sie auf **[!UICONTROL Smart List]** und fügen Sie Filter hinzu.
 
    ![](assets/image2017-3-28-14-3a18-3a19.png)
 
    >[!CAUTION]
    >
-   >Segmente unterstützen derzeit keine _In Past_ und _In Timeframe_ für Filter. Dies liegt daran, dass Segmentierungen nur dann auf Aktualisierungen prüfen, wenn eine Änderung des Datenwerts protokolliert wird. Diese Werte werden _nicht_ für Dinge protokolliert, die sich automatisch ändern, z. B. Formelfelder und Daten. Darüber hinaus werden Datumsoperatoren mit relativen Datumsbereichen nicht unterstützt, da sie zum Zeitpunkt der Segmentierungsgenehmigung und nicht zum Zeitpunkt einer Aktivität „Datenwert ändern“ berechnet werden.
+   >Segmente unterstützen derzeit nicht die Operatoren _in der Vergangenheit_ und _im Zeitrahmen_ für Filter. Dies liegt daran, dass Segmentierungen nur dann auf Aktualisierungen prüfen, wenn eine Änderung des Datenwerts protokolliert wird. Diese Werte werden _nicht_ für Dinge protokolliert, die sich automatisch ändern, z. B. Formelfelder und Datumsangaben. Darüber hinaus werden Datumsoperatoren mit relativen Datumsbereichen nicht unterstützt, da sie zum Zeitpunkt der Segmentierungsgenehmigung und nicht zum Zeitpunkt einer Aktivität „Datenwert ändern“ berechnet werden.
 
    >[!NOTE]
    >
@@ -64,11 +62,11 @@ Durch das Definieren von Segmentregeln können Sie Ihre Personen in verschiedene
    >
    >Das Verhalten der Aktivitätsprotokollierung für Kontofelder kann sich auf die Qualifizierung auswirken. Daher raten wir davon ab, bei der Definition von Segmentregeln Kontofelder zu verwenden.
 
-1. Klicken Sie auf **[!UICONTROL Personen (Entwurf)]**, um die Personen anzuzeigen, die sich möglicherweise als Mitglied dieses Segments qualifizieren.
+1. Klicken Sie auf die Registerkarte **[!UICONTROL Personen (Entwurf)]**, um die Personen anzuzeigen, die sich möglicherweise als Mitglied dieses Segments qualifizieren.
 
    ![](assets/image2017-3-28-14-3a20-3a15.png)
 
-1. Navigieren Sie **[!UICONTROL Segmentierungsaktionen]**. Klicken Sie **[!UICONTROL Genehmigen]**.
+1. Zu **[!UICONTROL Segmentierungsaktionen]** wechseln. Klicken Sie auf **[!UICONTROL Genehmigen]**.
 
    ![](assets/image2014-9-15-11-3a36-3a7.png)
 
@@ -76,7 +74,7 @@ Durch das Definieren von Segmentregeln können Sie Ihre Personen in verschiedene
    >
    >Die Gesamtzahl der Segmente, die Sie in einer Segmentierung erstellen können, hängt von der Anzahl und dem Typ der verwendeten Filter sowie davon ab, wie komplex die Logik Ihrer Segmente ist. Sie können zwar mithilfe von Standardfeldern bis zu 100 Segmente erstellen, aber die Verwendung anderer Filtertypen kann die Komplexität erhöhen, und Ihre Segmentierung kann möglicherweise nicht genehmigt werden. Einige Beispiele sind: benutzerdefinierte Felder, Felder für Mitglieder der Liste, Felder für Lead-Inhaber und Umsatzstadien.
    >
-   >Wenn Sie während der Genehmigung eine Fehlermeldung erhalten und Unterstützung beim Reduzieren der Komplexität Ihrer Segmentierung benötigen, wenden Sie sich an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de).
+   >Wenn Sie während der Genehmigung eine Fehlermeldung erhalten und Unterstützung beim Reduzieren der Komplexität Ihrer Segmentierung benötigen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).
 
 1. Im Dashboard erhalten Sie einen schnellen Überblick über Ihre Segmente in einem Tortendiagramm sowie über die angewendeten Regeln.
 
@@ -86,7 +84,7 @@ Gute Arbeit! Diese Segmente werden an vielen Stellen in Marketo nützlich sein.
 
 >[!NOTE]
 >
->Eine Person kann sich für verschiedene Segmente qualifizieren, gehört aber letztendlich zu nur einem Segment, das von der [Prioritätsreihenfolge der Segmente“ &#x200B;](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/segmentation-order-priority.md).
+>Eine Person kann sich für verschiedene Segmente qualifizieren, gehört aber letztendlich zu nur einem Segment, das von der [Prioritätsreihenfolge der Segmente abhängt](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/segmentation-order-priority.md).
 
 >[!NOTE]
 >

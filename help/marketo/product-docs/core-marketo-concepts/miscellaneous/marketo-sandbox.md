@@ -21,13 +21,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 306
-ht-degree: 3%
-
+source-wordcount: '303'
+ht-degree: 1%
 ---
-
 # Marketo-Sandbox {#marketo-sandbox}
 
 Eine Marketo Engage-Sandbox ist eine zusätzliche Instanz, die zu Testzwecken vor der Implementierung in der Produktionsumgebung verwendet wird.
@@ -47,11 +45,11 @@ Eine Marketo-Sandbox kann nicht mit Ihrem regulären CRM-System synchronisiert w
 
 >[!CAUTION]
 >
->Die Sandbox-Aktualisierung für Marketo Dynamics _oder_ Salesforce Sync wird derzeit nicht unterstützt. Wenn Sie Ihre CRM-Sandbox aktualisieren müssen, ist eine neue Marketo-Sandbox erforderlich. Weitere Informationen erhalten Sie beim Adobe Account Team (Ihrem Account Manager).
+>Sandbox-Aktualisierung für Marketo Dynamics _oder_ Salesforce Sync wird derzeit nicht unterstützt. Wenn Sie Ihre CRM-Sandbox aktualisieren müssen, ist eine neue Marketo-Sandbox erforderlich. Weitere Informationen erhalten Sie beim Adobe Account Team (Ihrem Account Manager).
 
 ## Instanzkopie {#instance-copy}
 
-Sie können einen Support-Fall senden, in dem eine einmalige Instanzkopie zum Ausfüllen Ihrer Sandbox angefordert wird. Die Instanzkopie bringt jedoch nicht _alles_. Weitere Informationen erhalten Sie beim [Marketo](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de)Support.
+Sie können einen Support-Fall senden, in dem eine einmalige Instanzkopie zum Ausfüllen Ihrer Sandbox angefordert wird. Die Instanzkopie bringt jedoch nicht _alles_ mit. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de), um weitere Informationen zu erhalten.
 
 >[!NOTE]
 >

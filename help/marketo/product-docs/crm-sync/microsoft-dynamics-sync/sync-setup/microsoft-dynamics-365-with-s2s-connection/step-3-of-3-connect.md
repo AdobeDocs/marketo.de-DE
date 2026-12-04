@@ -14,10 +14,10 @@ feature_v2:
 subfeature_v2:
   - id: d5c7388a-594e-4d15-9b39-98d6ce479e8b
     internal-label: Microsoft Dynamics
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '479'
-ht-degree: 4%
+source-wordcount: '476'
+ht-degree: 2%
 ---
 # Schritt 3 von 3: Marketo-Lösung mit Server-zu-Server-Verbindung verbinden {#step-3-of-3-connect-microsoft-dynamics-with-marketo-solution-s2s}
 
@@ -25,8 +25,8 @@ Dies ist der letzte Schritt der Synchronisierung.
 
 >[!PREREQUISITES]
 >
->* [Schritt 1 von 3: Installieren Sie die Marketo-Lösung mit einer Server-zu-Server-Verbindung](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/microsoft-dynamics-365-with-s2s-connection/step-1-of-3-install.md){target="_blank"}
->* [Schritt 2 von 3: Einrichten der Marketo-Lösung mit einer Server-zu-Server-Verbindung](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/microsoft-dynamics-365-with-s2s-connection/step-2-of-3-set-up.md){target="_blank"}
+>* [Schritt 1 von 3: Marketo-Lösung mit Server-zu-Server-Verbindung installieren](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/microsoft-dynamics-365-with-s2s-connection/step-1-of-3-install.md){target="_blank"}
+>* [Schritt 2 von 3: Richten Sie die Marketo-Lösung mit einer Server-zu-Server-Verbindung ein](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/microsoft-dynamics-365-with-s2s-connection/step-2-of-3-set-up.md){target="_blank"}
 
 >[!NOTE]
 >
@@ -34,13 +34,13 @@ Dies ist der letzte Schritt der Synchronisierung.
 
 >[!IMPORTANT]
 >
->Wenn Sie ein Upgrade von der einfachen Authentifizierung auf [!DNL OAuth] durchführen, müssen Sie sich an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de) wenden, um Hilfe beim Aktualisieren der zusätzlichen Parameter zu erhalten. Durch Aktivierung dieser Funktion wird die Synchronisierung vorübergehend angehalten, bis neue Anmeldeinformationen eingegeben werden und die Synchronisierung erneut aktiviert wird. Die Funktion kann deaktiviert werden (bis April 2022), wenn Sie zum alten Authentifizierungsmodus zurückkehren möchten.
+>Wenn Sie ein Upgrade von der einfachen Authentifizierung auf [!DNL OAuth] durchführen, müssen Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de) wenden, um Hilfe beim Aktualisieren der zusätzlichen Parameter zu erhalten. Durch Aktivierung dieser Funktion wird die Synchronisierung vorübergehend angehalten, bis neue Anmeldeinformationen eingegeben werden und die Synchronisierung erneut aktiviert wird. Die Funktion kann deaktiviert werden (bis April 2022), wenn Sie zum alten Authentifizierungsmodus zurückkehren möchten.
 
 >[!NOTE]
 >
->Bevor Sie neue Anmeldeinformationen eingeben, können [&#x200B; sie hier &#x200B;](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/validate-microsoft-dynamics-sync.md){target="_blank"}.
+>Bevor Sie neue Anmeldeinformationen eingeben, können Sie sie [hier validieren](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/validate-microsoft-dynamics-sync.md){target="_blank"}.
 
-## Benutzerinformationen für [!DNL Dynamics] eingeben {#enter-dynamics-sync-user-information}
+## [!DNL Dynamics] Benutzerinformationen für Synchronisierung eingeben {#enter-dynamics-sync-user-information}
 
 1. Melden Sie sich bei Marketo an und klicken Sie auf **[!UICONTROL Admin]**.
 
@@ -50,49 +50,49 @@ Dies ist der letzte Schritt der Synchronisierung.
 
    ![](assets/image2015-3-16-9-3a47-3a34.png)
 
-1. **[!UICONTROL Microsoft]**.
+1. Select **[!UICONTROL Microsoft]**.
 
    ![](assets/image2015-3-16-9-3a50-3a6.png)
 
-1. Klicken Sie **[!UICONTROL Bearbeiten]** in **[!UICONTROL Schritt 1: Anmeldeinformationen eingeben]**.
+1. Klicken Sie **[!UICONTROL Bearbeiten]** in **[!UICONTROL Schritt 1: Geben Sie die Anmeldeinformationen ein]**.
 
    ![](assets/image2015-3-16-9-3a48-3a43.png)
 
    >[!CAUTION]
    >
-   >Überprüfen Sie, ob Ihre Organisations-URL korrekt ist. Nachfolgende Schemaänderungen können nach der Übermittlung nicht mehr rückgängig gemacht werden. Wenn eine falsche Organisations-URL verwendet wird, ist ein neues Marketo-Abonnement erforderlich. Wenn Sie die URL nicht kennen, ([&#x200B; Sie hier, wie Sie sie finden](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/view-the-organization-service-url.md){target="_blank"}.
+   >Überprüfen Sie, ob Ihre Organisations-URL korrekt ist. Nachfolgende Schemaänderungen können nach der Übermittlung nicht mehr rückgängig gemacht werden. Wenn eine falsche Organisations-URL verwendet wird, ist ein neues Marketo-Abonnement erforderlich. Wenn Sie die URL nicht kennen, [erfahren Sie hier, wie Sie sie finden können](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/view-the-organization-service-url.md){target="_blank"}.
 
-1. Geben Sie die [!DNL Dynamics] Benutzerinformationen für die Synchronisierung ein und klicken **[!UICONTROL abschließend auf]** Speichern“.
+1. Geben Sie die Benutzerinformationen für die [!DNL Dynamics]-Synchronisierung ein und klicken Sie abschließend auf **[!UICONTROL Speichern]**.
 
    ![](assets/step-3-of-3-connect-s2s-5.png)
 
    >[!NOTE]
    >
-   >Der Benutzername in Marketo muss mit der [E-Mail-Adresse](https://docs.microsoft.com/en-us/power-platform/admin/manage-application-users#view-or-edit-the-details-of-an-application-user){target="_blank"} des Anwendungsbenutzers im CRM übereinstimmen. Das Format kann `user@domain.com` oder DOMAIN\user lauten.
+   >Der Benutzername in Marketo muss mit der [E-Mail-Adresse](https://docs.microsoft.com/en-us/power-platform/admin/manage-application-users#view-or-edit-the-details-of-an-application-user){target="_blank"} des Anwendungsbenutzers im CRM übereinstimmen. Das Format kann `user@domain.com` oder DOMAIN\user sein.
 
 ## Felder für Synchronisierung auswählen {#select-fields-to-sync}
 
-1. Klicken Sie **[!UICONTROL Bearbeiten]** in **[!UICONTROL Schritt 2: Auswahl der zu synchronisierenden Felder]**.
+1. Klicken Sie **[!UICONTROL Bearbeiten]** in **[!UICONTROL Schritt 2: Zu synchronisierende Select-Felder]**.
 
    ![](assets/image2015-3-16-9-3a51-3a28.png)
 
-1. Wählen Sie die Felder aus, die mit Marketo synchronisiert werden sollen, sodass sie vorausgewählt sind. Klicken Sie auf **[!UICONTROL Speichern]**.
+1. Select enthält die Felder, die mit Marketo synchronisiert werden sollen, sodass sie vorausgewählt sind. Klicken Sie auf **[!UICONTROL Speichern]**.
 
    ![](assets/image2016-8-25-15-3a6-3a11.png)
 
 >[!NOTE]
 >
->Marketo speichert einen Verweis auf die zu synchronisierenden Felder. Wenn Sie ein Feld in [!DNL Dynamics] löschen, wird empfohlen, dies mit [Synchronisierung deaktiviert](/help/marketo/product-docs/crm-sync/salesforce-sync/enable-disable-the-salesforce-sync.md) durchzuführen. Aktualisieren Sie dann das Schema in Marketo, indem Sie die Option [Zu synchronisierende Felder auswählen](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/microsoft-dynamics-sync-details/microsoft-dynamics-sync-field-sync/editing-fields-to-sync-before-deleting-them-in-dynamics.md) bearbeiten und speichern.
+>Marketo speichert einen Verweis auf die zu synchronisierenden Felder. Wenn Sie ein Feld in [!DNL Dynamics] löschen, wird empfohlen, dies mit deaktivierter [Synchronisierung](/help/marketo/product-docs/crm-sync/salesforce-sync/enable-disable-the-salesforce-sync.md) zu tun. Aktualisieren Sie dann das Schema in Marketo, indem Sie die [Select-Felder bearbeiten und zur Synchronisierung speichern](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/microsoft-dynamics-sync-details/microsoft-dynamics-sync-field-sync/editing-fields-to-sync-before-deleting-them-in-dynamics.md).
 
 ## Synchronisieren von Feldern für einen benutzerdefinierten Filter {#sync-fields-for-a-custom-filter}
 
 Wenn Sie einen benutzerdefinierten Filter erstellt haben, wechseln Sie zu und wählen Sie die neuen Felder aus, die mit Marketo synchronisiert werden sollen.
 
-1. Wechseln Sie zu [!UICONTROL Admin] und wählen Sie **[!UICONTROL Microsoft Dynamics]**.
+1. Wechseln Sie zu [!UICONTROL Admin] und wählen Sie **[!UICONTROL Microsoft Dynamics]** aus.
 
    ![](assets/image2015-10-9-9-3a50-3a9.png)
 
-1. Klicken Sie **[!UICONTROL Bearbeiten]** auf [!UICONTROL Details zur Feldsynchronisierung].
+1. Klicken Sie auf **[!UICONTROL Bearbeiten]** für [!UICONTROL Details zur Feldsynchronisierung].
 
    ![](assets/image2015-10-9-9-3a52-3a23.png)
 

@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '143'
-ht-degree: 15%
+source-wordcount: '140'
+ht-degree: 10%
 ---
 # Zuweisen von Personen-Partitionen zu Arbeitsbereichen {#assign-person-partitions-to-workspaces}
 
@@ -31,21 +31,21 @@ Gehen Sie wie folgt vor, um die Personenpartition und Arbeitsbereichszuweisungen
 
 >[!PREREQUISITES]
 >
->[Erstellen Sie eine neue Workspace](/help/marketo/product-docs/administration/workspaces-and-person-partitions/create-a-new-workspace.md){target="_blank"}
+>[Neue Workspace erstellen](/help/marketo/product-docs/administration/workspaces-and-person-partitions/create-a-new-workspace.md){target="_blank"}
 
 >[!CAUTION]
 >
->Arbeitsbereiche und Personenpartitionen können komplex sein. Wenden Sie sich an den [Marketo](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de){target="_blank"}Support, um Hilfe bei der Einrichtung zu erhalten.
+>Arbeitsbereiche und Personenpartitionen können komplex sein. Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}, um Hilfe bei der Einrichtung zu erhalten.
 
-1. Klicken Sie in „Mein Marketo&quot; auf **[!UICONTROL Admin]**.
+1. Klicken Sie in „Meine Marketo&quot; auf **[!UICONTROL Admin]**.
 
    ![](assets/assign-person-partitions-to-workspaces-1.png)
 
-1. Klicken Sie **[!UICONTROL Arbeitsbereiche und Partitionen]**.
+1. Klicken Sie auf **[!UICONTROL Arbeitsbereiche und Partitionen]**.
 
    ![](assets/assign-person-partitions-to-workspaces-2.png)
 
-1. Wählen Sie Ihren Arbeitsbereich aus und klicken Sie auf **[!UICONTROL Workspace bearbeiten]**.
+1. Select legt Ihren Arbeitsbereich fest und klickt auf **[!UICONTROL Workspace bearbeiten]**.
 
    ![](assets/assign-person-partitions-to-workspaces-3.png)
 
@@ -55,9 +55,9 @@ Gehen Sie wie folgt vor, um die Personenpartition und Arbeitsbereichszuweisungen
 
    >[!NOTE]
    >
-   >* Das Kontrollkästchen [!UICONTROL Alle Personenpartitionen] gibt an, dass dieser Arbeitsbereich Zugriff auf alle Personenpartitionen im System hat.
+   >* Das Kontrollkästchen &quot;[!UICONTROL Alle Personenpartitionen]&quot; zeigt an, dass dieser Arbeitsbereich Zugriff auf alle Personenpartitionen im System hat.
    >
-   >* Primäre Personenpartitionen sind die Standardpartitionen, in die alle Personen eingegeben werden. Verwenden Sie [Flussschritte](/help/marketo/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/use-add-choice-in-a-flow-step.md) oder [Zuweisungsregeln](/help/marketo/product-docs/administration/workspaces-and-person-partitions/assigning-person-partitions-with-assignment-rules.md){target="_blank"} um Personen zwischen Partitionen zu verschieben.
+   >* Primäre Personenpartitionen sind die Standardpartitionen, in die alle Personen eingegeben werden. Verwenden Sie [Flussschritte](/help/marketo/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/use-add-choice-in-a-flow-step.md) oder [Zuweisungsregeln](/help/marketo/product-docs/administration/workspaces-and-person-partitions/assigning-person-partitions-with-assignment-rules.md){target="_blank"}, um Personen zwischen Partitionen zu verschieben.
 
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
@@ -69,4 +69,4 @@ Nach dem Speichern sollten die Änderungen angezeigt werden.
 
 >[!MORELIKETHIS]
 >
->[Arbeitsbereiche und Personenpartitionen](/help/marketo/product-docs/administration/workspaces-and-person-partitions/understanding-workspaces-and-person-partitions.md){target="_blank"}.
+>[Arbeitsbereiche und Personenpartitionen verstehen](/help/marketo/product-docs/administration/workspaces-and-person-partitions/understanding-workspaces-and-person-partitions.md){target="_blank"}.

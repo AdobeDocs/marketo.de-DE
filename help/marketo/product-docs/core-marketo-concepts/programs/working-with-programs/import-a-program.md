@@ -33,19 +33,19 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1890727c45729d801a123686fc3ffc102b76048e
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '573'
-ht-degree: 3%
+source-wordcount: '570'
+ht-degree: 2%
 ---
 # Importieren eines Programms {#import-a-program}
 
-Ein Programm kann von einem Marketo Engage-Abonnement in ein anderes importiert werden. Sie können beispielsweise ein Programm in einer Sandbox erstellen und es dann in Ihr Live-Abonnement importieren. Sie können auch ein vordefiniertes Programm aus der [Marketo-Programmbibliothek importieren](/help/marketo/product-docs/core-marketo-concepts/programs/program-library/program-import-library-overview.md){target="_blank"}.
+Ein Programm kann von einem Marketo Engage-Abonnement in ein anderes importiert werden. Sie können beispielsweise ein Programm in einer Sandbox erstellen und es dann in Ihr Live-Abonnement importieren. Sie können auch ein vordefiniertes Programm aus der [Marketo-Programmbibliothek](/help/marketo/product-docs/core-marketo-concepts/programs/program-library/program-import-library-overview.md){target="_blank"} importieren.
 
 >[!CAUTION]
 >
 >
->* Beim Importieren eines Programms werden E-Mails/Landingpages, die Snippets oder [dynamische Inhalte](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/understanding-dynamic-content.md){target="_blank"} enthalten, übersprungen.
+>* Beim Importieren eines Programms werden E-Mails/Landingpages, die Ausschnitte oder [dynamische Inhalte](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/understanding-dynamic-content.md){target="_blank"} enthalten, übersprungen.
 >
 >* Bei Programmen mit Smart Lists, die den Trigger „Benutzerdefiniertes Objekt wird aktualisiert“ enthalten, schlägt der Import fehl. Entfernen Sie diesen Trigger aus allen Smart Lists, bevor Sie die unten beschriebenen Schritte ausführen.
 
@@ -55,27 +55,27 @@ Ein Programm kann von einem Marketo Engage-Abonnement in ein anderes importiert 
 
    ![](assets/import-a-program-1.png)
 
-1. Klicken Sie auf **[!UICONTROL Neu]** und wählen Sie **[!UICONTROL Programm importieren]**.
+1. Klicken Sie auf die Dropdown-Liste **[!UICONTROL Neu]** und wählen Sie **[!UICONTROL Programm importieren]**.
 
    ![](assets/import-a-program-2.png)
 
    >[!NOTE]
    >
-   >* Programm-Import ist nur für Benutzer verfügbar, die Rollen mit aktivierter Berechtigung „Programm importieren“ haben. Weitere Informationen zu [Verwalten von Benutzerrollen und Berechtigungen](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}.
+   >* Programm-Import ist nur für Benutzer verfügbar, die Rollen mit aktivierter Berechtigung „Programm importieren“ haben. Weitere Informationen zum [Verwalten von Benutzerrollen und Berechtigungen](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}.
    >
-   >* Um ein Sandbox-Konto mit Ihrem Live-Abonnement zu verbinden, wenden Sie sich an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de){target="_blank"}.
+   >* Um ein Sandbox-Konto mit Ihrem Live-Abonnement zu verbinden, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}.
 
-1. Wählen Sie ein Marketo **[!UICONTROL Abonnement]** und ein zu importierendes Programm aus. Klicken Sie auf **[!UICONTROL Weiter]**.
+1. Ein Marketo-**[!UICONTROL Abonnement für Select]** und ein zu importierendes Programm. Klicken Sie auf **[!UICONTROL Weiter]**.
 
    ![](assets/import-a-program-3.png)
 
-1. Geben Sie **[!UICONTROL importierten Programm einen]** Kampagnenordner“ an. Klicken Sie auf **[!UICONTROL Weiter]**.
+1. Geben Sie einen **[!UICONTROL Kampagnenordner]** für das importierte Programm an. Klicken Sie auf **[!UICONTROL Weiter]**.
 
    ![](assets/import-a-program-4.png)
 
    >[!NOTE]
    >
-   >Stellen Sie sicher **[!UICONTROL dass „Standardkonfliktregeln verwenden]** ausgewählt ist. Konfliktregeln sind erforderlich, wenn Sie Programme in eine Instanz mit Assets desselben Namens importieren.
+   >Stellen Sie sicher, dass **[!UICONTROL Standardkonfliktregeln verwenden]** ausgewählt ist. Konfliktregeln sind erforderlich, wenn Sie Programme in eine Instanz mit Assets desselben Namens importieren.
 
 1. Wählen Sie die gewünschten Konfliktdetails aus und klicken Sie auf **[!UICONTROL Weiter]**.
 
@@ -85,7 +85,7 @@ Ein Programm kann von einem Marketo Engage-Abonnement in ein anderes importiert 
    >
    >Beim Importieren eines Programms, das benutzerdefinierte Flussschritte oder Regeln für die Smart-Liste verwendet, die von einem Flow Step-Service abgeleitet sind, in eine Zielinstanz, in der mehr als ein kompatibler Service Provider vorhanden ist, wird der importierende Benutzer aufgefordert, dem richtigen Service Provider in der Zielinstanz Schritte oder Regeln zuzuweisen.
 
-1. Vorschau von Details und **[!UICONTROL Import]** des Programms.
+1. Details in der Vorschau anzeigen und **[!UICONTROL Programm importieren]**.
 
    ![](assets/import-a-program-6.png)
 
@@ -101,11 +101,11 @@ Programme verwenden externe Assets wie E-Mail-Vorlagen, Landingpage-Vorlagen, Bi
 
 **E-Mail-/Landingpage-Vorlagen:** E-Mail-/Landingpage-Vorlagen werden in Design Studio importiert. Sie können Konfliktregeln verwenden, um das Verhalten zu konfigurieren, wenn eine Vorlage mit demselben Namen vorhanden ist. Unter Verwendung der Standardregel wird eine Zahl an eine Vorlage angehängt, wenn eine mit demselben Namen vorhanden ist. Wenn Sie beispielsweise bereits über eine Vorlage mit dem Namen „Standardvorlage“ verfügen, erhält die neue den Namen „Standardvorlage - 1“.
 
-**Landingpages/Forms:** Wenn in Design Studio ein Formular oder eine Landingpage mit demselben Namen vorhanden ist, werden sie weiterhin importiert, jedoch mit einer an den Namen angehängten Nummer (z. B.: Landingpage - 1).
+**Landingpages/Forms:** Wenn in Design Studio ein Formular oder eine Landingpage mit demselben Namen vorhanden ist, werden diese weiterhin importiert, jedoch mit einer an den Namen angehängten Nummer (z. B.: Landingpage - 1).
 
-**Bilder:** von Landingpages verwendeten Bilder werden in das Design-Studio importiert, es sei denn, es ist bereits ein Bild mit demselben Namen vorhanden.
+**Bilder:** Von Landingpages verwendete Bilder werden in das Design-Studio importiert, es sei denn, es existiert ein Bild mit demselben Namen.
 
-**Token:** Token, die außerhalb eines Programms leben, werden während des Importvorgangs in lokale Token konvertiert.
+**Token:** Token, die sich außerhalb eines Programms befinden, werden während des Importvorgangs in lokale Token konvertiert.
 
 >[!CAUTION]
 >

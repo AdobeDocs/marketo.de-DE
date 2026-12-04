@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '203'
-ht-degree: 8%
+source-wordcount: '200'
+ht-degree: 5%
 ---
 # Auslösen von Änderungen an benutzerdefinierten Objekten {#trigger-off-custom-object-changes}
 
@@ -32,11 +32,11 @@ ht-degree: 8%
 >
 >Diese Funktion ist nur verfügbar:
 >
->* Zur Verwendung nur mit benutzerdefinierten Marketo-Objekten, nicht mit benutzerdefinierten Objekten, die über die native [!DNL Salesforce]- oder [!DNL Microsoft Dynamics]-Integration synchronisiert werden
+>* Nur zur Verwendung mit benutzerdefinierten Marketo-Objekten, nicht mit benutzerdefinierten Objekten, die über die native Integration [!DNL Salesforce] oder [!DNL Microsoft Dynamics] synchronisiert werden
 >
 >* Als Trigger, nicht als Filter
 >
->Wenden Sie sich an den [Marketo](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de)Support, um die Trigger für benutzerdefinierte Objektänderungen zu aktivieren.
+>Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de), um die Trigger für benutzerdefinierte Objektänderungen aktivieren zu lassen.
 
 In der Smart-Liste einer Smart-Kampagne können Sie eine Flussaktion mit Trigger versehen, wenn ein benutzerdefiniertes Objekt einer Person oder einem Unternehmen hinzugefügt wird. Sie können auch eine Smart-Liste erstellen, die eine _Änderung_ in einem benutzerdefinierten Objekt als Trigger verwendet. Verwenden Sie sie beispielsweise, um eine E-Mail zu senden, wenn ein Kursname aktualisiert wird.
 
@@ -44,7 +44,7 @@ In der Smart-Liste einer Smart-Kampagne können Sie eine Flussaktion mit Trigger
 >
 >Wenn ein benutzerdefinierter Objektdatensatz geändert wird, wird kein Aktivitätsprotokolleintrag erstellt.
 
-1. Navigieren Sie in Marketo Engage zu **[!UICONTROL Marketing-Aktivitäten]**.
+1. Wechseln Sie in Marketo Engage zu **[!UICONTROL Marketing-Aktivitäten]**.
 
    ![](assets/trigger-off-custom-object-changes-1.png)
 
@@ -56,7 +56,7 @@ In der Smart-Liste einer Smart-Kampagne können Sie eine Flussaktion mit Trigger
 
    ![](assets/trigger-off-custom-object-changes-3.png)
 
-1. Wählen Sie das Attribut [!UICONTROL Trigger &#x200B;].
+1. Select: das [!UICONTROL Trigger-Attribut].
 
    ![](assets/trigger-off-custom-object-changes-4.png)
 
@@ -70,5 +70,5 @@ In der Smart-Liste einer Smart-Kampagne können Sie eine Flussaktion mit Trigger
 
    >[!NOTE]
    >
-   >* [Erstellen einer Smart-Liste](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/creating-a-smart-list/create-a-smart-list.md)
-   >* [Grundlegendes zu benutzerdefinierten Marketo-Objekten](/help/marketo/product-docs/administration/marketo-custom-objects/understanding-marketo-custom-objects.md)
+   >* [Smart-Liste erstellen](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/creating-a-smart-list/create-a-smart-list.md)
+   >* [Benutzerdefinierte Marketo-Objekte verstehen](/help/marketo/product-docs/administration/marketo-custom-objects/understanding-marketo-custom-objects.md)

@@ -12,14 +12,14 @@ feature_v2:
     internal-label: Integrations
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '266'
-ht-degree: 8%
+source-wordcount: '263'
+ht-degree: 6%
 ---
 # Verwalten Ihres Profils {#manage-your-profile}
 
-Auf der Seite [!UICONTROL Mein Profil] können Sie Ihren Namen, die Sprache/das Gebietsschema/die Zeitzone Ihres Kontos aktualisieren und auch Ihr Passwort ändern.
+Auf Ihrer Seite [!UICONTROL Mein Profil] können Sie Ihren Namen, die Sprache/das Gebietsschema/die Zeitzone Ihres Kontos aktualisieren und auch Ihr Kennwort ändern.
 
 ## Kontodetails {#account-details}
 
@@ -35,7 +35,7 @@ Hier können Sie Ihren Namen und/oder Ihr Kennwort aktualisieren.
 
 >[!NOTE]
 >
->Ihre E-Mail-Adresse ist so eingestellt, dass nur sie angezeigt wird. Wenn Sie das ändern müssen, wenden Sie sich an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de).
+>Ihre E-Mail-Adresse ist so eingestellt, dass nur sie angezeigt wird. Wenn Sie das ändern müssen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).
 
 In diesem Abschnitt können Sie auch Ihr Kennwort ändern. Die Schritte werden in diesem Dokument beschrieben.
 
@@ -61,15 +61,15 @@ So ändern Sie die Sprache, das Gebietsschema und/oder die Zeitzone Ihres Kontos
 
    ![](assets/manage-your-profile-4.png)
 
-1. Um Ihre Sprache zu ändern, klicken Sie auf **[!UICONTROL Dropdown-]** Sprache und wählen Sie eine aus.
+1. Um Ihre Sprache zu ändern, klicken Sie auf die Dropdown-Liste **[!UICONTROL Sprache]** und wählen Sie eine aus.
 
    ![](assets/manage-your-profile-5.png)
 
-1. Gebietsschema bezieht sich hier auf die Region, in der diese Sprache gesprochen wird. Klicken Sie auf **[!UICONTROL Gebietsschema]** Dropdown-Liste und wählen Sie.
+1. Gebietsschema bezieht sich hier auf die Region, in der diese Sprache gesprochen wird. Klicken Sie auf die Dropdown-Liste **[!UICONTROL Gebietsschema]** und wählen Sie.
 
    ![](assets/manage-your-profile-6.png)
 
-1. Klicken Sie auf **[!UICONTROL Dropdown-]** „Ihre Zeitzone“ und wählen Sie.
+1. Klicken Sie auf die Dropdown-Liste **[!UICONTROL Ihre Zeitzone]** und wählen Sie eine aus.
 
    ![](assets/manage-your-profile-7.png)
 

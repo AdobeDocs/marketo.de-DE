@@ -18,10 +18,10 @@ subfeature_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 115ae737bd08722278cb207b24827e109bb259bf
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '688'
-ht-degree: 2%
+source-wordcount: '685'
+ht-degree: 1%
 ---
 # Anmelden mit OAuth 2.0 {#log-in-using-oauth-2-0}
 
@@ -29,19 +29,19 @@ Salesforce verwendet das OAuth-Protokoll, um Benutzenden von Programmen einen si
 
 >[!IMPORTANT]
 >
->Um Marketo und [!DNL Salesforce] über OAuth zu verbinden, melden Sie sich über einen privaten Browser (Inkognito) bei Marketo an, um eine Verbindung mit [!DNL Salesforce] mit dem falschen Benutzernamen zu vermeiden.
+>Um Marketo und [!DNL Salesforce] mit OAuth zu verbinden, melden Sie sich über einen privaten Browser (Inkognito) bei Marketo an, um eine Verbindung mit [!DNL Salesforce] mit dem falschen Benutzernamen zu vermeiden.
 
 ## Externe Client-App einrichten {#set-up-external-client-app}
 
 >[!NOTE]
 >
->Seit September 2025 schränkt Salesforce die Verwendung von &quot;[&#x200B; Apps“ &#x200B;](https://help.salesforce.com/s/articleView?id=005132365&type=1){target="_blank"}. Bestehende Benutzende, die eine Connected App auf Grundlage unserer Dokumentation eingerichtet haben, können entweder die Berechtigung „Deinstallierte Connected Apps genehmigen“ zum Profil des Marketo Sync-Benutzenden hinzufügen oder eine neue externe Client-App erstellen, wie unten beschrieben.
+>Seit September 2025 schränkt Salesforce die Verwendung von [verbundenen Apps ein](https://help.salesforce.com/s/articleView?id=005132365&type=1){target="_blank"}. Bestehende Benutzende, die eine Connected App auf Grundlage unserer Dokumentation eingerichtet haben, können entweder die Berechtigung „Deinstallierte Connected Apps genehmigen“ zum Profil des Marketo Sync-Benutzenden hinzufügen oder eine neue externe Client-App erstellen, wie unten beschrieben.
 
-1. Klicken Sie in Salesforce auf das Zahnradsymbol und wählen Sie **Setup**.
+1. Klicken Sie in Salesforce auf das Zahnradsymbol und wählen Sie **Setup** aus.
 
    ![](assets/log-in-using-oauth-1.png)
 
-1. Geben Sie `App Manager` in das Feld „Schnellsuche“ ein und wählen Sie **App Manager**.
+1. Geben Sie in das Feld „Schnellsuche“ `App Manager` ein und wählen Sie dann **App Manager** aus.
 
    ![](assets/log-in-using-oauth-2.png)
 
@@ -49,19 +49,19 @@ Salesforce verwendet das OAuth-Protokoll, um Benutzenden von Programmen einen si
 
    ![](assets/log-in-using-oauth-3.png)
 
-1. Füllen Sie die Details unter &quot;_&quot;_. Legen Sie _Verteilungsstatus_ auf &quot;**&quot;**.
+1. Füllen Sie die Details unter _Grundlegende Informationen_ aus. _Verteilungsstatus_ auf **Lokal** setzen.
 
    ![](assets/log-in-using-oauth-4.png)
 
-1. Erweitern Sie den Abschnitt **API (OAuth-Einstellungen aktivieren** und aktivieren Sie das Kontrollkästchen **[!UICONTROL OAuth aktivieren]**. Geben Sie _Callback-_) `https://app.marketo.com/salesforce/getSfdcOAuthTokensRedirect` ein. Wählen Sie alle verfügbaren OAuth-Bereiche aus und klicken Sie auf den Pfeil, um sie hinzuzufügen.
+1. Erweitern Sie den Abschnitt **API (OAuth-Einstellungen aktivieren)** und aktivieren Sie das Kontrollkästchen **[!UICONTROL OAuth aktivieren]**. Geben Sie für _Callback-URL_ `https://app.marketo.com/salesforce/getSfdcOAuthTokensRedirect` ein. Select zeigt alle verfügbaren OAuth-Bereiche an und klickt auf den Pfeil, um sie hinzuzufügen.
 
    ![](assets/log-in-using-oauth-5.png)
 
-1. Stellen _unter „Fluss-_&quot; sicher, dass keine Felder ausgewählt sind.
+1. Stellen Sie unter _Fluss-Aktivierung_ sicher, dass keine Felder ausgewählt sind.
 
    ![](assets/log-in-using-oauth-6.png)
 
-1. Stellen Sie unter _Sicherheit_ sicher, dass nur **Geheimnis für Webserverfluss erforderlich**, **Geheimnis für Aktualisierungstokenfluss erforderlich** und **Korrekturabzugsschlüssel für Code Exchange (PKCE) erforderlich…** ausgewählt sind.
+1. Stellen Sie unter _Sicherheit_ sicher, dass nur **Geheimnis für Webserver-Fluss anfordern**, **Geheimnis für Aktualisierungs-Token-Fluss anfordern** und **Korrekturabzugsschlüssel für Code-Austausch anfordern (PKCE)…** ausgewählt sind.
 
    ![](assets/log-in-using-oauth-7.png)
 
@@ -69,11 +69,11 @@ Salesforce verwendet das OAuth-Protokoll, um Benutzenden von Programmen einen si
 
    ![](assets/log-in-using-oauth-8.png)
 
-1. Nachdem die neue externe Client-App erstellt wurde, wählen Sie die Registerkarte **Einstellungen** und erweitern Sie den Abschnitt **OAuth-Einstellungen**.
+1. Nachdem die neue externe Client-App erstellt wurde, wählen Sie die Registerkarte **Einstellungen** aus und erweitern Sie den Abschnitt **OAuth-Einstellungen**.
 
    ![](assets/log-in-using-oauth-9.png)
 
-1. Klicken Sie auf die **Consumer Key and Secret**, um eine neue Registerkarte zu öffnen. Kopieren Sie beide Nummern und speichern Sie sie (Sie benötigen sie später zur Verwendung in Marketo Engage).
+1. Klicken Sie auf die Schaltfläche **Consumer Key and Secret**, um eine neue Registerkarte zu öffnen. Kopieren Sie beide Nummern und speichern Sie sie (Sie benötigen sie später zur Verwendung in Marketo Engage).
 
    ![](assets/log-in-using-oauth-10.png)
 
@@ -84,18 +84,18 @@ Salesforce verwendet das OAuth-Protokoll, um Benutzenden von Programmen einen si
 >* Der API-Zugriff muss für den Salesforce Sync-Benutzer aktiviert sein (wenn Sie Salesforce Professional Edition verwenden, ist dieser Zugriff standardmäßig nicht verfügbar. Wenden Sie sich an Ihren Salesforce-Kundenbetreuer).
 >* Marketo Sync-Benutzer muss in Salesforce erstellt werden.
 >* Popup-Blocker sind deaktiviert.
->* Die verbundene App wird erstellt und der [!UICONTROL Consumer Key] und [!UICONTROL Consumer Secret] können verwendet werden.
->* Wenden Sie sich an den [Marketo](https://experienceleague.adobe.com/de/support)Support, um die folgenden Funktionen aktivieren zu lassen: OAuth für SFDC-Synchronisierung aktivieren, Geheimnis für Aktualisierungstoken-Fluss anfordern und Korrekturabzugsschlüssel für Code Exchange (PKCE).
+>* Die verbundene App wird erstellt und der [!UICONTROL Consumer Key] und das [!UICONTROL Consumer Secret] können verwendet werden.
+>* Wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/de/support), um die folgenden Funktionen aktivieren zu lassen: OAuth für SFDC-Synchronisierung aktivieren, Geheime Daten für Aktualisierungstoken-Fluss erfordern und Korrekturabzugsschlüssel für Code Exchange (PKCE).
 
 >[!CAUTION]
 >
->Blenden Sie alle Felder, die Sie in Marketo nicht benötigen, aus dem Synchronisierungsbenutzer aus, bevor Sie auf &quot;**[!UICONTROL &quot;]**. Nachdem Sie auf Felder synchronisieren geklickt haben, werden alle Felder, die der Benutzer in SFDC sehen kann, in Marketo erstellt und können nicht gelöscht werden.
+>Blenden Sie vor dem Klicken auf **[!UICONTROL Felder synchronisieren]** alle Felder aus, die Sie in Marketo nicht benötigen. Nachdem Sie auf Felder synchronisieren geklickt haben, werden alle Felder, die der Benutzer in SFDC sehen kann, in Marketo erstellt und können nicht gelöscht werden.
 
-1. Klicken Sie im Marketo Admin-Bereich auf **[!UICONTROL CRM]** und dann auf **[!UICONTROL Mit Salesforce synchronisieren]**.
+1. Klicken Sie im Marketo-Admin-Abschnitt auf **[!UICONTROL CRM]** und dann auf **[!UICONTROL Mit Salesforce synchronisieren]**.
 
    ![](assets/log-in-using-oauth-11.png)
 
-1. Fügen Sie den Consumer Key und das Consumer Secret hinzu, die Sie zuvor aufgezeichnet haben, und klicken Sie auf **[!UICONTROL Speichern]**.
+1. Fügen Sie den Consumer Key und das Consumer Secret hinzu, die Sie zuvor aufgezeichnet haben, und klicken Sie auf und **[!UICONTROL Speichern]**.
 
    ![](assets/log-in-using-oauth-12.png)
 
@@ -105,7 +105,7 @@ Salesforce verwendet das OAuth-Protokoll, um Benutzenden von Programmen einen si
 
    >[!CAUTION]
    >
-   >Wenn Sie Benutzername/Kennwort/Token-Felder sehen und nicht die Schaltfläche „Mit Salesforce anmelden“, ist Ihr Marketo-Abonnement für die Standardauthentifizierung aktiviert. Siehe [Einrichten von Marketo mit einfacher Authentifizierung](/help/marketo/product-docs/crm-sync/salesforce-sync/setup/enterprise-unlimited-edition/step-3-of-3-connect-marketo-and-salesforce-enterprise-unlimited.md){target="_blank"}. Sobald die Synchronisierung mit der Verwendung eines Satzes von Anmeldeinformationen beginnt, erfolgt kein Wechsel von Salesforce-Anmeldeinformationen oder -Abonnements. Um OAuth 2.0 für Ihre Salesforce-Authentifizierung einrichten zu lassen, wenden Sie sich an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+   >Wenn Sie Benutzername/Kennwort/Token-Felder sehen und nicht die Schaltfläche „Mit Salesforce anmelden“, ist Ihr Marketo-Abonnement für die Standardauthentifizierung aktiviert. Siehe [Einrichten von Marketo mit einfacher Authentifizierung](/help/marketo/product-docs/crm-sync/salesforce-sync/setup/enterprise-unlimited-edition/step-3-of-3-connect-marketo-and-salesforce-enterprise-unlimited.md){target="_blank"}. Sobald die Synchronisierung mit der Verwendung eines Satzes von Anmeldeinformationen beginnt, erfolgt kein Wechsel von Salesforce-Anmeldeinformationen oder -Abonnements. Um OAuth 2.0 für Ihre Salesforce-Authentifizierung einrichten zu lassen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}.
 
 1. Es wird ein Popup mit der Salesforce-Anmeldeseite angezeigt. Geben Sie die Anmeldeinformationen für den &quot;Marketo Sync User“ ein und melden Sie sich an.
 
@@ -115,23 +115,23 @@ Salesforce verwendet das OAuth-Protokoll, um Benutzenden von Programmen einen si
 
    ![](assets/log-in-using-oauth-15.png)
 
-1. Nach erfolgreicher Überprüfung wird die Zugriffsseite angezeigt, auf der der Zugriff angefordert wird. Klicken Sie **[!UICONTROL Zulassen]**.
+1. Nach erfolgreicher Überprüfung wird die Zugriffsseite angezeigt, auf der der Zugriff angefordert wird. Klicken Sie auf **[!UICONTROL Zulassen]**.
 
    ![](assets/log-in-using-oauth-16.png)
 
-1. In einigen Minuten wird in Marketo ein Popup angezeigt. Klicken Sie **[!UICONTROL Anmeldedaten bestätigen]**.
+1. In einigen Minuten wird in Marketo ein Popup angezeigt. Klicken Sie auf **[!UICONTROL Anmeldeinformationen bestätigen]**.
 
    ![](assets/log-in-using-oauth-17.png)
 
-1. Klicken Sie nach Abschluss der Feldsynchronisierung auf **[!UICONTROL Salesforce-Synchronisierung]**.
+1. Klicken Sie nach Abschluss der Feldsynchronisierung auf **[!UICONTROL Salesforce-Synchronisierung starten]**.
 
    ![](assets/log-in-using-oauth-18.png)
 
-1. Klicken Sie **[!UICONTROL Synchronisierung starten]**.
+1. Klicken Sie auf **[!UICONTROL Synchronisierung starten]**.
 
    ![](assets/log-in-using-oauth-19.png)
 
-Ihre Synchronisierung zwischen Marketo und [!DNL Salesforce] wird jetzt ausgeführt.
+Die Synchronisierung zwischen Marketo und [!DNL Salesforce] wird jetzt ausgeführt.
 
 ![](assets/log-in-using-oauth-20.png)
 

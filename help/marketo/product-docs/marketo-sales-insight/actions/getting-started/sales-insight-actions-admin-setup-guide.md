@@ -14,20 +14,20 @@ feature_v2:
     internal-label: Database
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '669'
-ht-degree: 4%
+source-wordcount: '666'
+ht-degree: 3%
 ---
 # Admin-Einrichtungshandbuch für Sales Insight Actions {#sales-insight-actions-admin-setup-guide}
 
 >[!NOTE]
 >
->Marketo Sales Insight Actions ist ein Web-basiertes Programm, das über das [Marketo Sales Insight Package&rbrace; ausschließlich mit dem Salesforce CRM integriert &#x200B;](/help/marketo/product-docs/marketo-sales-insight/msi-for-salesforce/installation/install-marketo-sales-insight-package-in-salesforce-appexchange.md){target="_blank"}. Dies wird manchmal als &quot;Marketo-Vertrieb“ oder einfach als „Aktionen“ bezeichnet.
+>Marketo Sales Insight Actions ist eine Web-basierte Anwendung, die über das [Marketo Sales Insight Package](/help/marketo/product-docs/marketo-sales-insight/msi-for-salesforce/installation/install-marketo-sales-insight-package-in-salesforce-appexchange.md){target="_blank"} ausschließlich mit dem Salesforce CRM integriert wird. Dies wird manchmal als &quot;Marketo-Vertrieb“ oder einfach als „Aktionen“ bezeichnet.
 
 >[!PREREQUISITES]
 >
->* Vergewissern Sie sich beim Adobe Account Team (Ihrem Account Manager), dass MSI Actions für Ihr Marketo Engage Account aktiviert wurde (wenn Sie keinen Account Manager haben, wenden Sie sich an den [Marketo Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de){target="_blank"}).
+>* Vergewissern Sie sich beim Adobe Account Team (Ihrem Account Manager), dass MSI Actions für Ihr Marketo Engage Account aktiviert wurde (wenn Sie keinen Account Manager haben, wenden Sie sich an den [Marketo Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}).
 >* Die Synchronisierung von Marketo und Salesforce muss eingerichtet sein.
 
 <table>
@@ -40,7 +40,7 @@ ht-degree: 4%
   <td>Marketo-Kundenkonto einrichten</td>
  </tr>
  <tr>
-  <td>Marketo Admin oder <br/>[!DNL Salesforce] Admin</td>
+  <td>Marketo-Administrator oder <br/>[!DNL Salesforce]-Administrator</td>
   <td>Marketo-Kundenkonto mit verbinden [!DNL Salesforce]</td>
  </tr>
  <tr>
@@ -75,7 +75,7 @@ ht-degree: 4%
    >
    >Wenn auf der Karte „Integrationsinformationen“ keine Client-ID und kein Client-Geheimnis angezeigt werden, aktivieren Sie Ihre Actions-Instanz, indem Sie den ersten Benutzer einladen. Die Client-ID und das Client-Geheimnis werden dann angezeigt.
 
-1. Klicken Sie **Sales Insight**, dann **Actions Config**. Wählen Sie aus einer Liste von Marketo-Administratoren aus, die eingeladen werden sollen, und klicken Sie auf **Einladen senden**.
+1. Klicken Sie auf **Sales Insight** und dann auf **Aktionskonfiguration**. Select in einer Liste der Marketo-Administratoren, die eingeladen werden sollen, und klicken auf **Einladung senden**.
 
    ![](assets/msi-actions-admin-guide-2.png)
 
@@ -83,7 +83,7 @@ Der Benutzer erhält eine E-Mail mit Schritten, um Zugriff auf das Konto zu erha
 
 >[!NOTE]
 >
->Zusätzliche Benutzende werden nicht über Marketo hinzugefügt, sondern über die Seite „Kundenverwaltung“ des Kundenkontos. [Klicken Sie hier](/help/marketo/product-docs/marketo-sales-connect/admin/invite-users.md){target="_blank"} um mehr über das Hinzufügen zusätzlicher Benutzer zu erfahren.
+>Zusätzliche Benutzende werden nicht über Marketo hinzugefügt, sondern über die Seite „Kundenverwaltung“ des Kundenkontos. [Klicken Sie hier](/help/marketo/product-docs/marketo-sales-connect/admin/invite-users.md){target="_blank"}, um mehr über das Hinzufügen zusätzlicher Benutzer zu erfahren.
 
 ## Marketo-Kundenkonto mit [!DNL Salesforce] verbinden {#connect-marketo-sales-account-to-salesforce}
 
@@ -91,11 +91,11 @@ Der Benutzer erhält eine E-Mail mit Schritten, um Zugriff auf das Konto zu erha
 
    ![](assets/msi-actions-admin-guide-3.png)
 
-1. Klicken [!UICONTROL &#x200B; unter „Admin-]&quot; auf **[!UICONTROL Salesforce]**.
+1. Klicken Sie unter [!UICONTROL Admin-Einstellungen] auf **[!UICONTROL Salesforce]**.
 
    ![](assets/msi-actions-admin-guide-4.png)
 
-1. Klicken Sie auf [!UICONTROL &#x200B; Registerkarte &#x200B;]Verbindungen und Anpassungen“ auf **[!UICONTROL Verbinden]**.
+1. Klicken Sie auf der Registerkarte [!UICONTROL Verbindungen und Anpassungen] auf **[!UICONTROL Verbinden]**.
 
    ![](assets/msi-actions-admin-guide-5.png)
 
@@ -111,7 +111,7 @@ Wenn Sie bereits bei Salesforce angemeldet sind, sind Sie angemeldet. Wenn nicht
 
    ![](assets/msi-actions-admin-guide-7.png)
 
-1. Klicken [!UICONTROL &#x200B; unter „Admin-]&quot; auf **Marketo**.
+1. Klicken Sie unter [!UICONTROL Admin-Einstellungen] auf **Marketo**.
 
    ![](assets/msi-actions-admin-guide-8.png)
 
@@ -125,25 +125,25 @@ Wenn Sie bereits bei Salesforce angemeldet sind, sind Sie angemeldet. Wenn nicht
 
 ## Initiieren der Datensynchronisation {#initiate-data-sync}
 
-Die Feldsynchronisierung zur Datenvereinheitlichung für Sales Insight Actions ermöglicht es dem System, Personeninformationen aus Ihrer Marketo Engage-Datenbank in Ihre Sales Insight Actions-Datenbank zu ziehen, Ihre Personendaten auf dem neuesten Stand zu halten und sicherzustellen, dass Aktivitäten in Marketo und [!DNL Salesforce] auf den richtigen Datensätzen protokolliert werden.
+Mit der Feldsynchronisierung zur Datenvereinheitlichung für Sales Insight Actions kann das System Personeninformationen aus Ihrer Marketo Engage-Datenbank in Ihre Sales Insight Actions-Datenbank abrufen, Ihre Personendaten auf dem neuesten Stand halten und sicherstellen, dass Aktivitäten in Marketo und [!DNL Salesforce] auf den richtigen Datensätzen protokolliert werden.
 
 >[!CAUTION]
 >
->Nachdem Sie die Datensynchronisation initiiert haben, sollten Sie **nicht** den ursprünglichen Benutzer aus Ihrer Sales Insight Actions-Instanz entfernen. Dies ist der Benutzer, an den die erste Einladung gesendet wurde.
+>Nachdem Sie die Datensynchronisation initiiert haben, sollten Sie **nicht** den Originalbenutzer aus Ihrer Sales Insight Actions-Instanz entfernen. Dies ist der Benutzer, an den die erste Einladung gesendet wurde.
 
 1. Klicken Sie in Marketo auf **[!UICONTROL Admin]**.
 
    ![](assets/msi-actions-admin-guide-10.png)
 
-1. Klicken Sie **[!UICONTROL Sales Insight]**.
+1. Klicken Sie auf **[!UICONTROL Sales Insight]**.
 
    ![](assets/msi-actions-admin-guide-11.png)
 
-1. Klicken Sie auf **[!UICONTROL Registerkarte]** Aktionskonfiguration“. Klicken Sie auf der Karte Aktion Feldsynchronisierung auf **[!UICONTROL Synchronisieren]**.
+1. Klicken Sie auf die Registerkarte **[!UICONTROL Aktionskonfiguration]**. Klicken Sie auf der Karte „Aktionsfeld-Synchronisierung“ auf **[!UICONTROL Synchronisieren]**.
 
    ![](assets/msi-actions-admin-guide-12.png)
 
-1. Sie sehen eine Vorschau der Felder, die synchronisiert werden. Klicken Sie **[!UICONTROL Synchronisierung starten]**.
+1. Sie sehen eine Vorschau der Felder, die synchronisiert werden. Klicken Sie auf **[!UICONTROL Synchronisierung starten]**.
 
    ![](assets/msi-actions-admin-guide-13.png)
 
@@ -151,7 +151,7 @@ Die Feldsynchronisierung zur Datenvereinheitlichung für Sales Insight Actions e
 
    >[!NOTE]
    >
-   >Weitere Informationen dazu, wie Personen- und Aktivitätsdaten zwischen Sales Insight Actions, Marketo und Salesforce synchronisiert werden, [hier &#x200B;](/help/marketo/product-docs/marketo-sales-insight/actions/admin/sync-sales-action-data-with-marketo-and-salesforce.md){target="_blank"}.
+   >Weitere Informationen dazu, wie Personen- und Aktivitätsdaten zwischen Sales Insight Actions, Marketo und Salesforce synchronisiert werden, finden Sie [hier](/help/marketo/product-docs/marketo-sales-insight/actions/admin/sync-sales-action-data-with-marketo-and-salesforce.md){target="_blank"}.
 
 ## Einzelne Benutzer zu MSI-Aktionen einladen {#invite-individual-users-to-msi-actions}
 
@@ -159,11 +159,11 @@ Die Feldsynchronisierung zur Datenvereinheitlichung für Sales Insight Actions e
 
    ![](assets/msi-actions-admin-guide-14.png)
 
-1. Wählen [!UICONTROL &#x200B; unter &quot;]&quot; die Option **[!UICONTROL Benutzerverwaltung]** aus.
+1. Wählen Sie unter [!UICONTROL Admin-Einstellungen] **[!UICONTROL User Management]** aus.
 
    ![](assets/msi-actions-admin-guide-15.png)
 
-1. Klicken Sie auf **[!UICONTROL Aktionen]** und wählen Sie **[!UICONTROL Benutzer einladen]** aus.
+1. Klicken Sie auf **[!UICONTROL Aktionen]** und wählen Sie **[!UICONTROL Benutzer einladen]**.
 
    ![](assets/msi-actions-admin-guide-16.png)
 
@@ -183,7 +183,7 @@ Sie erhalten eine Bestätigungsnachricht.
 
    ![](assets/msi-actions-admin-guide-18.png)
 
-1. Wählen [!UICONTROL &#x200B; unter &quot;]&quot; die Option **[!UICONTROL Benutzerverwaltung]** aus.
+1. Wählen Sie unter [!UICONTROL Admin-Einstellungen] **[!UICONTROL User Management]** aus.
 
    ![](assets/msi-actions-admin-guide-19.png)
 
@@ -191,7 +191,7 @@ Sie erhalten eine Bestätigungsnachricht.
 
    ![](assets/msi-actions-admin-guide-20.png)
 
-1. Suchen Sie die CSV-Datei auf Ihrem Computer, wählen Sie sie aus und klicken Sie auf **[!UICONTROL Weiter]**.
+1. Suchen Sie die CSV auf Ihrem Computer, wählen Sie sie aus und klicken Sie auf **[!UICONTROL Weiter]**.
 
    ![](assets/msi-actions-admin-guide-21.png)
 
@@ -203,4 +203,4 @@ Sie erhalten eine Bestätigungsnachricht, sobald die Einladungen gesendet wurden
 
 >[!NOTE]
 >
->Sobald dies geschehen ist, können Sie entweder Ihr bestehendes MSI-Paket aktualisieren oder ein neues installieren und mit &quot;[&#x200B; von MSI-Aktionen in Salesforce&quot; &#x200B;](/help/marketo/product-docs/marketo-sales-insight/actions/crm/salesforce-package-configuration/sales-insight-actions-configuration-in-salesforce.md){target="_blank"}.
+>Sobald dies geschehen ist, können Sie entweder Ihr bestehendes MSI-Paket aktualisieren oder ein neues installieren und mit [Konfigurieren von MSI-Aktionen in Salesforce](/help/marketo/product-docs/marketo-sales-insight/actions/crm/salesforce-package-configuration/sales-insight-actions-configuration-in-salesforce.md){target="_blank"} fortfahren.

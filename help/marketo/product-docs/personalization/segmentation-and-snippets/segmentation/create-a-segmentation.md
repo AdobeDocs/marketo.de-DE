@@ -27,18 +27,16 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 246
-ht-degree: 5%
-
+source-wordcount: '243'
+ht-degree: 2%
 ---
-
 # Erstellen einer Segmentierung {#create-a-segmentation}
 
 Mit der Segmentierung können Sie Personen für Berichte und dynamische Inhalte in unterschiedlichen Profilen gruppieren. So können Sie sie erstellen:
 
-1. Gehen Sie zu Ihrer **[!UICONTROL Datenbank]**.
+1. Zu Ihrer **[!UICONTROL Datenbank]** wechseln.
 
    ![](assets/create-a-segmentation-1.png)
 
@@ -66,7 +64,7 @@ Mit der Segmentierung können Sie Personen für Berichte und dynamische Inhalte 
    >
    >Die Gesamtzahl der Segmente, die Sie in einer Segmentierung erstellen können, hängt von der Anzahl und dem Typ der verwendeten Filter sowie davon ab, wie komplex die Logik Ihrer Segmente ist. Sie können zwar mithilfe von Standardfeldern bis zu 100 Segmente erstellen, aber die Verwendung anderer Filtertypen kann die Komplexität erhöhen, und Ihre Segmentierung kann möglicherweise nicht genehmigt werden. Einige Beispiele sind: benutzerdefinierte Felder, Felder für Mitglieder der Liste, Felder für Lead-Inhaber und Umsatzstadien.
    >
-   >Wenn Sie während der Genehmigung eine Fehlermeldung erhalten und Unterstützung beim Reduzieren der Komplexität Ihrer Segmentierung benötigen, wenden Sie sich an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de).
+   >Wenn Sie während der Genehmigung eine Fehlermeldung erhalten und Unterstützung beim Reduzieren der Komplexität Ihrer Segmentierung benötigen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).
 
 1. Segmente per Drag-and-Drop verschieben, um ihre Reihenfolge zu ändern. Klicken Sie abschließend auf **[!UICONTROL Erstellen]**.
 
@@ -74,7 +72,7 @@ Mit der Segmentierung können Sie Personen für Berichte und dynamische Inhalte 
 
    >[!NOTE]
    >
-   >Eine Person qualifiziert sich für das erste passende Segment in der definierten [Reihenfolge](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/segmentation-order-priority.md).
+   >Eine Person qualifiziert sich für das erste übereinstimmende Segment in der definierten [Bestellung](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/segmentation-order-priority.md).
 
    >[!NOTE]
    >
@@ -84,4 +82,4 @@ Mit der Segmentierung können Sie Personen für Berichte und dynamische Inhalte 
 
    >[!MORELIKETHIS]
    >
-   >[Definieren von Segmentregeln](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/define-segment-rules.md)
+   >[Segmentregeln definieren](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/define-segment-rules.md)

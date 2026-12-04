@@ -4,10 +4,10 @@ title: Verwalten Ihres Profils
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '279'
-ht-degree: 8%
+source-wordcount: '276'
+ht-degree: 5%
 ---
 # Verwalten Ihres Profils {#manage-your-profile}
 
@@ -27,7 +27,7 @@ Hier können Sie Ihren Namen und/oder Ihr Kennwort aktualisieren.
 
 >[!NOTE]
 >
->Ihre E-Mail-Adresse ist so eingestellt, dass nur sie angezeigt wird. Wenn Sie das ändern müssen, wenden Sie sich an den [Marketo-Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de).
+>Ihre E-Mail-Adresse ist so eingestellt, dass nur sie angezeigt wird. Wenn Sie das ändern müssen, wenden Sie sich an den [Marketo-Support](https://experienceleague.adobe.com/support/v2/?lang=de).
 
 In diesem Abschnitt können Sie auch Ihr Kennwort ändern. Die Schritte werden in diesem Dokument beschrieben.
 
@@ -53,15 +53,15 @@ So ändern Sie die Sprache, das Gebietsschema und/oder die Zeitzone Ihres Kontos
 
    ![](assets/manage-your-profile-4.png)
 
-1. Um Ihre Sprache zu ändern, klicken Sie auf **Dropdown-** Sprache und wählen Sie eine aus.
+1. Um Ihre Sprache zu ändern, klicken Sie auf die Dropdown-Liste **Sprache** und wählen Sie eine aus.
 
    ![](assets/manage-your-profile-5.png)
 
-1. Gebietsschema bezieht sich hier auf die Region, in der diese Sprache gesprochen wird. Eine wird standardmäßig ausgewählt, wenn Sie Ihre Sprache ändern. Um sie jedoch manuell zu ändern, klicken Sie auf die **Gebietsschema** Dropdown-Liste und treffen Sie Ihre Wahl.
+1. Gebietsschema bezieht sich hier auf die Region, in der diese Sprache gesprochen wird. Wenn Sie Ihre Sprache ändern, wird standardmäßig eine Sprache ausgewählt. Um sie jedoch manuell zu ändern, klicken Sie auf die Dropdown-Liste **Gebietsschema** und wählen Sie eine aus.
 
    ![](assets/manage-your-profile-6.png)
 
-1. Klicken Sie auf **Dropdown-** „Ihre Zeitzone“ und wählen Sie.
+1. Klicken Sie auf die Dropdown-Liste **Ihre Zeitzone** und wählen Sie eine aus.
 
    ![](assets/manage-your-profile-7.png)
 

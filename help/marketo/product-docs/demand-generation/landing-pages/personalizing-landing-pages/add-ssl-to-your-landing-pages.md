@@ -16,16 +16,16 @@ feature_v2:
 subfeature_v2:
   - id: edda586e-0147-48f2-b791-992622a00783
     internal-label: Landing pages
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '875'
-ht-degree: 14%
+source-wordcount: '863'
+ht-degree: 11%
 ---
 # Hinzufügen von SSL zu Landingpages {#add-ssl-to-your-landing-pages}
 
 Mit der SSL-Verschlüsselung (Secure Socket Layer) können Sie alle Landingpages für eine Marketo Engage-Instanz sicher machen.
 
-Wenn Sie ein Web-Formular ausfüllen oder eine Landingpage besuchen, die von Marketo Engage gehostet wird, werden die Informationen standardmäßig über ein nicht sicheres Protokoll (HTTP) gesendet. Gemäß der Richtlinie Ihres Unternehmens möchten Sie möglicherweise die an Marketo gesendeten Informationen über (HTTPS) sichern. Wenn Sie beispielsweise `http://info.mydomain.com/` besuchen, wird es jetzt `https://info.mydomain.com/`.
+Wenn Sie ein Web-Formular ausfüllen oder eine Landingpage besuchen, die von Marketo Engage gehostet wird, werden die Informationen standardmäßig über ein nicht sicheres Protokoll (HTTP) gesendet. Gemäß der Richtlinie Ihres Unternehmens möchten Sie möglicherweise die an Marketo gesendeten Informationen über (HTTPS) sichern. Wenn Sie beispielsweise `http://info.mydomain.com/` besuchen, ist dieser jetzt `https://info.mydomain.com/`.
 
 Marketo Engage verfolgt „Besuchte Web-Seite“ und „Link auf Web-Seite klicken“ standardmäßig über das nicht sichere HTTP-Protokoll. Wenn Sie möchten, dass Ihre Tracking-Links mit einem eigenen Zertifikat gesichert werden, müssen Sie Marketo einen separaten, nicht freigegebenen Server erstellen lassen, um ihn zu aktivieren. Um alle Aspekte der Interaktion eines Kontakts mit Ihnen zu sichern, müssen in der Regel sowohl Landingpages als auch Tracking-Links gesichert werden.
 
@@ -37,15 +37,15 @@ Marketo Engage verfolgt „Besuchte Web-Seite“ und „Link auf Web-Seite klick
 
 SSL automatisch für alle Domain-Aliase hinzufügen, die Sie im Rahmen der Landingpage-Regeln erstellen.
 
-1. Navigieren Sie zum Bereich **Admin**.
+1. Zum Bereich **Admin** wechseln.
 
    ![](assets/add-ssl-to-your-landing-pages-1.png)
 
-1. Wählen Sie **Landingpages** aus der Baumstruktur aus. Klicken Sie auf **Registerkarte** Regeln **auf die Dropdown-Liste Neu** und wählen Sie **Neuer Domain-Alias**.
+1. Select-**Landingpages** in der Baumstruktur. Klicken Sie auf der Registerkarte **Regeln** auf die Dropdown-Liste **Neu** und wählen Sie **Neuer Domain-Alias**.
 
    ![](assets/add-ssl-to-your-landing-pages-2.png)
 
-1. Geben Sie Ihren _Domain-_) und _Standardseite_ ein. Aktivieren Sie das **SSL-Zertifikat generieren**. Klicken Sie **Erstellen** wenn Sie fertig sind.
+1. Geben Sie Ihren _Domain-Alias_ und Ihre _Standardseite_ ein. Select aktiviert das Kontrollkästchen **SSL-Zertifikat generieren**. Klicken Sie abschließend auf **Erstellen**.
 
    ![](assets/add-ssl-to-your-landing-pages-3.png)
 
@@ -55,7 +55,7 @@ Dadurch wird automatisch ein SSL-Zertifikat für diese Domain hinzugefügt.
 
 Gehen Sie wie folgt vor, um SSL für Ihre Standard-Domain zu aktivieren.
 
-1. Wählen Sie noch im **Admin**-Bereich **Landingpages** aus. Klicken Sie auf die orangefarbene **Bearbeiten**-Schaltfläche neben _Einstellungen_.
+1. Wählen Sie noch im Abschnitt **Admin** **Landingpages** aus. Klicken Sie auf die orange Schaltfläche **Bearbeiten** neben _Einstellungen_.
 
    ![](assets/add-ssl-to-your-landing-pages-4.png){width="800" zoomable="yes"}
 
@@ -63,7 +63,7 @@ Gehen Sie wie folgt vor, um SSL für Ihre Standard-Domain zu aktivieren.
    >
    >Bei Bedarf können Sie hier auch den Domain-Namen ändern (gültige Domain erforderlich).
 
-1. Aktivieren Sie das Kontrollkästchen „SSL-Zertifikat generieren“ und klicken Sie auf Speichern.
+1. Aktivieren Sie in Select das Kontrollkästchen „SSL-Zertifikat generieren“ und klicken Sie auf Speichern.
 
    ![](assets/add-ssl-to-your-landing-pages-5.png)
 
@@ -75,13 +75,13 @@ Gehen Sie wie folgt vor, um SSL für Ihre Standard-Domain zu aktivieren.
 
 Führen Sie diese Schritte aus, um SSL für Ihre vorhandenen Domain-Aliase zu aktivieren.
 
-1. Erweitern Sie im _[!UICONTROL Admin]_-Bereich **[!UICONTROL Integration]** im linken Navigationsbereich und wählen Sie **[!UICONTROL Landingpages]**.
+1. Erweitern Sie im Bereich _[!UICONTROL Admin]_ die Option **[!UICONTROL Integration]** im linken Navigationsbereich und wählen Sie **[!UICONTROL Landingpages]** aus.
 
-1. Wählen Sie auf der Seite oben die **[!UICONTROL Regeln]** aus.
+1. Wählen Sie auf der Seite oben die Registerkarte **[!UICONTROL Regeln]** aus.
 
-1. Wählen Sie die Domain-Alias-Zeile aus, die Sie bearbeiten möchten, und klicken Sie oben **[!UICONTROL SSL hinzufügen]**.
+1. Select erstellt die Domain-Alias-Zeile, die Sie bearbeiten möchten, und klickt oben auf **[!UICONTROL SSL hinzufügen]**.
 
-   ![Admin-Bereich - Integration > Landingpages - Registerkarte „Regeln“ - Domain-Alias auswählen](./assets/admin-landing-pages-rules-add-ssl.png){width="800" zoomable="yes"}
+   ![Administratorbereich - Integration > Landingpages - Registerkarte „Regeln“ - Domain-Alias auswählen](./assets/admin-landing-pages-rules-add-ssl.png){width="800" zoomable="yes"}
 
 1. Klicken Sie im Dialogfeld auf &quot;**[!UICONTROL &quot;]**.
 
@@ -111,7 +111,7 @@ Unten finden Sie Fehlermeldungen, die Sie möglicherweise zusammen mit ihren Def
   </tr>
   <tr>
     <td><i>SSL-Zertifikate konnten aufgrund nicht unterstützter CAA-Einträge nicht ausgestellt werden. Fordern Sie Ihre IT an, Ihre CAA-Einträge zu aktualisieren.</i></td>
-    <td>Die CAA-Einträge sind nicht aktuell. Für Benutzer, die von Marketo Engage verwaltete SSL-Zertifikate verwenden, müssen CAA-Einträge auf Zertifikate aktualisiert werden, die von unserem Anbieter empfohlen werden. Bitte wenden Sie sich an Ihre IT-Abteilung, um die CAA-Einträge zu aktualisieren. Weitere Informationen finden <a href="https://nation.marketo.com/t5/product-blogs/changes-to-marketo-engage-secured-domains-platform/ba-p/329305#M2246"> auf </a> Seite .</td>
+    <td>Die CAA-Einträge sind nicht aktuell. Für Benutzer, die von Marketo Engage verwaltete SSL-Zertifikate verwenden, müssen CAA-Einträge auf Zertifikate aktualisiert werden, die von unserem Anbieter empfohlen werden. Bitte wenden Sie sich an Ihre IT-Abteilung, um die CAA-Einträge zu aktualisieren. Siehe <a href="https://nation.marketo.com/t5/product-blogs/changes-to-marketo-engage-secured-domains-platform/ba-p/329305#M2246">diese Seite</a> für weitere Details.</td>
   </tr>
   <tr>
     <td><i>SSL-Zertifikat wurde bereits ausgestellt.</i></td>
@@ -123,16 +123,16 @@ Unten finden Sie Fehlermeldungen, die Sie möglicherweise zusammen mit ihren Def
   </tr>
   <tr>
     <td><i>Unerwarteter Fehler beim Erstellen einer Domain. Bitte wenden Sie sich an den Support, um Hilfe zu erhalten.</i></td>
-    <td>Ein unerwarteter Fehler ist aufgetreten. Bitte Protokolle und Fehlerdetails sammeln und das Problem an den <a href="https://nation.marketo.com/t5/support/ct-p/Support" target="_blank">Marketo-Support</a> eskalieren.</td>
+    <td>Ein unerwarteter Fehler ist aufgetreten. Bitte Protokolle und Fehlerdetails sammeln und das Problem an den <a href="https://experienceleague.adobe.com/support/v2/?lang=de" target="_blank">Marketo-Support</a> eskalieren.</td>
   </tr>
 </tbody></table>
 
 ## Zu beachtende Punkte {#things-to-note}
 
-* **DNS-Zuordnung für Domain zu Marketo Engage**: Bevor Sie Domains in der Benutzeroberfläche hinzufügen, müssen Sie [CNAMEs einer von Marketo bereitgestellten Domain zuordnen](https://experienceleague.adobe.com/de/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
+* **DNS-Zuordnung für die Domain zu Marketo Engage**: Vor dem Hinzufügen von Domains in der Benutzeroberfläche müssen Sie [CNAMEs einer von Marketo bereitgestellten Domain zuordnen](https://experienceleague.adobe.com/de/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
 
-* **Benutzerdefinierte SSLs**: Wenn Sie eine benutzerdefinierte SSL benötigen, senden Sie ein [Support-Ticket](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de){target="_blank"}. Verwenden Sie nicht das Kontrollkästchen „Self-Service“ für die SSL-Erstellung.
+* **Benutzerdefinierte SSLs**: Wenn Sie eine benutzerdefinierte SSL benötigen, senden Sie ein [Support-Ticket](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}. Verwenden Sie nicht das Kontrollkästchen „Self-Service“ für die SSL-Erstellung.
 
-* **Vorhandene SSLs**: Beim Hinzufügen einer Domain sucht das System nach bereits vorhandenen SSLs, die möglicherweise zuvor manuell erstellt wurden. Wenn diese Validierung auftritt, erstellen Sie Ihre Domain, ohne die SSL-Erstellung auszuwählen, und wir werden sie für Sie verbinden. [Kontaktieren Sie den Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de){target="_blank"} um weitere Informationen oder Optionen zu erhalten.
+* **Vorhandene SSLs**: Beim Hinzufügen einer Domain sucht das System nach bereits vorhandenen SSLs, die möglicherweise zuvor manuell erstellt wurden. Wenn diese Validierung auftritt, erstellen Sie Ihre Domain, ohne die SSL-Erstellung auszuwählen, und wir werden sie für Sie verbinden. [Wenden Sie sich an den Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}, um weitere Informationen oder Optionen zu erhalten.
 
-* **Löschen von Domains**: Beim automatischen Löschen einer Domain **das SSL** Zertifikat nicht gelöscht. Diese Schutzmechanismen verhindern Benutzerfehler, die dazu führen, dass eine Website über keine SSL-Zertifikate verfügt. Wenn Sie die SSL-Zertifikate entfernen möchten, wenden Sie sich [&#x200B; den Support](https://nation.marketo.com/t5/support/ct-p/Support?profile.language=de){target="_blank"}.
+* **Löschen von Domains**: Beim automatischen Löschen einer Domain **wird das SSL-Zertifikat nicht** gelöscht. Diese Schutzmechanismen verhindern Benutzerfehler, die dazu führen, dass eine Website über keine SSL-Zertifikate verfügt. Wenn Sie die SSL-Zertifikate entfernen möchten, [wenden Sie sich an den Support](https://experienceleague.adobe.com/support/v2/?lang=de){target="_blank"}.
