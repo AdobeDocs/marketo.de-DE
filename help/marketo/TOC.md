@@ -1409,7 +1409,7 @@ ht-degree: 96%
         + Verwenden des Fensters „Verfassen“ {#using-the-compose-window}
           + [Hinzufügen eines Anhangs oder verfolgbarer Inhalte zu einer E-Mail](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/add-an-attachment-or-trackable-content-to-your-email.md)
           + [Optionen für Massen-E-Mails](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/bulk-emailing-options.md)
-          + {hide-from-toc}[Massen-E-Mails mit Select erstellen und senden](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/composing-bulk-emails-with-select-and-send.md)
+          + {hide-from-toc}[Massen-E-Mails erstellen mit Auswählen und Senden](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/composing-bulk-emails-with-select-and-send.md)
           + [Senden von E-Mails per Gruppen-E-Mail](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/sending-emails-via-group-email.md)
           + [Verwenden einer Vorlage im Fenster „Verfassen“](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/using-a-template-in-the-compose-window.md)
       + E-Mail-Integrationen {#email-integrations}

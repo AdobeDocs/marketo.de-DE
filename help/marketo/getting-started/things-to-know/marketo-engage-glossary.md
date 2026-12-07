@@ -100,7 +100,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Konto</strong></td>
-   <td colspan="1">Dieser Begriff kann unterschiedliche Bedeutungen haben:<br>-Ihre Marketo-Instanz selbst kann als Ihr Marketo-Konto bezeichnet werden.<br>-In <strong>TAM</strong>, ein <strong>Benanntes Konto</strong> ist ein Konto, das der Benutzer als Zielkonto bestimmt hat, das er verfolgen möchte.<br>-In TAM ist ein CRM-Konto ein Konto, das von Ihrem verknüpften <strong>CRM</strong> (Konto in <strong><span class="dnl">Salesforce</span></strong>, <strong><span class="dnl">MS Dynamics</span></strong> oder <strong>API</strong>) zugeordnet ist.<br>-In Ihrem CRM sind Konten das Unternehmen/Unternehmen, dem Leads und Kontakte zugeordnet sind.</td>
+   <td colspan="1">Dieser Begriff kann verschiedene Bedeutungen haben:<br>- Ihre Marketo-Instanz selbst kann als Ihr Marketo-Konto bezeichnet werden.<br>-In <strong>TAM</strong>, ein <strong>Benanntes Konto</strong> ist ein Konto, das der Benutzer als Zielkonto bestimmt hat, das er verfolgen möchte.<br>-In TAM ist ein CRM-Konto ein Konto, das Ihrem verknüpften <strong>CRM</strong> (Konto in <strong><span class="dnl">Salesforce</span></strong>, <strong><span class="dnl">MS Dynamics</span></strong> oder <strong>API</strong>) zugeordnet ist.<br>-In Ihrem CRM sind Konten das Unternehmen und das Unternehmen, das Kontakte sind mit verknüpft.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Account Insight Plug-in</strong></td>
@@ -116,11 +116,11 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong><a href="/help/marketo/product-docs/target-account-management/setup-tam/account-score.md" rel="nofollow">Kontobewertung</a></strong></td>
-   <td colspan="1">Bei <strong>TAM</strong> handelt es sich um einen Wert, der einem Konto zugewiesen wird, damit Sie den Grad der Interaktion ermitteln können.</td>
+   <td colspan="1">In <strong>TAM</strong> ist dies ein Wert, der einem Konto zugewiesen wurde, damit Sie den Grad der Interaktion ermitteln können.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Konto-Smart-List</strong></td>
-   <td colspan="1">In <strong>TAM</strong> eine dynamische Liste von Konten, die automatisch basierend auf von Ihnen definierten Filterkriterien auf Kontoebene ausgefüllt wird, ähnlich wie bei einer <strong>Smart List</strong> aber für Konten anstelle von Personen.</td>
+   <td colspan="1">In <strong>TAM</strong> eine dynamische Liste von Konten, die automatisch anhand der von Ihnen definierten Filterkriterien auf Kontoebene ausgefüllt wird, ähnlich wie bei einer <strong>Smart-Liste</strong>, jedoch für Konten anstelle von Personen.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Akquisitionsdatum</strong></td>
@@ -132,7 +132,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Aktivitäten</strong></td>
-   <td colspan="1">Ein Protokoll aller verfolgbaren Aktionen, die mit einem Personendatensatz in der Marketo <strong>Datenbank</strong> verknüpft sind, z. B. E-Mail-Öffnungen, Klicks, Ausfüllen von Formularen, Besuche von Web-Seiten und mehr. Aktivitäten werden von <strong>Smart Lists</strong>, <strong>Triggern </strong> und <strong>Filtern</strong> verwendet, um das Verhalten von Personen zu identifizieren und darauf zu reagieren.</td>
+   <td colspan="1">Ein Protokoll aller verfolgbaren Aktionen, die mit einem Personendatensatz in der Marketo <strong>datenbank</strong> verknüpft sind, z. B. E-Mail-Öffnungen, Klicks, Formularausfüllungen, Web-Seitenbesuche und mehr. Aktivitäten werden von <strong>Smart Lists</strong>, <strong>Triggern</strong> und <strong>Filtern</strong> verwendet, um das Verhalten von Personen zu identifizieren und darauf zu reagieren.</td>
   </tr>
   <tr>
    <td colspan="1"><a href="/help/marketo/product-docs/demand-generation/ad-network-integrations/understanding-ad-network-integrations.md" rel="nofollow"><strong>Integrationen mit Anzeigennetzwerken</strong></a></td>
@@ -156,7 +156,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Zulassungsliste</strong></td>
-   <td colspan="1">Eine Liste genehmigter IP-Adressen oder Domains, von denen aus E-Mails über Marketo gesendet oder auf zugegriffen werden darf. Wird auch verwendet, um auf die Praxis hinzuweisen, bei der ISPs einen Absender als rechtmäßig anerkennen (im Gegensatz zu <strong>Blockierungsliste </strong>).</td>
+   <td colspan="1">Eine Liste genehmigter IP-Adressen oder Domains, von denen aus E-Mails über Marketo gesendet oder auf zugegriffen werden darf. Wird auch verwendet, um auf die Praxis hinzuweisen, bei der ISPs einen Absender als rechtmäßig anerkennen (im Gegensatz zu <strong>Blockierungsliste</strong>).</td>
   </tr>
   <tr>
    <td><strong>Anonyme Besucherin bzw. anonymer Besucher</strong></td>
@@ -176,11 +176,11 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Attribution</strong></td>
-   <td colspan="1">Der Prozess der Zuweisung von Gutschriften zu Marketing-<strong> (</strong>) zur Beeinflussung von Pipeline und Umsatz. Marketo unterstützt die Attribution auf Erstkontakt (Gutschrift für das Programm, das zum ersten Mal eine Person erworben hat) und die Attribution auf Mehrkontakt (Gutschrift, die auf alle Programme aufgeteilt wird, die eine Person beeinflusst haben).</td>
+   <td colspan="1">Der Prozess der Zuweisung von Gutschriften zu Marketing-<strong>Programmen</strong> zur Beeinflussung von Pipeline und Umsatz. Marketo unterstützt die Attribution auf Erstkontakt (Gutschrift für das Programm, das zum ersten Mal eine Person erworben hat) und die Attribution auf Mehrkontakt (Gutschrift, die auf alle Programme aufgeteilt wird, die eine Person beeinflusst haben).</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Audit-Protokoll</strong></td>
-   <td colspan="1">Eine Funktion, mit der alle an Assets, Kampagnen und administrativen Einstellungen in Marketo vorgenommenen Änderungen protokolliert werden. Dabei wird aufgezeichnet, welche Änderungen vorgenommen wurden und wer sie wann geändert hat, um die Verantwortlichkeit zu erhöhen und Fehler zu beheben.</td>
+   <td colspan="1">Eine Funktion, mit der alle an Assets, Kampagnen und administrativen Einstellungen in Marketo vorgenommenen Änderungen protokolliert werden. Dabei wird aufgezeichnet, welche Änderungen vorgenommen wurden, wer sie wann geändert hat, um die Verantwortlichkeit zu erhöhen und Fehler zu beheben.</td>
   </tr>
  </tbody>
 </table>
@@ -214,7 +214,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Boolesches Feld</strong></td>
-   <td colspan="1">Ein <strong>benutzerdefiniertes Feld</strong> vom Typ , das einen Wert vom Typ „true/false“ oder „yes/no“ für einen Personendatensatz speichert. Nützlich zum Nachverfolgen von Binärstatus, z. B. ob jemand Bedingungen zugestimmt hat oder sich für ein bestimmtes Programm entschieden hat.</td>
+   <td colspan="1">Ein <strong>benutzerdefinierter Feld</strong>-Typ, der einen Wert vom Typ „true/false“ oder „yes/no“ für einen Personendatensatz speichert. Nützlich zum Nachverfolgen von Binärstatus, z. B. ob jemand Bedingungen zugestimmt hat oder sich für ein bestimmtes Programm entschieden hat.</td>
   </tr>
   <tr>
    <td>
@@ -236,7 +236,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
  <tbody>
   <tr>
    <td colspan="1"><strong>Kadenz</strong></td>
-   <td colspan="1">Die Häufigkeit und der Zeitplan, zu dem Inhalte an Mitglieder in einem <strong>Interaktionsprogramm</strong> (<strong>) </strong> werden (z. B. wöchentlich dienstags um 9 Uhr morgens). Sie konfigurieren Kadenzeinstellungen pro Stream.</td>
+   <td colspan="1">Die Häufigkeit und der Zeitplan, zu dem Inhalte an Mitglieder in einem <strong>Interaktionsprogramm</strong> <strong>Stream</strong> verteilt werden (z. B. wöchentlich dienstags um 9 Uhr morgens). Sie konfigurieren Kadenzeinstellungen pro Stream.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Kampagne</strong></td>
@@ -308,7 +308,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Konversationsfluss</strong></td>
-   <td colspan="1">In <strong>Dynamic Chat</strong> eine Art Chat-Bot-Interaktion, die ausgelöst werden kann, wenn ein Besucher auf eine bestimmte Schaltfläche oder einen Link auf einer Web-Seite klickt, im Gegensatz zu <strong>Dialog</strong> der durch Zielgruppenregeln ausgelöst wird.</td>
+   <td colspan="1">In <strong>Dynamic Chat</strong> eine Art von Chatbot-Interaktion, die ausgelöst werden kann, wenn ein Besucher auf eine bestimmte Schaltfläche oder einen Link auf einer Web-Seite klickt, im Gegensatz zu einem <strong>Dialogfeld</strong>, das durch Zielgruppenregeln ausgelöst wird.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Cookie</strong></td>
@@ -316,7 +316,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Benutzerdefiniertes Domain-Tracking</strong></td>
-   <td colspan="1">Die Verwendung einer Unternehmens-Domain für das Tracking von E-Mail-Links und <strong>Landingpage</strong>-URLs anstelle der standardmäßigen Marketo-Domain, wodurch die Markenkonsistenz und die E-Mail-<strong> verbessert </strong>.</td>
+   <td colspan="1">Die Verwendung einer Unternehmens-Domain für das Tracking von E-Mail-Links und <strong>Landingpage</strong>-URLs anstelle der Standard-Marketo-Domain, wodurch die Markenkonsistenz und die Zustellbarkeit von E-Mails verbessert werden<strong>3&rbrace;.</strong></td>
   </tr>
   <tr>
    <td colspan="1"><strong><a href="/help/marketo/product-docs/demand-generation/facebook/create-a-custom-audience-in-facebook.md" rel="nofollow">Benutzerdefinierte Zielgruppe</a></strong></td>
@@ -396,11 +396,11 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Dezentrales Marketing</strong></td>
-   <td colspan="1">Eine Funktion, die es einem zentralen Marketing-Team ermöglicht, <strong>Programme“ zu erstellen und freizugeben</strong> die von lokalen oder Außendienst-Marketing-Teams angepasst und ausgeführt werden können, um die Markenkonsistenz zu wahren und gleichzeitig regionale Flexibilität zu ermöglichen.</td>
+   <td colspan="1">Eine Funktion, die es einem zentralen Marketing-Team ermöglicht, <strong>Programme</strong> zu erstellen und freizugeben, die von lokalen oder Außendienst-Marketing-Teams angepasst und ausgeführt werden können, um die Markenkonsistenz zu wahren und gleichzeitig regionale Flexibilität zu ermöglichen.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Docs</strong></td>
-   <td colspan="1">„Docs“ ist die Kurzform für „Dokumente“ und bezeichnet Hilfeartikel, mit denen Kundinnen und Kunden das Produkt besser verstehen können. Marketo verfügt über Produktdokumente (die Site, auf der Sie sich derzeit befinden) und <a href="https://experienceleague.adobe.com/de/docs/marketo-developer/marketo/home" rel="nofollow">Entwickler</a>-Dokumente.</td>
+   <td colspan="1">„Docs“ ist die Kurzform für „Dokumente“ und bezeichnet Hilfeartikel, mit denen Kundinnen und Kunden das Produkt besser verstehen können. Marketo verfügt über Produktdokumente (die Site, auf der Sie sich derzeit befinden) und <a href="https://experienceleague.adobe.com/de/docs/marketo-developer/marketo/home" rel="nofollow">Entwicklerdokumente</a>.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Domain-based Message Authentication, Reporting &amp; Conformance (DMARC)</strong></td>
@@ -424,15 +424,15 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Dynamische Kontoliste</strong></td>
-   <td colspan="1">In <strong>TAM</strong> eine Kontoliste, die automatisch auf der Grundlage definierter Kriterien aktualisiert wird, ähnlich wie eine <strong>Smart-Liste</strong> für Personen, aber in ihrem Umfang benannte Konten.</td>
+   <td colspan="1">In <strong>TAM</strong> eine Kontoliste, die automatisch auf der Grundlage definierter Kriterien aktualisiert wird, ähnlich wie eine <strong>Smart-Liste</strong> für Personen, die sich aber auf benannte Konten bezieht.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Dynamic Chat</strong></td>
-   <td colspan="1">Eine native Marketo Engage-Funktion, die KI-gestützte Chatbot-Konversationen auf Ihrer Website zur Lead-Erfassung, Qualifizierung und Besprechungsplanung bereitstellt, die vollständig in Ihre Marketo-<strong> (Datenbank) </strong> sind.</td>
+   <td colspan="1">Eine native Marketo Engage-Funktion, die KI-gestützte Chatbot-Konversationen auf Ihrer Website zur Lead-Erfassung, Qualifizierung und Besprechungsplanung bereitstellt, die vollständig in Ihre Marketo-<strong>Datenbank</strong> integriert sind.</td>
   </tr>
   <tr>
    <td colspan="1"><strong><a href="/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/understanding-dynamic-content.md" rel="nofollow">Dynamische Inhalte</a></strong></td>
-   <td colspan="1">Inhalt (z. B. Bilder, Snippets, Text usw.) wird anhand von von Ihnen angegebenen Kriterien in eine <strong>E</strong> oder <strong>Landingpage </strong>, sodass Sie das Erlebnis für den Leser personalisieren können. </td>
+   <td colspan="1">Inhalt (z. B. Bilder, Snippets, Text usw.) wird basierend auf von Ihnen angegebenen Kriterien in eine <strong>E-Mail</strong> oder <strong>Landingpage</strong> eingefügt, damit Sie das Erlebnis für den Leser personalisieren können. </td>
   </tr>
  </tbody>
 </table>
@@ -455,7 +455,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>E-Mail-Designer</strong></td>
-   <td colspan="1">Erweiterte E-Mail- und E-Mail-Vorlagenerstellung in Marketo Engage mit einer modernen Drag-and-Drop-Oberfläche, nativen Vorlagen, <strong>Inhaltsfragmenten</strong> Markendesigns und KI-unterstützter Inhaltserstellung. Ersetzt den alten E-Mail-Editor 2.0 und bietet Integrationen mit Adobe Express für die Bildbearbeitung und Litmus für Inbox Rendering-Vorschauen.</td>
+   <td colspan="1">Erweiterte Erfahrung bei der Erstellung von E-Mail- und E-Mail-Vorlagen in Marketo Engage mit einer modernen Drag-and-Drop-Oberfläche, nativen Vorlagen, <strong>Inhaltsfragmenten</strong>, Markendesigns und KI-unterstützter Inhaltserstellung. Ersetzt den alten E-Mail-Editor 2.0 und bietet Integrationen mit Adobe Express für die Bildbearbeitung und Litmus für Inbox Rendering-Vorschauen.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>E-Mail-Adresse ungültig</strong></td>
@@ -474,7 +474,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Interaktionskarte</strong></td>
-   <td colspan="1">Ein visuelles Diagramm im Stil eines Flussdiagramms, das die vollständige Logik einer <strong>intelligenten Kampagne</strong> einschließlich aller Trigger, Filter, Flussschritte und verschachtelten Kampagnen anzeigt. Dies erleichtert das Verständnis und die Prüfung komplexer Kampagnenlogiken.</td>
+   <td colspan="1">Ein visuelles Diagramm im Stil eines Flussdiagramms, das die vollständige Logik einer <strong>intelligenten Kampagne</strong> einschließlich aller Trigger, Filter, Flussschritte und verschachtelten Kampagnen anzeigt, wodurch das Verständnis und die Prüfung komplexer Kampagnenlogiken erleichtert werden.</td>
   </tr>
   <tr>
    <td colspan="1">
@@ -543,15 +543,15 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Formular</strong></td>
-   <td colspan="1">Ein Marketo <strong>Asset</strong> das zur Erfassung von Informationen von Interessenten und Kunden verwendet wird. Forms kann in Marketo (Landingpages<strong> oder </strong> Websites eingebettet werden. Übermittlungen können Trigger <strong>Smart-Kampagnen</strong> und Personendatensätze in der <strong>Datenbank) </strong>.</td>
+   <td colspan="1">Ein Marketo-<strong>Asset</strong>, mit dem Informationen von Interessenten und Kunden erfasst werden. Forms kann in Marketo <strong>Landingpages</strong> oder externe Websites eingebettet werden. Einreichungen können den Trigger von <strong>Smart-Kampagnen</strong> und die Aktualisierung von Personendatensätzen in der <strong>Datenbank</strong> ermöglichen.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Vorausfüllen des Formulars</strong></td>
-   <td colspan="1">Eine Funktion, die bekannte <strong>Formular</strong>-Felder für wiederkehrende Besuchende ausfüllt, deren Daten bereits in der Marketo <strong>Datenbank) </strong>, wodurch der Aufwand zum Ausfüllen eines Formulars reduziert wird.</td>
+   <td colspan="1">Eine Funktion, die bekannte <strong>Formular</strong>-Felder automatisch für wiederkehrende Besuchende ausfüllt, deren Daten bereits in der Marketo-<strong>Datenbank</strong> vorhanden sind, wodurch der Aufwand zum Ausfüllen eines Formulars reduziert wird.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Fragment</strong></td>
-   <td colspan="1">Ein wiederverwendbarer Inhaltsbaustein in der <strong>E-Mail</strong>Designer, der Text, Bilder oder andere Elemente enthält, die in mehrere <strong>E-Mails</strong> oder <strong>Landingpages</strong> eingefügt werden können. Beim Aktualisieren des Fragments werden automatisch alle Assets aktualisiert, in denen es verwendet wird.</td>
+   <td colspan="1">Ein wiederverwendbarer Inhaltsbaustein in der <strong>E-Mail-Designer</strong>, der Text, Bilder oder andere Elemente enthält, die in mehrere <strong>E-Mails</strong> oder <strong>Landingpages</strong> eingefügt werden können. Beim Aktualisieren des Fragments werden automatisch alle Assets aktualisiert, in denen es verwendet wird.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Freiform-Landingpage</strong></td>
@@ -624,7 +624,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Interaktive Webinare</strong></td>
-   <td colspan="1">Eine native Marketo Engage-Funktion für die Durchführung von Webinaren direkt auf der -Plattform, ohne dass eine Integration mit einem <strong>-</strong> erforderlich ist. Die Daten von Registrierenden und Teilnehmern werden automatisch mit der Marketo-Datenbank <strong>Datenbank</strong> synchronisiert.</td>
+   <td colspan="1">Eine native Marketo Engage-Funktion für die Durchführung von Webinaren direkt auf der Plattform, ohne dass eine Integration des <strong>Veranstaltungspartners</strong> eines Drittanbieters erforderlich ist. Daten von Registrierenden und Teilnehmern werden automatisch mit der Marketo <strong>datenbank</strong> synchronisiert.</td>
   </tr>
   <tr>
    <td><a href="/help/marketo/product-docs/marketo-sales-insight/msi-for-salesforce/features/tabs-in-the-msi-panel/interesting-moments/using-interesting-moments.md" rel="nofollow"><strong>Interessanter Moment</strong></a></td>
@@ -632,7 +632,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>IP-Warming</strong></td>
-   <td colspan="1">Der Prozess der schrittweisen Erhöhung des E-Mail-Versandvolumens von einer neuen oder dedizierten IP-Adresse aus, um eine positive Reputation bei den Absendern bei ISPs aufzubauen. Wenn Sie zu schnell zu viel Inhalt von einer neuen IP-Adresse senden, werden E-Mails möglicherweise als "<strong>" </strong>.</td>
+   <td colspan="1">Der Prozess der schrittweisen Erhöhung des E-Mail-Versandvolumens von einer neuen oder dedizierten IP-Adresse aus, um eine positive Reputation bei den Absendern bei ISPs aufzubauen. Wenn Sie von einer neuen IP-Adresse zu schnell zu viel Nachrichten senden, werden E-Mails möglicherweise als <strong>Spam</strong> gekennzeichnet.</td>
   </tr>
  </tbody>
 </table>
@@ -673,7 +673,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td><strong>Lead</strong></td>
-   <td>In <strong>Adobe Marketo Engage</strong> ist Lead der vorherige Begriff (ersetzt durch <strong>person</strong>), der verwendet wird, um eine Person in Ihrer Marketo (<strong>) </strong> beschreiben, mit der Sie über Ihre Marketing-Kampagnen interagieren. In Ihrem <strong>CRM</strong> kann ein Lead für ein anderes Konzept stehen (d. h. eine Person, die mit einer <strong>Opportunity</strong> in Verbindung steht), unabhängig von der Funktionalität von Marketo.</td>
+   <td>In <strong>Adobe Marketo Engage</strong> ist Lead der vorherige Begriff (ersetzt durch <strong>Person</strong>), der verwendet wird, um eine Person in Ihrer Marketo <strong>datenbank</strong> zu beschreiben, mit der Sie über Ihre Marketing-Kampagnen interagieren. In Ihrem <strong>CRM</strong> kann ein Lead für ein anderes Konzept stehen (d. h. eine Person, die mit einer <strong>Opportunity</strong> in Verbindung steht), unabhängig von der Funktionalität von Marketo.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Lead-Datenbank</strong></td>
@@ -681,14 +681,14 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Abgleich zwischen Lead und Konto</strong></td>
-   <td colspan="1">In <strong>TAM</strong> wird der Prozess der automatischen Identifizierung und Verknüpfung einzelner Personendatensätze mit den entsprechenden <strong>benannten Konten</strong>, sodass die Interaktionsdaten auf Kontoebene die Aktivität aller zugehörigen Kontakte widerspiegeln.</td>
+   <td colspan="1">In <strong>TAM</strong> identifiziert und verknüpft der Prozess der automatischen Identifizierung und Zuordnung einzelner Personendatensätze zu ihren entsprechenden <strong>benannten Konten</strong>, sodass die Interaktionsdaten auf Kontoebene die Aktivität aller verknüpften Kontakte widerspiegeln.</td>
   </tr>
   <tr>
    <td colspan="1">
     <div>
      <p><strong> Liste</strong></p>
     </div></td>
-   <td colspan="1">Eine Ansammlung von Personen. In Marketo gibt es intelligente Listen und statische Listen. Eine <a href="/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/understanding-smart-lists.md" rel="nofollow">Smart List</a> ist eine dynamische Liste von Personen, die sich ständig ändern können, da sie auf von Ihnen definierten Filtern basiert (z. B. alle Personen in Ihrer Datenbank, die in Kalifornien leben). Wenn sich neue Personen für die Kriterien qualifizieren (oder vorhandene Personen sich nicht mehr qualifizieren), ändert sich die Liste. Eine <a href="/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists.md" rel="nofollow">statische Liste</a> ist – wie der Name sagt – statisch. Sie ändert sich nur, wenn Sie jemanden manuell hinzufügen bzw. löschen.</td>
+   <td colspan="1">Eine Ansammlung von Personen. In Marketo gibt es intelligente Listen und statische Listen. Eine <a href="/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/understanding-smart-lists.md" rel="nofollow">Smart-Liste</a> ist eine dynamische Liste von Personen, die sich ständig ändern können, da sie auf von Ihnen definierten Filtern basiert (z. B. alle Personen in Ihrer Datenbank, die in Kalifornien leben). Wenn sich neue Personen für die Kriterien qualifizieren (oder vorhandene Personen sich nicht mehr qualifizieren), ändert sich die Liste. Eine <a href="/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists.md" rel="nofollow">statische Liste</a> ist – wie der Name sagt – statisch. Sie ändert sich nur, wenn Sie jemanden manuell hinzufügen bzw. löschen.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Live-Chat</strong></td>
@@ -778,7 +778,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td><strong>Verschachtelte Kampagne</strong></td>
-   <td>Eine <strong>intelligente Kampagne</strong> die innerhalb des -<strong> einer anderen Kampagne aufgerufen wird, </strong> den Schritt Kampagnenfluss ausführen verwendet wird, was eine modulare und wiederverwendbare Kampagnenlogik ermöglicht.</td>
+   <td>Eine <strong>intelligente Kampagne</strong>, die innerhalb des <strong>Flusses</strong> einer anderen Kampagne mithilfe des Schritts „Kampagnenfluss ausführen“ aufgerufen wird, um eine modulare und wiederverwendbare Kampagnenlogik zu ermöglichen.</td>
   </tr>
   <tr>
    <td><strong>Nurturing-Programm</strong></td>
@@ -817,7 +817,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Organisation</strong></td>
-   <td colspan="1">In <strong>Web Personalization</strong> das Unternehmen oder Konto, das durch seine IP-Adresse beim Besuch Ihrer Website identifiziert wird. Marketo verwendet IP-Lookup-Daten, um anonyme Web-Besuche zu Targeting-Zwecken mit einer bestimmten Organisation zu verknüpfen.</td>
+   <td colspan="1">In <strong>Web Personalization</strong> das Unternehmen oder Konto, das durch seine IP-Adresse identifiziert wird, wenn es Ihre Website besucht. Marketo verwendet IP-Lookup-Daten, um anonyme Web-Besuche zu Targeting-Zwecken mit einer bestimmten Organisation zu verknüpfen.</td>
   </tr>
  </tbody>
 </table>
@@ -847,7 +847,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td><strong>Person</strong></td>
-   <td>Eine Person in Ihrer Marketo <strong>Datenbank</strong> mit der Sie über Marketing-Kampagnen interagieren.</td>
+   <td>Eine Person in Ihrer Marketo <strong>Datenbank</strong>, mit der Sie über Marketing-Kampagnen interagieren.</td>
   </tr>
   <tr>
    <td colspan="1"><strong><a href="/help/marketo/product-docs/administration/workspaces-and-person-partitions/understanding-workspaces-and-person-partitions.md#person-partitions" rel="nofollow">Personen-Partition</a></strong></td>
@@ -882,7 +882,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Programm-Analysator</strong></td>
-   <td colspan="1">Ein Reporting-Tool in <strong>Umsatzzyklusanalyse</strong> mit dem Sie mehrere Programme basierend auf Kosten, in der Pipeline generierten Daten, Umsatz und ROI nebeneinander vergleichen können, um zu ermitteln, welche Programme den größten Nutzen bieten.</td>
+   <td colspan="1">Ein Reporting-Tool in der <strong>Umsatzzyklusanalyse</strong>, das den parallelen Vergleich mehrerer Programme auf der Grundlage von Kosten, Pipeline-Generierung, Umsatz und ROI ermöglicht und dabei hilft, zu ermitteln, welche Programme den meisten Nutzen bieten.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Programmmonat</strong></td>
@@ -894,7 +894,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Progressive Profilerstellung</strong></td>
-   <td colspan="1">Eine <strong>form</strong>-Funktion, die wiederkehrenden Besuchern, deren bestehende Felder bereits in Marketo ausgefüllt sind, neue Fragen stellt. Dabei wird der Personendatensatz schrittweise über mehrere Interaktionen hinweg angereichert, ohne dass nach Informationen gefragt wird, die der Besucher bereits bereitgestellt hat.</td>
+   <td colspan="1">Eine Funktion vom Typ <strong>Formular</strong>, die wiederkehrenden Besuchern, deren Felder bereits in Marketo ausgefüllt sind, neue Fragen stellt. Dabei wird der Personendatensatz schrittweise über mehrere Interaktionen hinweg angereichert, ohne dass nach Informationen gefragt wird, die der Besucher bereits bereitgestellt hat.</td>
   </tr>
  </tbody>
 </table>
@@ -928,7 +928,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Antwortbibliothek</strong></td>
-   <td colspan="1">In <strong>Dynamic Chat</strong> ein kuratierter Satz von Frage-Antwort-Paaren, die vom KI-Agenten verwendet werden, um automatisch auf gängige Besucheranfragen zu reagieren, wodurch der manuelle Eingriff durch den Agenten reduziert wird.</td>
+   <td colspan="1">In <strong>Dynamic Chat</strong> eine kuratierte Reihe von Frage-Antwort-Paaren, die vom KI-Agenten verwendet werden, um automatisch auf häufig gestellte Besucheranfragen zu antworten, wodurch der manuelle Eingriff durch den Agenten reduziert wird.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Adresse des Rücksendepfads</strong></td>
@@ -944,7 +944,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>RTP</strong></td>
-   <td colspan="1">Echtzeit-Personalization. Der vorherige Produktname für das, was jetzt als <strong>Web Personalization" </strong> wird. RTP bot Echtzeit-Targeting und Personalisierung für bekannte und anonyme Website-Besucher.</td>
+   <td colspan="1">Echtzeit-Personalization. Der vorherige Produktname für das, was jetzt als <strong>Web Personalization</strong> bezeichnet wird. RTP bot Echtzeit-Targeting und Personalisierung für bekannte und anonyme Website-Besucher.</td>
   </tr>
  </tbody>
 </table>
@@ -959,7 +959,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
  <tbody>
   <tr>
    <td colspan="1"><strong>Verkaufskampagne</strong></td>
-   <td colspan="1">In <strong>Marketo Sales Connect</strong> eine mehrstufige Sequenz von Kontaktaufnahmen, die E-Mails, Telefonanrufe und andere Aufgaben kombiniert und von Vertriebsmitarbeitern verwendet wird, um Interessenten strukturiert und wiederholbar anzusprechen.</td>
+   <td colspan="1">In <strong>Marketo Sales Connect</strong> eine mehrstufige Outreach-Sequenz, die E-Mails, Telefonanrufe und andere Aufgaben kombiniert und von Vertriebsmitarbeitern verwendet wird, um Interessenten auf strukturierte, wiederholbare Weise anzusprechen.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Salesforce</strong></td>
@@ -979,11 +979,11 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Bewertungsmodell</strong></td>
-   <td colspan="1">Ein Framework, das Personendatensätze auf der Grundlage demografischer Attribute und Verhaltensaktionen Punktwerte zuweist, um die Lead-Qualität und Verkaufsbereitschaft zu bestimmen. Marketo unterstützt separate <strong>Verhaltens</strong> und <strong>demografische Scores</strong> die zu einem zusammengesetzten Score kombiniert werden können.</td>
+   <td colspan="1">Ein Framework, das Personendatensätze auf der Grundlage demografischer Attribute und Verhaltensaktionen Punktwerte zuweist, um die Lead-Qualität und Verkaufsbereitschaft zu bestimmen. Marketo unterstützt separate <strong>Verhaltensbewertungen</strong> und <strong>demografische Bewertungen</strong>, die zu einem zusammengesetzten Wert kombiniert werden können.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Liste der Testadressen</strong></td>
-   <td colspan="1">Eine Liste interner oder Test-E-Mail-Adressen, die zu einem Kampagnensender hinzugefügt wurden, um die E<strong>Mail-Zustellbarkeit und </strong> Rendering auf verschiedenen E-Mail-Clients zu überprüfen, bevor oder neben einem vollständigen Audience-Versand.</td>
+   <td colspan="1">Eine Liste interner oder Test-E-Mail-Adressen, die zu einem Kampagnensender hinzugefügt wurden, um die E-Mail-<strong>Zustellbarkeit</strong> zu überprüfen und über verschiedene E-Mail-Clients hinweg zu rendern, bevor oder neben einem vollständigen Audience-Versand.</td>
   </tr>
   <tr>
    <td><strong><a href="/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md" rel="nofollow">Segment</a></strong></td>
@@ -1003,7 +1003,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>SOAP-API</strong></td>
-   <td colspan="1">Ein veraltetes Web Services-Protokoll zur Integration externer Systeme in Marketo. Die SOAP-API-Funktionalität wurde weitgehend durch die modernere und flexiblere <strong>REST-API</strong> abgelöst, auch wenn sie für bestehende Integrationen weiterhin unterstützt wird.</td>
+   <td colspan="1">Ein veraltetes Web Services-Protokoll zur Integration externer Systeme in Marketo. Die SOAP-API-Funktionalität wurde weitgehend durch die modernere und flexiblere <strong>REST-API</strong> abgelöst, sie wird jedoch für bestehende Integrationen weiterhin unterstützt.</td>
   </tr>
   <tr>
    <td colspan="1"><a href="https://docs.marketo.com/x/oA8t" rel="nofollow"><strong>Intelligente Kampagne</strong></a></td>
@@ -1047,11 +1047,11 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Gestalterin bzw. Gestalter des Streams</strong></td>
-   <td colspan="1">In <strong>Dynamic Chat</strong> eine visuelle Drag-and-Drop-Oberfläche zum Erstellen automatisierter Konversationsabläufe, mit der Sie Verzweigungen für Dialogpfade, Bedingungen und Aktionen definieren können, ohne Code zu schreiben.</td>
+   <td colspan="1">In <strong>Dynamic Chat</strong> eine visuelle Drag-and-Drop-Oberfläche zum Erstellen automatisierter Konversationsflüsse, mit der Sie Verzweigungen für Dialogpfade, Bedingungen und Aktionen definieren können, ohne Code zu schreiben.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Abonnementzentrum</strong></td>
-   <td colspan="1">Eine von Marketo gehostete <strong>Landingpage</strong> die es E-Mail-Empfängern ermöglicht, ihre Abonnementvoreinstellungen zu verwalten und zu entscheiden, welche Arten von Nachrichten sie erhalten möchten oder welche sie sich von bestimmten Kategorien abmelden möchten, anstatt ihr Abonnement vollständig zu kündigen.</td>
+   <td colspan="1">Eine von Marketo gehostete <strong>Landingpage</strong>, mit der E-Mail-Empfängerinnen und -Empfänger ihre Abonnementvoreinstellungen verwalten können, indem sie auswählen, welche Arten von Nachrichten sie erhalten möchten oder sich von bestimmten Kategorien abmelden, anstatt sich vollständig abzumelden.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Unterdrückungsliste</strong></td>
@@ -1094,7 +1094,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Trend-Inhalt</strong></td>
-   <td colspan="1">In <strong>Predictive Content</strong> werden Inhalte, die derzeit an Dynamik gewinnen oder die Interaktion im Vergleich zu früheren Zeiträumen erhöhen, wie durch die maschinellen Lernalgorithmen von Marketo ermittelt.</td>
+   <td colspan="1">In <strong>Prognoseinhalten</strong> werden Inhalte, die derzeit an Dynamik gewinnen oder die Interaktion im Vergleich zu vorherigen Zeiträumen erhöhen, von den maschinellen Lernalgorithmen von Marketo erkannt.</td>
   </tr>
   <tr>
    <td><strong>Auslöser</strong></td>
@@ -1146,11 +1146,11 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
  <tbody>
   <tr>
    <td colspan="1"><strong>Velocity Scripting</strong></td>
-   <td colspan="1">Eine erweiterte Skriptsprache, die auf Apache Velocity basiert und in Marketo <strong>E-Mails</strong> und <strong>Landingpages) verwendet wird</strong> um komplexe, dynamische Personalisierungslogik zu erstellen, die über die <strong> (Token</strong> hinausgeht (z. B. bedingte Inhalte, Schleifen, Zeichenfolgenmanipulation).</td>
+   <td colspan="1">Eine erweiterte Skriptsprache basierend auf Apache Velocity, die in Marketo <strong>E-Mails</strong> und <strong>Landingpages</strong> verwendet wird, um komplexe, dynamische Personalisierungslogik zu erstellen, die über die standardmäßigen <strong>Token</strong> hinausgeht (z. B. bedingte Inhalte, Schleifen, Zeichenfolgenmanipulation).</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Besucher</strong></td>
-   <td colspan="1">In <strong>Web Personalization</strong> wurden die Einzelpersonen und Organisationen beim Besuch Ihrer Website über das Tag <strong>RTP</strong> JavaScript verfolgt. Besucher können bekannt (mit Marketo-Personendatensätzen abgeglichen) oder anonym sein (nur vom Unternehmen über die IP-Suche identifiziert).</td>
+   <td colspan="1">In <strong>Web-Personalization</strong> haben die Einzelpersonen und Organisationen den Besuch Ihrer Website über das <strong>RTP</strong> JavaScript-Tag verfolgt. Besucher können bekannt (mit Marketo-Personendatensätzen abgeglichen) oder anonym sein (nur vom Unternehmen über die IP-Suche identifiziert).</td>
   </tr>
  </tbody>
 </table>
@@ -1180,7 +1180,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td><strong>Webinar</strong></td>
-   <td>Ein Web-basiertes Seminar. In Marketo können Webinare über verschiedene <strong><a href="/help/marketo/product-docs/demand-generation/events/understanding-events/event-partners.md" rel="nofollow"> (</a></strong>) oder <strong>Interaktive Webinare</strong> (Marketos native Lösung) durchgeführt werden.</td>
+   <td>Ein Web-basiertes Seminar. In Marketo können Webinare über verschiedene <strong><a href="/help/marketo/product-docs/demand-generation/events/understanding-events/event-partners.md" rel="nofollow">Veranstaltungspartner</a></strong> oder <strong>Interaktive Webinare</strong> (die native Lösung von Marketo) durchgeführt werden.</td>
   </tr>
   <tr>
    <td><strong>Webhook</strong></td>
