@@ -36,7 +36,7 @@ Nachdem Sie nun alle [ersten Einrichtungsschritte](/help/marketo/getting-started
 
 >[!NOTE]
 >
->Sie können diese Checkliste [ auch zusammen mit einer Liste mit Best Practices](/help/marketo/getting-started/implementing-a-new-marketo-engage-instance/assets/adobe-marketo-engage-new-instance-admin-checklist.xlsx) für Ihre neue Instanz herunterladen und die Schritte sofort abhaken.
+>Sie können diese Checkliste [&#x200B; auch zusammen mit einer Liste mit Best Practices](/help/marketo/getting-started/implementing-a-new-marketo-engage-instance/assets/adobe-marketo-engage-new-instance-admin-checklist.xlsx) für Ihre neue Instanz herunterladen und die Schritte sofort abhaken.
 
 ## Marketo Engage auf Adobe Identity Management {#marketo-engage-on-adobe-identity-management}
 
