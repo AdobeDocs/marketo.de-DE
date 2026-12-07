@@ -316,7 +316,7 @@ Im Folgenden finden Sie Definitionen für viele Begriffe, die Ihnen bei der Verw
   </tr>
   <tr>
    <td colspan="1"><strong>Benutzerdefiniertes Domain-Tracking</strong></td>
-   <td colspan="1">Die Verwendung einer Unternehmens-Domain für das Tracking von E-Mail-Links und <strong>Landingpage</strong>-URLs anstelle der Standard-Marketo-Domain, wodurch die Markenkonsistenz und die Zustellbarkeit von E-Mails verbessert werden<strong>3}.</strong></td>
+   <td colspan="1">Die Verwendung einer Unternehmens-Domain für das Tracking von E-Mail-Links und <strong>Landingpage</strong>-URLs anstelle der Standard-Marketo-Domain, wodurch die Markenkonsistenz und die Zustellbarkeit von E-Mails verbessert werden<strong>3&rbrace;.</strong></td>
   </tr>
   <tr>
    <td colspan="1"><strong><a href="/help/marketo/product-docs/demand-generation/facebook/create-a-custom-audience-in-facebook.md" rel="nofollow">Benutzerdefinierte Zielgruppe</a></strong></td>
