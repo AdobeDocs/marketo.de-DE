@@ -11,11 +11,9 @@ topic_v2:
     internal-label: Privacy
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 371
+source-wordcount: '371'
 ht-degree: 21%
-
 ---
-
 # Datenschutzanfragen {#privacy-requests}
 
 Dieses Dokument bietet einen Überblick über die Verwaltung individueller Datenschutzanfragen, die Sie über die Privacy Service-Benutzeroberfläche und die Privacy Service-API an Marketo Engage senden können.
@@ -28,7 +26,7 @@ Dieses Dokument bietet einen Überblick über die Verwaltung individueller Daten
 >
 >**– oder –**
 >
->* Marketo Engage-Benutzende, die ein anderes Experience Cloud-Produkt verwenden, das sich bereits auf dem Adobe Identity Management-System befindet (z. B. RT-CDP, B2B und B2P Editions, Audience Manager).
+>* Marketo Engage-Anwender, die ein anderes Experience Cloud-Produkt verwenden, das sich bereits auf dem Adobe Identity Management-System befindet (z. B. RT-CDP, B2B und B2P Editions, Audience Manager).
 
 Sie können individuelle Anfragen für den Zugriff auf und die Löschung von Verbraucherdaten aus Marketo Engage auf zwei Arten stellen:
 
@@ -44,9 +42,9 @@ Um Anfragen zum Zugreifen auf und Löschen von Daten für Marketo Engage zu stel
 1. Sie benötigen:
 
    a. Kennung der IMS-Organisation<br/>
-B. E-Mail-Adresse der Person, für die Sie eine Aktion durchführen möchten
+   B. E-Mail-Adresse der Person, für die Sie eine Aktion durchführen möchten
 
-   Eine IMS-Organisations-ID ist eine 24-stellige alphanumerische Zeichenfolge, die an @AdobeOrg angehängt wird. Wenn Ihr Marketing-Team oder der interne Adobe-Systemadministrator die IMS-Organisations-ID Ihres Unternehmens nicht kennt, wenden Sie sich unter `gdprsupport@adobe.com` an den Adobe-Support. Sie benötigen die IMS-Organisations-ID, um Anfragen an die Datenschutz-API zu senden.
+   Eine IMS-Organisations-ID ist eine 24-stellige alphanumerische Zeichenfolge, die an @AdobeOrg angehängt wird. Wenn Ihr Marketing-Team oder der interne Adobe-Systemadministrator die IMS-Organisations-ID Ihres Unternehmens nicht kennt, wenden Sie sich unter `gdprsupport@adobe.com` an den Adobe-Support. Sie benötigen die IMS-Organisations-ID, um Anfragen an die Privacy API zu senden.
 
 1. In Privacy Service können Sie Zugriffs- und Löschanfragen an Marketo Engage senden und den Status vorhandener Anfragen überprüfen.
 
@@ -61,13 +59,13 @@ B. E-Mail-Adresse der Person, für die Sie eine Aktion durchführen möchten
 
 * &quot;action&quot;: entweder **Zugriff** oder **Löschen**
 * „userIDs“:
-   * „namespace“: **email**
-   * „Typ“: **Standard**
-   * „value“: `<Data Subject's Email Address>`
+  * „Namespace“: **E-Mail**
+  * „Typ“: **Standard**
+  * „value“: `<Data Subject's Email Address>`
 
 „Include“:
 
-* **Marketo** (das Adobe-Produkt, das für die Anfrage gilt)
+* **Marketo** (dies ist das Adobe-Produkt, das für die Anfrage gilt)
 
 „Verordnung“:
 

@@ -34,7 +34,7 @@ Für Abonnements, die in Adobe Identity integriert sind, wird die Adobe Admin Co
 
 >[!NOTE]
 >
->Wenn Sie Single Sign-On implementieren möchten und Ihr Abonnement in Adobe Identity integriert wurde, ohne dass SSO in der Adobe-Organisation implementiert ist, senden Sie ein Ticket an den [Marketo-Support](https://nation.marketo.com/){target="_blank"} und geben Sie das Thema als &quot;Marketo auf Admin Console, Implementierung von SSO“ an.
+>Wenn Sie Single Sign-On implementieren möchten und Ihr Abonnement in Adobe Identity integriert wurde, ohne dass SSO in der Adobe-Organisation implementiert ist, senden Sie ein Ticket an den [Marketo-Support](https://nation.marketo.com/){target="_blank"} und geben Sie das Thema als &quot;Marketo auf Admin Console, SSO implementieren“ an.
 
 ## Profilebenen {#profile-levels}
 
@@ -56,7 +56,7 @@ In das Adobe Identity Management-System integrierte Adobe Marketo Engage-Abonnem
  </tr>
  <tr>
   <td><strong>Marketo Engage Admin</strong></td>
-  <td>Eine Person, die Zugriff auf Marketo Engage mit Administratorrechten erhalten hat. Zugewiesene Rolle in Marketo Engage, nicht in Adobe Admin Console (wird nur als „Admin“ im Modal <b>Benutzer bearbeiten</b> angezeigt).</td>
+  <td>Eine Person, die Zugriff auf Marketo Engage mit Administratorrechten erhalten hat. Rolle in Marketo Engage zugewiesen, nicht in Adobe Admin Console (erscheint nur als „Admin“ im Modal "<b>Benutzer bearbeiten</b>„).</td>
  </tr>
  <tr>
   <td><strong>Marketo Engage-Benutzer</strong></td>
@@ -67,5 +67,5 @@ In das Adobe Identity Management-System integrierte Adobe Marketo Engage-Abonnem
 >[!MORELIKETHIS]
 >
 >* [Admin-Setup](/help/marketo/product-docs/administration/marketo-with-adobe-identity/admin-setup.md){target="_blank"}
->* [Hinzufügen oder Entfernen eines Produktadministrators](/help/marketo/product-docs/administration/users-and-roles/add-or-remove-a-product-admin.md){target="_blank"}
+>* [Produktadministrator hinzufügen oder entfernen](/help/marketo/product-docs/administration/users-and-roles/add-or-remove-a-product-admin.md){target="_blank"}
 >* [Benutzer hinzufügen oder entfernen](/help/marketo/product-docs/administration/users-and-roles/add-or-remove-a-user.md){target="_blank"}
