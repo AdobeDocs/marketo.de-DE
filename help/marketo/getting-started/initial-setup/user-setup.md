@@ -40,7 +40,7 @@ Nachdem Sie nun alle [ersten Einrichtungsschritte](/help/marketo/getting-started
 
 ## Marketo Engage auf Adobe Identity Management {#marketo-engage-on-adobe-identity-management}
 
-Ihre neuen Marketo Engage-Abonnements wurden in das [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview.html) integriert. Fahren Sie mit der folgenden Überprüfung der Benutzerverwaltung in Adobe Admin Console fort.
+Ihre neuen Marketo Engage-Abonnements wurden in das [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview.html?lang=de) integriert. Fahren Sie mit der folgenden Überprüfung der Benutzerverwaltung in Adobe Admin Console fort.
 
 <table>
 <thead>
@@ -54,21 +54,21 @@ Ihre neuen Marketo Engage-Abonnements wurden in das [Adobe Identity Management S
     <td>Abonnement und Marketo Engage-Produktadministrator</td>
     <td><li>Vergewissern Sie sich, dass Ihnen von Ihrem Adobe-Organisations-Systemadministrator die Rolle "Adobe-Produktadministrator“ zugewiesen wurde.</li>
     <ul>
-    <li>Wenden Sie sich an das Adobe-Konto-Team (Ihren Account Manager) oder senden Sie eine E-Mail an <code>marketocares@marketo.com</code>, um herauszufinden, wer in Ihrem Unternehmen über <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview.html">Adobe Admin Console-Systemadministratorrechte</a> verfügt.</li></ul>
-    <li>Akzeptieren Sie die Einladung "Marketo Engage-Produktadministrator“, um Ihre Adobe ID zu aktivieren. Die <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/admin-setup.html?lang=en#create-a-product-profile">Begrüßungs-E-Mail</a> wird gesendet, wenn die Rolle in der Adobe Admin Console zugewiesen wird.</li></td>
+    <li>Wenden Sie sich an das Adobe-Konto-Team (Ihren Account Manager) oder senden Sie eine E-Mail an <code>marketocares@marketo.com</code>, um herauszufinden, wer in Ihrem Unternehmen über <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview.html?lang=de">Adobe Admin Console-Systemadministratorrechte</a> verfügt.</li></ul>
+    <li>Akzeptieren Sie die Einladung "Marketo Engage-Produktadministrator“, um Ihre Adobe ID zu aktivieren. Die <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/admin-setup.html?lang=de#create-a-product-profile">Begrüßungs-E-Mail</a> wird gesendet, wenn die Rolle in der Adobe Admin Console zugewiesen wird.</li></td>
   </tr>
   <tr>
     <td>Produktprofile</td>
-    <td><li>Weisen Sie alle gewünschten Benutzenden dem Marketo Engage <a href="https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/admin-setup#create-a-product-profile">Produktprofil</a> in Adobe Admin Console zu.</li>
+    <td><li>Weisen Sie alle gewünschten Benutzenden dem Marketo Engage <a href="https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/admin-setup#create-a-product-profile">Produktprofil</a> in Adobe Admin Console zu.</li>
     <ul>
     <li>Vor dem Hinzufügen zu einem Produktprofil können Sie in Marketo Engage &gt; Admin &gt; Benutzer &amp; Rollen keine Benutzerrollen zuweisen.</li>
     <li>Jedes Abonnement ist ein eigenständiges Produktprofil. Wenn ein unerwünschter Benutzer mehreren Produktprofilen hinzugefügt wird (z. B. Produktions- und Test-Sandbox), müssen Sie den Benutzer aus allen Produktprofilen löschen. Andernfalls haben sie weiterhin Zugriff auf Marketo Engage.</li></ul></td>
   </tr>
   <tr>
     <td>Benutzer</td>
-    <td><li>Erstellen Sie eine Richtlinie darüber, wann ein Benutzer <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/add-or-remove-a-user.html">erstellt werden soll</a>.</li> <li>Erstellen Sie eine Richtlinie zum Zeitpunkt der Benutzerentfernung.</li>
+    <td><li>Erstellen Sie eine Richtlinie darüber, wann ein Benutzer <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/add-or-remove-a-user.html?lang=de">erstellt werden soll</a>.</li> <li>Erstellen Sie eine Richtlinie zum Zeitpunkt der Benutzerentfernung.</li>
     <p><img src="assets/note-icon.png" alt="Notizensymbol"> HINWEIS: Sie müssen Systemadministrator sein, um Benutzer entfernen zu können.
-    <li>Legen Sie fest, wer über <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview.html">Adobe-Systemadministrator- und Marketo Engage-Produktadministrator-Berechtigungen verfügen soll.</a> <li><a href="https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/add-or-remove-a-user">Fügen Sie Benutzer</a> zum gewünschten Produktprofil hinzu.</li>
+    <li>Legen Sie fest, wer über <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview.html?lang=de">Adobe-Systemadministrator- und Marketo Engage-Produktadministrator-Berechtigungen verfügen soll.</a> <li><a href="https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/add-or-remove-a-user">Fügen Sie Benutzer</a> zum gewünschten Produktprofil hinzu.</li>
     <li>Erstellen Sie für jeden API-Anwendungsfall einen API-Benutzer.</li></td>
   </tr>
   <tr>
@@ -79,8 +79,8 @@ Ihre neuen Marketo Engage-Abonnements wurden in das [Adobe Identity Management S
   </tr>
   <tr>
     <td>Produktsupport-Administrator</td>
-    <td><li>Um <a href="https://experienceleague.adobe.com/docs/customer-one/using/home.html#create-a-support-ticket-with-admin-console">ein Support-Ticket in der Adobe Admin Console</a> einreichen zu können, muss Ihnen die Rolle „Produktsupport-Administrator“ von einem Systemadministrator den von Ihnen verwalteten Abonnements zugewiesen worden sein. Nur ein Systemadministrator in Ihrer Organisation kann <a href="https://experienceleague.adobe.com/docs/customer-one/using/home.html#assign-the-support-admin-role">Sie dieser Rolle zuweisen</a>.</li>
-    <li>Möglicherweise haben Sie eine E-Mail vom Systemadministrator erhalten, in der Sie angegeben haben, dass Sie der Support-Administrator für Ihr Marketo Engage-Abonnement sind. Wenn ja, klicken Sie in der E-Mail auf <a href="https://experienceleague.adobe.com/en/docs/customer-one/using/home#assign-the-support-admin-role">'Erste Schritte'</a>, um der Organisation beizutreten.</li>
+    <td><li>Um <a href="https://experienceleague.adobe.com/docs/customer-one/using/home.html?lang=de#create-a-support-ticket-with-admin-console">ein Support-Ticket in der Adobe Admin Console</a> einreichen zu können, muss Ihnen die Rolle „Produktsupport-Administrator“ von einem Systemadministrator den von Ihnen verwalteten Abonnements zugewiesen worden sein. Nur ein Systemadministrator in Ihrer Organisation kann <a href="https://experienceleague.adobe.com/docs/customer-one/using/home.html?lang=de#assign-the-support-admin-role">Sie dieser Rolle zuweisen</a>.</li>
+    <li>Möglicherweise haben Sie eine E-Mail vom Systemadministrator erhalten, in der Sie angegeben haben, dass Sie der Support-Administrator für Ihr Marketo Engage-Abonnement sind. Wenn ja, klicken Sie in der E-Mail auf <a href="https://experienceleague.adobe.com/de/docs/customer-one/using/home#assign-the-support-admin-role">'Erste Schritte'</a>, um der Organisation beizutreten.</li>
     <li>Bestimmen Sie die entsprechenden Kontakte (mit mindestens einem Backup-Kontakt) und weisen Sie dem Systemadministrator die Rolle des Produktsupport-Administrators entsprechend zu.</li></td>
   </tr>
 </tbody>
@@ -88,7 +88,7 @@ Ihre neuen Marketo Engage-Abonnements wurden in das [Adobe Identity Management S
 
 ## Einrichten von Dynamic Chat in Adobe Identity Management {#dynamic-chat-on-adobe-identity-management}
 
-Um [Dynamic Chat](https://experienceleague.adobe.com/docs/marketo/using/product-docs/demand-generation/dynamic-chat/dynamic-chat-overview.html), den nativen Kanal zur Konversationsautomatisierung in Marketo Engage, zu verwenden, fahren Sie mit der Einrichtung der Benutzerberechtigungen fort, indem Sie die folgenden Schritte in der [Adobe Admin Console](https://adminconsole.adobe.com/){target="_blank"} ausführen.
+Um [Dynamic Chat](https://experienceleague.adobe.com/docs/marketo/using/product-docs/demand-generation/dynamic-chat/dynamic-chat-overview.html?lang=de), den nativen Kanal zur Konversationsautomatisierung in Marketo Engage, zu verwenden, fahren Sie mit der Einrichtung der Benutzerberechtigungen fort, indem Sie die folgenden Schritte in der [Adobe Admin Console](https://adminconsole.adobe.com/){target="_blank"} ausführen.
 
 <table>
 <thead>
@@ -101,21 +101,21 @@ Um [Dynamic Chat](https://experienceleague.adobe.com/docs/marketo/using/product-
   <tr>
     <td>Abonnement und Dynamic Chat-Produktadministrator (falls zutreffend)</td>
     <td><li>Vergewissern Sie sich, dass Ihnen von Ihrem Adobe-Organisations-Systemadministrator die Rolle "Adobe-Produktadministrator“ zugewiesen wurde.</li>
-    <ul><li>Wenden Sie sich an das Adobe-Konto-Team (Ihren Account Manager) oder senden Sie eine E-Mail an <code>marketocares@marketo.com</code>, um herauszufinden, wer in Ihrem Unternehmen über <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview.html">Adobe Admin Console-Systemadministratorrechte</a> verfügt.</li></ul>
-    <li>Akzeptieren der Einladung des <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/demand-generation/dynamic-chat/setup-and-configuration/initial-setup.html">'Dynamic Chat-Produktadministrators'</a>. Die <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/demand-generation/dynamic-chat/setup-and-configuration/initial-setup.html">Begrüßungs-E-Mail</a> wird gesendet, wenn Dynamic Chat in Ihrer Marketo Engage-Instanz aktiviert ist und Sie als Systemadministrator bestimmt sind.</li></td>
+    <ul><li>Wenden Sie sich an das Adobe-Konto-Team (Ihren Account Manager) oder senden Sie eine E-Mail an <code>marketocares@marketo.com</code>, um herauszufinden, wer in Ihrem Unternehmen über <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview.html?lang=de">Adobe Admin Console-Systemadministratorrechte</a> verfügt.</li></ul>
+    <li>Akzeptieren der Einladung des <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/demand-generation/dynamic-chat/setup-and-configuration/initial-setup.html?lang=de">'Dynamic Chat-Produktadministrators'</a>. Die <a href="https://experienceleague.adobe.com/docs/marketo/using/product-docs/demand-generation/dynamic-chat/setup-and-configuration/initial-setup.html?lang=de">Begrüßungs-E-Mail</a> wird gesendet, wenn Dynamic Chat in Ihrer Marketo Engage-Instanz aktiviert ist und Sie als Systemadministrator bestimmt sind.</li></td>
   </tr>
   <tr>
     <td>Produktprofile</td>
     <td><li>Weisen Sie alle gewünschten Benutzenden dem Produktprofil des dynamischen Chats in Adobe Admin Console zu.</li>
     <ul>
     <li>Wenn ein unerwünschter Benutzer mehreren Produktprofilen hinzugefügt wird, müssen Sie ihn aus allen Produktprofilen löschen. Andernfalls haben sie weiterhin Zugriff auf Dynamic Chat.</li>
-    <li>Sie können <a href="https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/dynamic-chat/setup-and-configuration/permissions#edit-existing-permissions">Produktprofile in Dynamic Chat bearbeiten</a> und ein benutzerdefiniertes Profil mit einem benutzerdefinierten Satz von <a href="https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/dynamic-chat/setup-and-configuration/permissions#list-of-permissions">Berechtigungen erstellen, die in Ihrem Abonnement verfügbar sind</a>.</li></td>
+    <li>Sie können <a href="https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/demand-generation/dynamic-chat/setup-and-configuration/permissions#edit-existing-permissions">Produktprofile in Dynamic Chat bearbeiten</a> und ein benutzerdefiniertes Profil mit einem benutzerdefinierten Satz von <a href="https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/demand-generation/dynamic-chat/setup-and-configuration/permissions#list-of-permissions">Berechtigungen erstellen, die in Ihrem Abonnement verfügbar sind</a>.</li></td>
   </tr>
   <tr>
     <td>Benutzer</td>
     <td><li>Erstellen Sie eine Richtlinie darüber, wann ein Chat-Benutzer hinzugefügt und entfernt werden soll.</li>
-    <li>Erstellen Sie eine Richtlinie dafür, wer über <a href="https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/dynamic-chat/setup-and-configuration/initial-setup#access-admin-console">Produktadministratorberechtigungen für Adobe Dynamic Chat verfügen soll.</a></li>
-    <li><a href="https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/dynamic-chat/setup-and-configuration/add-or-remove-chat-users#add-a-chat-user">Benutzer zum gewünschten Produktprofil hinzufügen</a>.</li></td>
+    <li>Erstellen Sie eine Richtlinie dafür, wer über <a href="https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/demand-generation/dynamic-chat/setup-and-configuration/initial-setup#access-admin-console">Produktadministratorberechtigungen für Adobe Dynamic Chat verfügen soll.</a></li>
+    <li><a href="https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/demand-generation/dynamic-chat/setup-and-configuration/add-or-remove-chat-users#add-a-chat-user">Benutzer zum gewünschten Produktprofil hinzufügen</a>.</li></td>
   </tr>
 </tbody>
 </table>
@@ -132,11 +132,11 @@ Um [Dynamic Chat](https://experienceleague.adobe.com/docs/marketo/using/product-
 <tbody>
   <tr>
     <td>Statusaktualisierungen zu Adobe Marketo</td>
-    <td><li><a href="https://status.adobe.com/cloud/experience_cloud">Adobe Marketo Engage-Statusaktualisierungen abonnieren</a>.</li></td>
+    <td><li><a href="https://status.adobe.com/de-de/cloud/experience_cloud">Adobe Marketo Engage-Statusaktualisierungen abonnieren</a>.</li></td>
   </tr>
   <tr>
     <td>Benachrichtigungen</td>
-    <td><li><a href="https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/miscellaneous/understanding-notifications#subscribe-to-notifications">Admin-Benachrichtigungen abonnieren</a> für kritische Probleme, wie Fehler in Ihren Smart-Kampagnen und kritische Probleme bei der CRM-Synchronisierung.</li></td>
+    <td><li><a href="https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/core-marketo-concepts/miscellaneous/understanding-notifications#subscribe-to-notifications">Admin-Benachrichtigungen abonnieren</a> für kritische Probleme, wie Fehler in Ihren Smart-Kampagnen und kritische Probleme bei der CRM-Synchronisierung.</li></td>
   </tr>
 </tbody>
 </table>
