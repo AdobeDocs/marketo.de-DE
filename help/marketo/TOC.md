@@ -753,7 +753,7 @@ ht-degree: 96%
         + [Bearbeiten eines Formulars](product-docs/demand-generation/forms/form-actions/edit-a-form.md)
         + [Einbetten eines Formulars in Ihre Website](product-docs/demand-generation/forms/form-actions/embed-a-form-on-your-website.md)
         + {hide-from-toc}[Ausfüllen eines Social-Media-Formulars in einem Formular aktivieren](product-docs/demand-generation/forms/form-actions/enable-social-form-fill-on-a-form.md)
-        + Häufig gestellte Fragen zum Ausfüllen von {hide-from-toc}[LinkedIn-Social-Media-Formularen](product-docs/demand-generation/forms/form-actions/linkedin-social-form-fill-faqs.md)
+        + {hide-from-toc}[Häufig gestellte Fragen zum Ausfüllen von LinkedIn-Social-Media-Formularen](product-docs/demand-generation/forms/form-actions/linkedin-social-form-fill-faqs.md)
         + [Anzeigen eines benutzerdefinierten HTML-Formulars für bekannte Personen](product-docs/demand-generation/forms/form-actions/show-custom-html-form-for-known-people.md)
         + [Verwenden eines Formulars in einer Lightbox](product-docs/demand-generation/forms/form-actions/use-a-form-in-a-lightbox.md)
       + Formular-Design {#form-design}
