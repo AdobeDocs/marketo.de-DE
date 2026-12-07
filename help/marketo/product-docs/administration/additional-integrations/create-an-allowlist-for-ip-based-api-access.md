@@ -16,32 +16,30 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: ad29d8756575ff30997e6bfcf65409e60058e8a6
 workflow-type: tm+mt
 source-wordcount: '140'
 ht-degree: 15%
 ---
 # Erstellen einer Zulassungsliste für IP-basierten API-Zugriff {#create-an-allowlist-for-ip-based-api-access}
 
-Manchmal soll der API-Zugriff nur auf eine bestimmte IP-Adresse oder einen Adressenbereich gewährt werden. Dazu aktivieren Sie zunächst die Einschränkungen und geben dann die IP-Adressen an, die die APIs verwenden dürfen.
+Manchmal soll der API-Zugriff nur auf eine bestimmte IP-Adresse oder einen Adressenbereich gewährt werden. Aktivieren Sie dazu zunächst die Einschränkungen und geben Sie dann die IP-Adressen an, die die APIs verwenden dürfen.
 
 >[!NOTE]
 >
 >**Admin-Berechtigungen erforderlich**
 
-1. Klicken Sie in „Mein Marketo&quot; auf **[!UICONTROL Admin]**.
+1. Klicken Sie in „Meine Marketo&quot; auf **[!UICONTROL Admin]**.
 
-   ![](assets/create-an-allowlist-for-ip-based-api-access-1.png)
-
-1. Klicken Sie auf **[!UICONTROL Web-Services]**.
+1. Klicken Sie auf **[!UICONTROL Webservices]**.
 
    ![](assets/create-an-allowlist-for-ip-based-api-access-2.png)
 
-1. Klicken Sie **[!UICONTROL Bereich „IP]** Einschränkungen“ auf **[!UICONTROL Bearbeiten] oder** oder klicken Sie **[!UICONTROL IP-Einschränkungen bearbeiten]** oben links.
+1. Klicken Sie im Bereich **[!UICONTROL IP-Einschränkungen]** auf **[!UICONTROL Bearbeiten],** oder klicken Sie oben links auf **[!UICONTROL IP-Einschränkungen bearbeiten]**.
 
    ![](assets/create-an-allowlist-for-ip-based-api-access-3.png)
 
-1. Markieren Sie das **[!UICONTROL IP-Beschränkungen aktivieren]** und geben Sie die IP-Adressen ein, die Sie ändern möchten.
+1. Aktivieren Sie das Kontrollkästchen **[!UICONTROL IP-Einschränkungen aktivieren]** und geben Sie die IP-Adressen ein, die Sie ändern möchten.
 
    ![](assets/create-an-allowlist-for-ip-based-api-access-4.png)
 
