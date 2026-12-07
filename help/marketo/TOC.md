@@ -500,7 +500,7 @@ ht-degree: 96%
       + [Leads importieren](product-docs/coworker-for-marketo/skills/import-leads.md)
       + [Programme validieren](product-docs/coworker-for-marketo/skills/validate-programs.md)
       + {hide-from-toc}[Beobachtbarkeit](product-docs/coworker-for-marketo/skills/observability.md)
-    + [MARKETO MCP](https://experienceleague.adobe.com/de/docs/marketo-developer/marketo/mcp-server)
+    + [MARKETO MCP](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/mcp-server)
   + CX Enterprise Coworker Panel {#coworker-panel}
     + {hide-from-toc}[Übersicht](product-docs/coworker-panel/overview.md)
   + CRM-Synchronisierung {#crm-sync}
@@ -753,7 +753,7 @@ ht-degree: 96%
         + [Bearbeiten eines Formulars](product-docs/demand-generation/forms/form-actions/edit-a-form.md)
         + [Einbetten eines Formulars in Ihre Website](product-docs/demand-generation/forms/form-actions/embed-a-form-on-your-website.md)
         + {hide-from-toc}[Ausfüllen eines Social-Media-Formulars in einem Formular aktivieren](product-docs/demand-generation/forms/form-actions/enable-social-form-fill-on-a-form.md)
-        + {hide-from-toc}[Häufig gestellte Fragen zum Ausfüllen von LinkedIn-Social-Media-Formularen](product-docs/demand-generation/forms/form-actions/linkedin-social-form-fill-faqs.md)
+        + Häufig gestellte Fragen zum Ausfüllen von {hide-from-toc}[LinkedIn-Social-Media-Formularen](product-docs/demand-generation/forms/form-actions/linkedin-social-form-fill-faqs.md)
         + [Anzeigen eines benutzerdefinierten HTML-Formulars für bekannte Personen](product-docs/demand-generation/forms/form-actions/show-custom-html-form-for-known-people.md)
         + [Verwenden eines Formulars in einer Lightbox](product-docs/demand-generation/forms/form-actions/use-a-form-in-a-lightbox.md)
       + Formular-Design {#form-design}
@@ -1409,7 +1409,7 @@ ht-degree: 96%
         + Verwenden des Fensters „Verfassen“ {#using-the-compose-window}
           + [Hinzufügen eines Anhangs oder verfolgbarer Inhalte zu einer E-Mail](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/add-an-attachment-or-trackable-content-to-your-email.md)
           + [Optionen für Massen-E-Mails](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/bulk-emailing-options.md)
-          + {hide-from-toc}[Massen-E-Mails mit Select erstellen und senden](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/composing-bulk-emails-with-select-and-send.md)
+          + {hide-from-toc}[Massen-E-Mails erstellen mit Auswählen und Senden](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/composing-bulk-emails-with-select-and-send.md)
           + [Senden von E-Mails per Gruppen-E-Mail](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/sending-emails-via-group-email.md)
           + [Verwenden einer Vorlage im Fenster „Verfassen“](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/using-a-template-in-the-compose-window.md)
       + E-Mail-Integrationen {#email-integrations}
