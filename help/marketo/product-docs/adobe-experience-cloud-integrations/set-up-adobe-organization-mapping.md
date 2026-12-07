@@ -19,11 +19,9 @@ topic_v2:
     internal-label: Security
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 247
+source-wordcount: '247'
 ht-degree: 6%
-
 ---
-
 # Einrichten der Adobe-Organisationszuordnung {#set-up-adobe-organization-mapping}
 
 Um mit Adobe-Programmen wie Audience Manager, dem B2B CDP-Marketo-Connector, [!DNL Dynamic Chat] usw. zu synchronisieren, müssen Sie zunächst Ihre Anmeldedaten für die Adobe IMS-Organisation in Marketo Engage eingeben.
@@ -41,7 +39,7 @@ Um mit Adobe-Programmen wie Audience Manager, dem B2B CDP-Marketo-Connector, [!D
 
    ![](assets/set-up-adobe-experience-cloud-audience-sharing-1.png)
 
-1. Klicken Sie unter Integration auf **[!UICONTROL Adobe-Organisationszuordnung]**.
+1. Klicken Sie unter „Integration“ auf **[!UICONTROL Adobe-Organisationszuordnung]**.
 
    ![](assets/set-up-adobe-experience-cloud-audience-sharing-2.png)
 
@@ -49,7 +47,7 @@ Um mit Adobe-Programmen wie Audience Manager, dem B2B CDP-Marketo-Connector, [!D
 
    ![](assets/set-up-adobe-experience-cloud-audience-sharing-3.png)
 
-1. Geben Sie Ihre [Adobe IMS Org ID](https://experienceleague.adobe.com/docs/control-panel/using/faq.html?lang=de){target="_blank"}) ein und klicken Sie auf **[!UICONTROL OK]**.
+1. Geben Sie Ihre [Adobe IMS-Organisations-ID](https://experienceleague.adobe.com/docs/control-panel/using/faq.html?lang=de){target="_blank"}) ein und klicken Sie auf **[!UICONTROL OK]**.
 
    ![](assets/set-up-adobe-experience-cloud-audience-sharing-4.png)
 
@@ -65,6 +63,6 @@ Um mit Adobe-Programmen wie Audience Manager, dem B2B CDP-Marketo-Connector, [!D
    >
    >Aus Sicherheitsgründen müssen Sie ein Organisations-Admin für die Adobe-Organisation sein, der Sie zuordnen möchten. Andernfalls schlägt die Aktion fehl. Darüber hinaus müssen Adobe-Benutzende und Marketo-Benutzende beim Anmelden dieselbe E-Mail-Adresse verwenden.
 
-1. Wenn Sie _noch nicht_ angemeldet sind, wird ein Popup-Fenster in einer neuen Registerkarte oder einem neuen Fenster angezeigt. Melden Sie sich bei Ihrer Adobe-Organisation an (dieser Vorgang validiert den Organisationszugriff).
+1. Wenn Sie _noch nicht_ angemeldet sind, wird ein Popup in einer neuen Registerkarte oder einem neuen Fenster angezeigt. Melden Sie sich bei Ihrer Adobe-Organisation an (dieser Vorgang validiert den Organisationszugriff).
 
-Sie können [&#x200B; Adobe Experience Cloud jetzt Zielgruppendaten &#x200B;](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"} oder [synchronisieren](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"}.
+Sie können jetzt [Zielgruppendaten](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"} für freigeben oder [eine Zielgruppe synchronisieren](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"} aus Adobe Experience Cloud.

@@ -1,5 +1,5 @@
 ---
-description: Oktober 2024 - Versionshinweise zu Marketo - Produktdokumentation
+description: Oktober 2024 - Marketo-Dokumentation - Produktdokumentation
 title: Oktober 2024 – Versionshinweise
 feature: Release Information
 exl-id: 2e28ae7f-51de-4510-b3e8-79a989f0daf5
@@ -39,7 +39,7 @@ ht-degree: 20%
 ---
 # Versionshinweise – Oktober 2024 {#release-notes-oct-24}
 
-Unten finden Sie alle Funktionen, die in der Version vom Oktober 2024 enthalten sind. Überprüfen Sie Ihre Marketo Engage-Edition auf die Verfügbarkeit der Funktionen.
+Im Folgenden finden Sie alle Funktionen, die in der Version vom Oktober 2024 enthalten sind. Überprüfen Sie Ihre Marketo Engage-Edition auf die Verfügbarkeit der Funktionen.
 
 Die Versionshinweise speziell für Adobe Dynamic Chat [finden Sie hier](/help/marketo/release-notes/dynamic-chat.md){target="_blank"}.
 
@@ -59,7 +59,7 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
    <th style="width:25%">Dokumentation</th>
   </tr>
     <tr>
-   <td><strong>Tokenisierung für interaktive Webinare</strong>: Sie können jetzt Token verwenden, um interaktive Webinare in E-Mails und Landingpages zu bewerben, ohne die Details des Webinars manuell hinzufügen zu müssen.</td>
+   <td><strong>Tokenisierung für interaktive Webinare</strong>: Sie können jetzt Token verwenden, um interaktive Webinare in E-Mails und Landingpages zu bewerben, ohne die Webinar-Details manuell hinzufügen zu müssen.</td>
    <td>Freigegeben</td>
    <td><a href="/help/marketo/product-docs/demand-generation/events/interactive-webinars/promoting-an-interactive-webinar.md#interactive-webinars-tokens" target="_blank">Bewerben eines interaktiven Webinars</a></td>
   </tr>
@@ -70,7 +70,7 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
   </tr>
   </tr>
    <tr>
-   <td><strong>Smart List „Set to Affect“ Count</strong>: Zeigt an, wie viele Personen von der Bearbeitung der Qualifizierungsregeln einer Smart-Kampagne betroffen sein werden.</td>
+   <td><strong>Smart List „Set to Affect“ Count</strong>: Sehen Sie, wie viele Personen betroffen sein werden, wenn Sie die Qualifizierungsregeln einer Smart Campaign bearbeiten.</td>
    <td>Freigegeben</td>
    <td>Nicht zutreffend</td>
   </tr>
@@ -81,7 +81,7 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
   </tr>
   </tr>
    <tr>
-   <td><strong>Schaltfläche „Mein Konto“ in der Navigationsleiste</strong>: Für diejenigen, die zu Adobe Identity Management System migriert haben, ermöglicht eine neue Schaltfläche „Mein Konto“ in der linken Navigationsleiste die Konfiguration Ihrer Zeitzone und den Zugriff auf Abonnementdetails.</td>
+   <td><strong>Schaltfläche „Mein Konto“ in der Navigationsleiste</strong>: Für diejenigen, die zu Adobe Identity Management System migriert haben, ermöglicht die neue Schaltfläche „Mein Konto“ in der linken Navigationsleiste die Konfiguration Ihrer Zeitzone und den Zugriff auf Abonnementdetails.</td>
    <td>Freigegeben</td>
    <td>Nicht zutreffend</td>
   </tr>
@@ -91,10 +91,10 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
    <td> </td>
   </tr>
    <tr>
-   <td><strong>E-Mail-Leistungsbericht - </strong>: An E-Mail-Berichtsmetriken und dem Aktivitäts-Tracking wurden mehrere Verbesserungen vorgenommen, die zusätzliche Einblicke bieten und die Genauigkeit verbessern.
+   <td><strong>Verbesserungen am E-Mail-Leistungsbericht</strong>: An den E-Mail-Berichtsmetriken und am Aktivitäts-Tracking wurden mehrere Verbesserungen vorgenommen, die zusätzliche Einblicke bieten und die Genauigkeit verbessern.
    <ul>
    <li>Aus E-Mail-Leistungsmetriken gelöschte und zusammengeführte Personen filtern</li>
-   <li>E-Mails werden jetzt als <i>abgebrochen</i> klassifiziert, nachdem drei Tage auf eine Antwortaktivität gewartet wurde</li>
+   <li>E-Mails, die jetzt als <i>abgebrochen</i> klassifiziert sind, nachdem drei Tage auf eine Antwortaktivität gewartet wurde</li>
    <li>Geöffnete E-Mails werden für jede Smart-Kampagne separat als eindeutig gezählt</li>
    </td>
    <td>Freigegeben</td>
@@ -106,7 +106,7 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
    <td> </td>
   </tr>
    <tr>
-   <td><strong>Salesforce-Synchronisierungsrückstandsmetriken</strong>: Überwachen Sie den Synchronisierungsdurchsatz und die Rückstandstrends, um CRM-Aktualisierungen zu planen und zu planen, um ein optimales Synchronisierungserlebnis zu erzielen.
+   <td><strong>Metriken des Salesforce-Synchronisierungsrückstands</strong>: Überwachen Sie den Synchronisierungsdurchsatz und die Rückstandstrends, um CRM-Aktualisierungen zu planen und zu planen, um ein optimales Synchronisierungserlebnis zu erzielen.
    </td>
    <td>Freigegeben</td>
    <td><a href="/help/marketo/product-docs/crm-sync/salesforce-sync/salesforce-sync-backlog-metrics.md" target="_blank">Rückstandsmetriken für die Salesforce-Synchronisierung</a></td>
@@ -119,12 +119,12 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
 
 * **Aktualisierung der Massenextraktions-API**: Es wurde ein Problem in der Massenextraktions-API behoben, das die Option columnHeaderNames betraf, mit der Sie benutzerdefinierte Spaltenkopfzeilennamen in der exportierten Datei angeben können. Zuvor konnten Spaltenkopfzeilennamen, die Nicht-ASCII-Zeichen enthielten, beschädigt werden.
 
-* **Einstellung von REST-API-Zugriffs-Token**: Der Abfrageparameter „access_token“, der zum Authentifizieren von Marketo-REST-API-Aufrufen verwendet wird, wird nicht mehr unterstützt und ist nach dem 31. März 2026 nicht mehr verfügbar. Alle neuen und vorhandenen Integrationen sollten REST-API-Aufrufe mit dem Header „Authorization“ authentifizieren [wie hier beschrieben](https://experienceleague.adobe.com/de/docs/marketo-developer/marketo/rest/authentication#using-an-access-token).
+* Einstellung von **REST-API-Zugriffs-Token-Parametern**: Der zum Authentifizieren von Marketo-REST-API-Aufrufen verwendete Abfrageparameter „access_token“ wird nicht mehr unterstützt und ist nach dem 31. März 2026 nicht mehr verfügbar. Alle neuen und vorhandenen Integrationen sollten REST-API-Aufrufe mithilfe der „Autorisierung“-Kopfzeile [&#x200B; authentifizieren, wie hier](https://experienceleague.adobe.com/de/docs/marketo-developer/marketo/rest/authentication#using-an-access-token) beschrieben.
 
-* **QR-Code veraltet**: Am 4. Oktober 2024 wird die QR-Code-Funktion, die in Push-Benachrichtigungen und In-App-Messaging-Assets verwendet wird, eingestellt. Dazu gehört die Verwendung von QR-Codes für ein neues Testgerät sowie die Erstellung neuer Assets mit QR-Codes. Wenn Funktionen mit geringerer Nutzung verworfen werden, können wir ihre Ressourcen für die Gesamtwartung von Marketo Engage neu zuweisen.
+* **Einstellung von QR-Code**: Am 4. Oktober 2024 wird die QR-Code-Funktion, die in Push-Benachrichtigungen und In-App-Messaging-Assets verwendet wird, eingestellt. Dazu gehört die Verwendung von QR-Codes für ein neues Testgerät sowie die Erstellung neuer Assets mit QR-Codes. Wenn Funktionen mit geringerer Nutzung verworfen werden, können wir ihre Ressourcen für die Gesamtwartung von Marketo Engage neu zuweisen.
 
 * **Munchkin-Änderungen**
 
-  * **Neue Version**: Am 17. September 2024 beginnt das Rollout von [Munchkin](/help/marketo/product-docs/administration/setup-administration/munchkin.md){target="_blank"} v.164 auf Marketo Engage-Instanzen, bei denen die Einstellung &quot;Munchkin Beta&quot; in **Admin** > **Treasure Chest** aktiviert ist. Der Rollout zu allen anderen Instanzen soll am 29. Oktober beginnen. Diese Version aktualisiert die Erstellung von Munchkin-Cookies. An der Funktionalität gibt es keine Änderungen.
+  * **Neue Version**: Am 17. September 2024 beginnt das Rollout von [Munchkin](/help/marketo/product-docs/administration/setup-administration/munchkin.md){target="_blank"} v.164 auf Marketo Engage-Instanzen, bei denen die Einstellung &quot;Munchkin Beta&quot; in **Admin** > **Schatztruhe** aktiviert ist. Der Rollout zu allen anderen Instanzen soll am 29. Oktober beginnen. Diese Version aktualisiert die Erstellung von Munchkin-Cookies. An der Funktionalität gibt es keine Änderungen.
 
-  * **Zeichen aus URL entfernt**: Die von Munchkin JS erstellten Aktivitäten „Besuche auf Web-Seite“ und „Klicks auf Link“ entfernen jetzt nicht URL-codierte Steuerzeichen aus allen URL-Feldern. Durch diese Änderung sollen Fehler im Zusammenhang mit der Übertragung dieser Zeichentypen in Systeme verhindert werden, die diese Zeichen nicht unterstützen und für die in Marketo Engage keine gültige Verwendung besteht.
+  * **Zeichen aus URL entfernt**: Bei Aktivitäten vom Typ „Besuche auf Web-Seite“ und „Klicks auf Link“, die von Munchkin JS erstellt wurden, werden jetzt nicht URL-codierte Steuerzeichen aus allen URL-Feldern entfernt. Durch diese Änderung sollen Fehler im Zusammenhang mit der Übertragung dieser Zeichentypen in Systeme verhindert werden, die diese Zeichen nicht unterstützen und für die in Marketo Engage keine gültige Verwendung besteht.

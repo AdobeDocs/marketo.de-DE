@@ -11,11 +11,9 @@ topic_v2:
     internal-label: Privacy
 source-git-commit: 2cfe050fe4844f44815b9842cffafa4c1eb37c13
 workflow-type: tm+mt
-source-wordcount: 268
+source-wordcount: '268'
 ht-degree: 1%
-
 ---
-
 # Datenschutzverwaltung {#privacy-management}
 
 Marketo Engage bietet eine Reihe von Tools, mit denen Sie die Datenschutzbestimmungen einhalten können.
@@ -36,7 +34,7 @@ Mit den Funktionen von Marketo Engage können Sie verschiedene Datenschutzbestim
 
 ## Recht auf Zugang und Recht auf Vergessenwerden {#right-to-access-and-right-to-be-forgotten}
 
-Um Sie bei der Einhaltung der Datenschutzverordnungen zu unterstützen, ermöglicht Ihnen Marketo Engage die Verarbeitung von **Zugriffs** und **Löschanfragen**.
+Um Sie bei der Einhaltung der Datenschutzbestimmungen zu unterstützen, ermöglicht Ihnen Marketo Engage die Verarbeitung von **Zugriffs-** und **Löschanfragen**.
 
 * Das **Auskunftsrecht** ist das Recht der betroffenen Person, vom Datenverantwortlichen eine Bestätigung darüber zu erhalten, ob sie betreffende personenbezogene Daten wo und zu welchem Zweck verarbeitet werden. Der für die Verarbeitung Verantwortliche stellt eine Kopie der personenbezogenen Daten kostenlos in elektronischer Form zur Verfügung.
 * Das **Recht auf Vergessenwerden** (Löschungsanfrage), auch Datenlöschung genannt, bedeutet, dass die betroffene Person vom Datenverantwortlichen verlangen kann, ihre personenbezogenen Daten zu löschen, ihre Daten nicht weiter zu verbreiten und mögliche Dritte anzuhalten, die Datenverarbeitung einzustellen.
