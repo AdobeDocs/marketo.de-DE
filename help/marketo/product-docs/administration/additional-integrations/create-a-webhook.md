@@ -62,4 +62,4 @@ Verwenden Sie [!DNL Webhooks], um die Web-Services von Drittanbietern zum Senden
 
 >[!NOTE]
 >
->Weitere Informationen finden Sie in den [[!DNL Webhooks]](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/webhooks/webhooks){target="_blank"}-Vertiefungen.
+>Weitere Informationen finden Sie in den [[!DNL Webhooks]](https://experienceleague.adobe.com/de/docs/marketo-developer/marketo/webhooks/webhooks){target="_blank"}-Vertiefungen.
