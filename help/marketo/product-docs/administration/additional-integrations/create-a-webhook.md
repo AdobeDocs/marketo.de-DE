@@ -1,7 +1,7 @@
 ---
 unique-page-id: 2360360
 description: Erstellen Sie einen Webhook in Admin, um Webservices von Drittanbietern für SMS, Personendaten und mehr aufzurufen.
-title: Erstellen eines [!DNL Webhook]
+title: '[!DNL Webhook] erstellen'
 exl-id: 3e753d2d-6f33-4987-884e-8e13167cf3df
 feature: Administration, Webhooks
 TQID: https://experienceleague.adobe.com/O4xw1wSvFeTJ2xqZn4Eo7JbrUBQQmKcl7mvLkduFXGc
@@ -21,49 +21,45 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: ad29d8756575ff30997e6bfcf65409e60058e8a6
 workflow-type: tm+mt
-source-wordcount: '221'
+source-wordcount: '226'
 ht-degree: 0%
 ---
-# Erstellen eines [!DNL Webhook] {#create-a-webhook}
+# [!DNL Webhook] erstellen {#create-a-webhook}
 
-Verwenden Sie [!DNL Webhooks], um Web-Services von Drittanbietern zu nutzen, um Textnachrichten zu senden, Personendaten zu erweitern und vieles mehr.
+Verwenden Sie [!DNL Webhooks], um die Web-Services von Drittanbietern zum Senden von Textnachrichten, Erweitern von Personendaten und mehr zu nutzen.
 
-1. Klicken Sie in „Mein Marketo&quot; auf **[!UICONTROL Admin]**.
+1. Klicken Sie in „Meine Marketo&quot; auf **[!UICONTROL Admin]**.
+
+1. Klicken Sie auf **[!UICONTROL Webhooks]**.
 
    ![](assets/create-a-webhook-1.png)
 
-1. Klicken Sie **[!UICONTROL Webhooks]**.
+1. Klicken Sie auf **[!UICONTROL Neuer Webhook]**.
 
    ![](assets/create-a-webhook-2.png)
 
-1. Klicken Sie auf **[!UICONTROL Neuer Webhook]**.
-
-   ![](assets/create-a-webhook-3.png)
-
-1. Benennen und konfigurieren Sie Ihre [!DNL Webhook].
-
-   ![](assets/create-a-webhook-4.png)
+1. Benennen und konfigurieren Sie [!DNL Webhook].
 
    >[!NOTE]
    >
    >Dazu gehört häufig die Eingabe Ihrer Service-Anmeldeinformationen von Drittanbietern als URL-Parameter oder in der POST-Vorlage.
 
-   * **[!UICONTROL URL]**: Geben Sie die URL ein, die Sie in Ihrer Anfrage an den Webservice verwenden. Um ein Token, z. B. die E-Mail-Adresse der Person (**`{{lead.Email Address}}`**), in Ihre Anfrage einzufügen, klicken Sie auf **[!UICONTROL Token einfügen]**.
+   * **[!UICONTROL URL]**: Geben Sie die URL ein, die Sie in Ihrer Anfrage an den Webservice verwenden. Um in Ihre Anfrage ein Token einzufügen, z. B. die E-Mail-Adresse der Person (**`{{lead.Email Address}}`**), klicken Sie auf **[!UICONTROL Token einfügen]**.
 
    * **[!UICONTROL Vorlage]**: Wenn Sie Informationen im Textkörper der Anfrage übertragen möchten, geben Sie dies über die Payload-Vorlage ein. Vorlagen zulässig für die folgenden Anfragetypen: POST, DELETE, PATCH oder PUT. Sie können Datenformate wie JSON oder XML verwenden. Um ein Token in Ihre Vorlage einzufügen, klicken Sie auf **[!UICONTROL Token einfügen]**.
 
-   * **[!UICONTROL Kodierung von Anfrage]**: Wenn die Token-Werte Sonderzeichen enthalten (z. B. ein kaufmännisches Und-Zeichen, &quot;&amp;„), geben Sie das Format Ihrer Anfrage an (**JSON** oder **Form/Url**).
+   * **[!UICONTROL Kodierung von Anfrage-Tokens]**: Wenn die Token-Werte Sonderzeichen enthalten (z. B. ein kaufmännisches Und-Zeichen, &quot;&amp;„), geben Sie das Format Ihrer Anfrage an (**JSON** oder **Formular/URL**).
 
-   * **[!UICONTROL Antworttyp]**: Wählen Sie das Format der Antwort aus, die Sie vom Dienst erhalten (**JSON** oder **XML**).
+   * **[!UICONTROL Antworttyp]**: Select gibt das Format der Antwort an, die Sie vom Dienst erhalten (**JSON** oder **XML**).
 
-   * **[!UICONTROL Anfragetyp]**: Wählen Sie die zu verwendende HTTP-Methode aus (DELETE, GET, PATCH, POST, PUT).
+   * **[!UICONTROL Anfragetyp]**: Select verwendet die HTTP-Methode (DELETE, GET, PATCH, POST, PUT).
 
-1. Klicken Sie auf **[!UICONTROL Erstellen]**.
+1. Wenn Ihr Webhook konfiguriert ist, klicken Sie auf **[!UICONTROL Erstellen]**.
 
-   ![](assets/create-a-webhook-5.png)
+   ![](assets/create-a-webhook-3.png)
 
 >[!NOTE]
 >
->Weitere Informationen finden Sie in den [[!DNL Webhooks]](https://experienceleague.adobe.com/de/docs/marketo-developer/marketo/webhooks/webhooks){target="_blank"}.
+>Weitere Informationen finden Sie in den [[!DNL Webhooks]](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/webhooks/webhooks){target="_blank"}-Vertiefungen.
