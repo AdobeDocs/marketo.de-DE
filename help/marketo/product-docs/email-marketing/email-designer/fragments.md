@@ -268,7 +268,7 @@ Eine Vorschau des visuellen Inhalts für die Entwurfsversion wird mit den Fragme
 
 So aktualisieren Sie den Inhalt:
 
-1. Klicken Sie oben rechts auf Fragment bearbeiten ]**.**[!UICONTROL  Klicken Sie auf **Speichern**, wenn Sie fertig sind.
+1. Klicken Sie oben rechts auf Fragment bearbeiten **.** Klicken Sie auf **Speichern**, wenn Sie fertig sind.
 
 1. Klicken Sie auf **[!UICONTROL Speichern]** oder **[!UICONTROL Speichern und schließen]**, um zu den Fragmentdetails zurückzukehren.
 
