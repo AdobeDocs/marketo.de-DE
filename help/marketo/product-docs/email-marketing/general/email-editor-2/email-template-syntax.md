@@ -116,7 +116,7 @@ Standardwert (optional)
 
 Beispiel:
 
-`<div class="mktoImg" id="exampleImg" mktoName="Example Image" mktoImgLink="https://www.adobe.com/de"> <a><img style="border:10px solid red;"></a> </div>`
+`<div class="mktoImg" id="exampleImg" mktoName="Example Image" mktoImgLink="https://www.adobe.com"> <a><img style="border:10px solid red;"></a> </div>`
 
 ### Option 2: Verwenden von \&lt;img\> {#option-use-an-img}
 
@@ -209,7 +209,7 @@ Erforderliche Attribute
 
 Optionale Attribute
 
-* **default:** Standardwert der Auswahl-Dropdown-Liste. Wenn weggelassen, wird der erste Wert aus dem Attribut „values“ verwendet.
+* **Standardwert:** Standardwert der Auswahl-Dropdown-Liste. Wenn weggelassen, wird der erste Wert aus dem Attribut „values“ verwendet.
 * **mktoModuleScope:** Boolescher Wert. Steuert, ob die Variable lokal (wahr) oder global (falsch) ist, wenn sie in einem Modul verwendet wird. Ist standardmäßig „falsch“, wenn weggelassen.
 
 Beispieldeklaration:
@@ -234,7 +234,7 @@ Optionale Attribute
 
 * **min:** Minimaler akzeptierter Wert.
 * **max:** Maximaler akzeptierter Wert.
-* **units:** Einheiten, die an den Zahlenwert angehängt werden (z. B.: px, pt, em usw.) , wenn sie im E-Mail-Editor sowie im resultierenden Code angezeigt wird.
+* **Einheiten:** Einheiten, die an den Zahlenwert angehängt werden sollen (z. B.: px, pt, em usw.) , wenn sie im E-Mail-Editor sowie im resultierenden Code angezeigt wird.
 * **step:** Um wie viele Einheiten die Zahlenvariable erhöht/verringert werden soll („0,1“, „1“, „10“ usw.). Wenn weggelassen, wird standardmäßig „1“ verwendet.
 * **mktoModuleScope:** Boolescher Wert. Steuert, ob die Variable lokal (wahr) oder global (falsch) ist, wenn sie in einem Modul verwendet wird. Ist standardmäßig „falsch“, wenn weggelassen.
 

@@ -132,13 +132,13 @@ In diesem Tutorial erfahren Sie, wie Sie Personen aus einer Tabellenkalkulations
 
    >[!TIP]
    >
-   >Spaltenüberschriften sollten immer genau mit dem Feld übereinstimmen (Groß- und Kleinschreibung berücksichtigen), damit bei der automatischen Zuordnung optimale Ergebnisse erzielt werden. Wenn Sie benutzerdefinierte Felder verwenden, die in der Dropdown-Liste nicht angezeigt werden, gehen Sie zurück und [erstellen](/help/marketo/product-docs/administration/field-management/create-a-custom-field-in-marketo.md){target="_blank"} damit sie zu Optionen werden.
+   >Spaltenüberschriften sollten immer genau mit dem Feld übereinstimmen (Groß- und Kleinschreibung berücksichtigen), damit bei der automatischen Zuordnung optimale Ergebnisse erzielt werden. Wenn Sie benutzerdefinierte Felder verwenden, die in der Dropdown-Liste nicht angezeigt werden, gehen Sie zurück und [erstellen Sie sie](/help/marketo/product-docs/administration/field-management/create-a-custom-field-in-marketo.md){target="_blank"}, damit sie zu Optionen werden können.
 
    >[!NOTE]
    >
    >Wenn Sie bestimmte Felder nicht importieren möchten, wählen Sie im Dropdown-Menü „Marketo-Feld“ die Option **Ignorieren** aus.
 
-1. Wenn Sie [Personenpartitionen](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/administration/workspaces-and-person-partitions/understanding-workspaces-and-person-partitions#person-partitions){target="_blank"} eingerichtet haben, wählen Sie hier die gewünschte aus. Wählen Sie **Mein Messeprogramm** als **[!UICONTROL Akquiseprogramm]** und klicken Sie dann auf **[!UICONTROL Importieren]**.
+1. Wenn Sie [Personenpartitionen](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/administration/workspaces-and-person-partitions/understanding-workspaces-and-person-partitions#person-partitions){target="_blank"} eingerichtet haben, wählen Sie hier die gewünschte aus. Wählen Sie **Mein Messeprogramm** als **[!UICONTROL Akquiseprogramm]** und klicken Sie dann auf **[!UICONTROL Importieren]**.
 
    ![](assets/import-a-list-of-people-13-new.png)
 
