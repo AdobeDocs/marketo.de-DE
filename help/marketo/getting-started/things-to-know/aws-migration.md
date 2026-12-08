@@ -47,7 +47,7 @@ Die folgenden Auswirkungen erfordern keine Maßnahmen Ihrerseits.
 
 >[!IMPORTANT]
 >
->Wenn Sie [externe Formulare](/help/marketo/product-docs/demand-generation/forms/form-actions/embed-a-form-on-your-website.md){target="_blank"} verwenden und vermeiden möchten, dass gesammelte Formularübermittlungsdaten verloren gehen, während Marketo Engage während Ihres Migrationsfensters nicht verfügbar ist, wenden Sie sich [an den Adobe-Support](https://experienceleague.adobe.com/en/support){target="_blank"} **mindestens zwei Werktage** im Voraus und geben Sie die Formular-ID und die Munchkin-ID Ihres Abonnements an.
+>Wenn Sie [externe Formulare](/help/marketo/product-docs/demand-generation/forms/form-actions/embed-a-form-on-your-website.md){target="_blank"} verwenden und vermeiden möchten, dass gesammelte Formularübermittlungsdaten verloren gehen, während Marketo Engage während Ihres Migrationsfensters nicht verfügbar ist, wenden Sie sich [an den Adobe-Support](https://experienceleague.adobe.com/de/support){target="_blank"} **mindestens zwei Werktage** im Voraus und geben Sie die Formular-ID und die Munchkin-ID Ihres Abonnements an.
 
 ## Identifizieren des Rechenzentrums/Pods {#identify}
 
@@ -435,9 +435,9 @@ Wenn Ihr Unternehmen eine IP-Zulassungsliste, eine Firewall, eine Zugriffssteuer
 
 Die neuesten Informationen finden Sie auf dieser Seite als Lesezeichen.
 
-Für Statusaktualisierungen können Sie [abonnieren, um sie zu erhalten](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/things-to-know/system-status-notifications){target="_blank"} zu Beginn und nach Abschluss der Migration. Während des Migrationsfensters können Sie auch [status.adobe.com](https://status.adobe.com/de){target="_blank"} aufrufen.
+Für Statusaktualisierungen können Sie [abonnieren, um sie zu erhalten](https://experienceleague.adobe.com/de/docs/marketo/using/getting-started/things-to-know/system-status-notifications){target="_blank"} zu Beginn und nach Abschluss der Migration. Während des Migrationsfensters können Sie auch [status.adobe.com](https://status.adobe.com/de){target="_blank"} aufrufen.
 
-Bei Fragen wenden Sie sich über das Support-Portal in der Admin Console oder [Experience League](https://experienceleague.adobe.com/en/support){target="_blank"} an den Adobe-Support.
+Bei Fragen wenden Sie sich über das Support-Portal in der Admin Console oder [Experience League](https://experienceleague.adobe.com/de/support){target="_blank"} an den Adobe-Support.
 
 ## Häufig gestellte Fragen {#faq}
 
@@ -469,6 +469,6 @@ Standard- und Listen-Abmeldungen (von E-Mail-Clients) werden weiterhin empfangen
 
 Ja. Wenn Sie verhindern möchten, dass Personen voranschreiten, aber eingehende Daten nicht verlieren möchten, sollten Sie die folgenden Optionen in Betracht ziehen:
 
-* Auswahl-Schritt hinzufügen: Anstatt die Kampagne zu deaktivieren, lassen Sie sie aktiv, fügen Sie jedoch einen [Fluss-Schritt warten](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/wait/wait-overview){target="_blank"} oder einen sofortigen „Nichts tun“-Schritt ganz oben im Fluss hinzu. Legen Sie eine [Auswahlregel](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/use-add-choice-in-a-flow-step){target="_blank"} fest, die Ihre Benutzer in diesen angehaltenen Zustand versetzt, und aktualisieren Sie dann die Auswahlregeln, wenn Sie bereit sind.
-* Aus Fluss entfernen: Wenn Personen bereits in die Kampagne eingetreten sind, ihr Fortschritt jedoch angehalten werden muss, verwenden Sie die Aktion [Aus Fluss entfernen](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/remove-from-flow){target="_blank"}, um sie abzurufen, ohne den Trigger der Kampagne dauerhaft zu deaktivieren.
+* Auswahl-Schritt hinzufügen: Anstatt die Kampagne zu deaktivieren, lassen Sie sie aktiv, fügen Sie jedoch einen [Fluss-Schritt warten](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/wait/wait-overview){target="_blank"} oder einen sofortigen „Nichts tun“-Schritt ganz oben im Fluss hinzu. Legen Sie eine [Auswahlregel](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/use-add-choice-in-a-flow-step){target="_blank"} fest, die Ihre Benutzer in diesen angehaltenen Zustand versetzt, und aktualisieren Sie dann die Auswahlregeln, wenn Sie bereit sind.
+* Aus Fluss entfernen: Wenn Personen bereits in die Kampagne eingetreten sind, ihr Fortschritt jedoch angehalten werden muss, verwenden Sie die Aktion [Aus Fluss entfernen](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/remove-from-flow){target="_blank"}, um sie abzurufen, ohne den Trigger der Kampagne dauerhaft zu deaktivieren.
 * Batch-Alternative: Erwägen Sie, Trigger-Kampagnen in Batch-Kampagnen zu konvertieren, wenn Sie kein sofortiges Routing oder Antworten benötigen und die Personen nur über Nacht oder in terminierten Intervallen verarbeiten möchten.
