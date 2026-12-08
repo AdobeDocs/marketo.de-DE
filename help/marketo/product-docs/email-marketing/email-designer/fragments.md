@@ -45,11 +45,11 @@ Ein Fragment ist eine wiederverwendbare Komponente, die in einer oder mehreren E
 
 >[!NOTE]
 >
->Fragmente entsprechen den [Snippets](/help/marketo/product-docs/personalization/segmentation-and-snippets/snippets/create-a-snippet.md){target="_blank"} im alten E-Mail-Editor.
+>Fragmente entsprechen [Snippets](/help/marketo/product-docs/personalization/segmentation-and-snippets/snippets/create-a-snippet.md){target="_blank"} im alten E-Mail-Editor.
 
 So verwenden Sie Fragmente in Ihren Workflows optimal:
 
-* _Erstellen von Fragmenten_ - Erstellen Sie visuelle Fragmente, entweder von Grund auf neu oder indem Sie Inhalte als Fragment aus dem Visual Content Editor speichern.
+* _Fragmente erstellen_ - Erstellen Sie visuelle Fragmente, entweder von Grund auf neu oder indem Sie Inhalte als Fragment aus dem visuellen Inhaltseditor speichern.
 * _Fragmente wiederverwenden_ - Verwenden Sie sie so oft wie nötig in Ihren Inhalten.
 
 ## Visuelle Fragmente {#visual-fragments}
@@ -66,17 +66,17 @@ Standardmäßig wird die Tabelle nach der Spalte _[!UICONTROL Geändert]_ sortie
 
 ### Suchen und Filtern
 
-Verwenden Sie die Suchleiste, um ein Fragment anhand des Namens zu finden. Klicken Sie auf _Filter_-Symbol ( ![Filtersymbol](assets/icon-filter.svg) ), um die verfügbaren Filteroptionen anzuzeigen und die gewünschten Einstellungen auszuwählen.
+Verwenden Sie die Suchleiste, um ein Fragment anhand des Namens zu finden. Klicken Sie auf das Symbol _Filter_ ( ![Filtersymbol](assets/icon-filter.svg) ), um die verfügbaren Filteroptionen anzuzeigen und die gewünschten Einstellungen auszuwählen.
 
-![Filtern Sie die angezeigten Fragmente](assets/access-and-manage-fragments-2.png){width="700" zoomable="yes"}
+![Filtern der angezeigten Fragmente](assets/access-and-manage-fragments-2.png){width="700" zoomable="yes"}
 
 ### Anpassen der Spalten {#customize-the-column-display}
 
-Passen Sie die Spalten an, die Sie in der Tabelle anzeigen möchten, indem Sie auf das Symbol _Tabelle anpassen_ ( ![Symbol Tabelle anpassen](assets/icon-column-settings.svg) ) oben rechts klicken.
+Passen Sie die Spalten an, die Sie in der Tabelle anzeigen möchten, indem Sie oben rechts auf das Symbol _Tabelle anpassen_ (![Symbol „Tabelle anpassen“](assets/icon-column-settings.svg) ) klicken.
 
 Wählen Sie die gewünschten Spalten aus und klicken Sie auf **[!UICONTROL Anwenden]**.
 
-![Modal „Tabelle anpassen](assets/access-and-manage-fragments-3.png){width="400" zoomable="yes"}
+![Anpassen der modalen Tabelle](assets/access-and-manage-fragments-3.png){width="400" zoomable="yes"}
 
 ### Fragmentstatus {#fragment-status}
 
@@ -107,7 +107,7 @@ Der Fragmentstatus bestimmt seine Verfügbarkeit zur Verwendung in einer E-Mail 
   </tr>
   <tr>
     <td style="width:25%"><b>Mit Entwurf veröffentlicht</b></td>
-    <td style="width:75%">Wenn Sie einen Entwurf aus einem veröffentlichten Fragment erstellen, bleibt die veröffentlichte Version zur Verwendung in einer E-Mail- oder E-Mail-Vorlage verfügbar und der Entwurfsinhalt kann im visuellen Designer geändert werden. Wenn Sie die Entwurfsversion veröffentlichen, ersetzt sie die aktuelle veröffentlichte Version, und der Inhalt wird in <i>allen) E</i>Mails und E-Mail-Vorlagen, in denen sie verwendet wird, aktualisiert.
+    <td style="width:75%">Wenn Sie einen Entwurf aus einem veröffentlichten Fragment erstellen, bleibt die veröffentlichte Version zur Verwendung in einer E-Mail- oder E-Mail-Vorlage verfügbar und der Entwurfsinhalt kann im visuellen Designer geändert werden. Wenn Sie die Entwurfsversion veröffentlichen, ersetzt sie die aktuelle veröffentlichte Version, und der Inhalt wird in <i>allen</i> E-Mails und E-Mail-Vorlagen, in denen sie verwendet wird, aktualisiert.
     <p>Verfügbare Aktionen:
     <li>Beschreibung bearbeiten.</li>
     <li>Hinzufügen zu einer E-Mail oder Vorlage</li>
@@ -122,11 +122,11 @@ Der Fragmentstatus bestimmt seine Verfügbarkeit zur Verwendung in einer E-Mail 
 
 ## Erstellen eines Fragments {#create-a-fragment}
 
-1. Um ein neues visuelles Fragment zu erstellen, klicken **[!UICONTROL oben rechts]** der Seite mit der Fragmentliste auf „Fragment erstellen“.
+1. Um ein neues visuelles Fragment zu erstellen, klicken Sie oben rechts auf der Fragmentlistenseite auf **[!UICONTROL Fragment erstellen]**.
 
    ![Schaltfläche „Fragment erstellen“](assets/create-fragments-1.png){width="700" zoomable="yes"}
 
-1. Geben Sie Ihrem Fragment **[!UICONTROL Name]** und eine optionale **[!UICONTROL Beschreibung]**.
+1. Geben Sie Ihrem Fragment einen **[!UICONTROL Namen]** und eine optionale **[!UICONTROL Beschreibung]**.
 
    _Fragmentanforderungen_
 
@@ -143,9 +143,9 @@ Der Fragmentstatus bestimmt seine Verfügbarkeit zur Verwendung in einer E-Mail 
 
    >[!NOTE]
    >
-   >Der &quot;**&quot; eines Fragments** derzeit nicht geändert werden.
+   >Der **Typ** eines Fragments kann derzeit nicht geändert werden.
 
-1. Ein _E-Mail erstellen_-Modal wird angezeigt. Wählen Sie _Verwenden von Designs_ oder _Manuelles Styling_. In dieser Option wählen wir &quot;**verwenden**. Klicken Sie **Bestätigen** wenn Sie fertig sind.
+1. Ein Modal _E-Mail erstellen_ wird angezeigt. Wählen Sie _Designs verwenden_ oder _Manuelles Styling_. In dieser Option wählen wir **Designs verwenden**. Klicken Sie abschließend auf **Bestätigen**.
 
    ![](assets/create-fragments-4.png)
 
@@ -153,7 +153,7 @@ Der Fragmentstatus bestimmt seine Verfügbarkeit zur Verwendung in einer E-Mail 
    >
    >Wenn Sie manuelle Formatierung wählen, verwenden Sie die [Inhaltserstellungs-Tools](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md#add-structure-and-content){target="_blank"}, um den Inhalt des visuellen Fragments zu erstellen.
 
-1. Klicken Sie auf _Symbol_ Designs“.
+1. Klicken Sie auf das Symbol _Designs_.
 
    ![](assets/create-fragments-5.png)
 
@@ -161,7 +161,7 @@ Der Fragmentstatus bestimmt seine Verfügbarkeit zur Verwendung in einer E-Mail 
    >
    >Weitere Informationen zu [Design-Einstellungen](/help/marketo/product-docs/email-marketing/email-designer/brands/brand-themes.md#settings){target="_blank"}.
 
-1. Klicken Sie **[!UICONTROL auf &quot;]**&quot;, um das Entwurfsfragment zu speichern.
+1. Klicken Sie jederzeit auf **[!UICONTROL Speichern]**, um das Entwurfsfragment zu speichern.
 
 1. Wenn Sie bereit sind, das Fragment für die Verwendung in einer E-Mail- oder E-Mail-Vorlage verfügbar zu machen, klicken Sie auf **[!UICONTROL Veröffentlichen]**.
 
@@ -175,32 +175,32 @@ Klicken Sie auf den Namen eines beliebigen Fragments auf der Listenseite, um die
 
 ![Details für ein veröffentlichtes Fragment anzeigen](assets/view-fragment-details-1.png){width="600" zoomable="yes"}
 
-Klicken Sie **[!UICONTROL Fragment bearbeiten]**, um das Fragment im visuellen Inhaltseditor zu öffnen.
+Klicken Sie auf **[!UICONTROL Fragment bearbeiten]**, um das Fragment im visuellen Inhaltseditor zu öffnen.
 
-Sie können die Ansicht jederzeit verlassen, indem Sie oben links auf _Zurück_-Pfeil klicken, der Sie zur Listenseite _Fragmente_ zurückbringt.
+Sie können die Ansicht jederzeit verlassen, indem Sie oben links auf den Pfeil _Zurück_ klicken, um zur Listenseite _Fragmente_ zurückzukehren.
 
 ## Anzeigen von durch Verweise verwendeten Fragmenten {#view-fragment-used-by-references}
 
-Klicken Sie auf der Seite mit den Fragmentdetails auf **[!UICONTROL Registerkarte]** Verwendet von“, um Details zum Verwendungsort des Fragments in Marketo Engage anzuzeigen.
+Klicken Sie auf der Seite mit den Fragmentdetails auf die Registerkarte **[!UICONTROL Verwendet von]**, um Details dazu anzuzeigen, wo das Fragment in Marketo Engage verwendet wird.
 
 >[!IMPORTANT]
 >
 >Ein Fragment, das derzeit von einer E-Mail oder E-Mail-Vorlage verwendet wird, kann nicht gelöscht werden.
 
-![Wird von Verweisen für das Fragment verwendet](assets/view-fragment-used-by-1.png){width="600" zoomable="yes"}
+![Von Verweisen für das Fragment verwendet](assets/view-fragment-used-by-1.png){width="600" zoomable="yes"}
 
 Klicken Sie auf den Link, um die entsprechende E-Mail oder E-Mail-Vorlage zu öffnen, in der das Fragment verwendet wird.
 
 ## Löschen von Fragmenten {#delete-fragments}
 
-Da ein Fragment, das derzeit von einer E-Mail- oder E-Mail-Vorlage verwendet wird, nicht gelöscht werden kann, sollten Sie die Verweise _Verwendet von_ überprüfen, bevor Sie mit dem Entfernen eines Fragments beginnen. Außerdem kann eine Entfernung nicht rückgängig gemacht werden. Überprüfen Sie dies, bevor Sie eine Löschaktion starten.
+Da ein Fragment, das derzeit von einer E-Mail- oder E-Mail-Vorlage verwendet wird, nicht gelöscht werden kann, sollten Sie die _Verweise verwendet von_ überprüfen, bevor Sie mit dem Entfernen eines Fragments beginnen. Außerdem kann eine Entfernung nicht rückgängig gemacht werden. Überprüfen Sie dies, bevor Sie eine Löschaktion starten.
 
 Sie können ein Fragment mit einer der folgenden Methoden löschen:
 
-* Klicken Sie in den Fragmentdetails auf der rechten Seite auf **[!UICONTROL Löschen]**.
-* Klicken Sie auf _[!UICONTROL Listenseite]_ Fragmente“ auf das Auslassungszeichen neben dem Fragment und wählen Sie **[!UICONTROL Löschen]**.
+* Klicken Sie in den Fragmentdetails rechts auf **[!UICONTROL Löschen]**.
+* Klicken Sie auf der Seite _[!UICONTROL Fragmente]_-Auflistung auf die Auslassungspunkte neben dem Fragment und wählen Sie **[!UICONTROL Löschen]**.
 
-Diese Aktion öffnet ein Bestätigungsdialogfeld. Sie können den Vorgang abbrechen, indem Sie auf **[!UICONTROL Abbrechen]** klicken oder auf **[!UICONTROL Löschen]** klicken, um den Löschvorgang zu bestätigen.
+Diese Aktion öffnet ein Bestätigungsdialogfeld. Sie können den Vorgang abbrechen, indem Sie auf **[!UICONTROL Abbrechen]** klicken, oder auf **[!UICONTROL Löschen]**, um den Löschvorgang zu bestätigen.
 
 ![Dialogfeld „Fragment löschen“](assets/fragment-delete-dialog.png){width="400"}
 
@@ -208,15 +208,15 @@ Diese Aktion öffnet ein Bestätigungsdialogfeld. Sie können den Vorgang abbrec
 
 Änderungen an einem Fragment hängen vom aktuellen Status ab:
 
-* Wenn sich ein Fragment im _Entwurf_-Status befindet, können Sie alle zugehörigen Details und den visuellen Inhalt bearbeiten.
-* Wenn sich ein Fragment im Status _Veröffentlicht_ befindet, können Sie die Fragmentbeschreibung bearbeiten, jedoch nicht den Namen. Visuelle Inhalte können nicht bearbeitet werden.
+* Wenn sich ein Fragment im Status _Entwurf_ befindet, können Sie alle zugehörigen Details und den visuellen Inhalt bearbeiten.
+* Wenn sich ein Fragment im Status _Veröffentlicht_ befindet, können Sie die Fragmentbeschreibung bearbeiten, nicht jedoch den Namen. Visuelle Inhalte können nicht bearbeitet werden.
 * Wenn sich ein Fragment im Status _Veröffentlicht mit Entwurf_ befindet, ist die Bearbeitung der Details auf die Beschreibung beschränkt. Sie können auch den visuellen Inhalt für die Entwurfsversion bearbeiten.
 
 >[!BEGINTABS]
 
 >[!TAB Entwurf]
 
-1. Klicken Sie auf _[!UICONTROL Listenseite]_ Fragmente“ auf den Fragmentnamen, um das Fragment zu öffnen.
+1. Klicken Sie auf der Seite _[!UICONTROL Fragmente]_-Auflistung auf den Fragmentnamen, um das Fragment zu öffnen.
 
    Eine Vorschau des visuellen Inhalts wird mit den Fragmentdetails auf der rechten Seite angezeigt.
 
@@ -226,13 +226,13 @@ Diese Aktion öffnet ein Bestätigungsdialogfeld. Sie können den Vorgang abbrec
 
 1. Um Änderungen am Inhalt im visuellen Designer vorzunehmen, klicken Sie auf **[!UICONTROL Fragment bearbeiten]**. Klicken Sie auf **Speichern**, wenn Sie fertig sind.
 
-1. Klicken Sie **[!UICONTROL Speichern]** oder **[!UICONTROL Speichern und schließen]** um zu den Fragmentdetails zurückzukehren.
+1. Klicken Sie auf **[!UICONTROL Speichern]** oder **[!UICONTROL Speichern und schließen]**, um zu den Fragmentdetails zurückzukehren.
 
 1. Wenn Sie das Fragment für die Verwendung in einer E-Mail oder E-Mail-Vorlage verfügbar machen möchten, klicken Sie auf **[!UICONTROL Veröffentlichen]**.
 
 >[!TAB Veröffentlicht]
 
-1. Klicken Sie auf _[!UICONTROL Listenseite]_ Fragmente“ auf den Fragmentnamen, um das Fragment zu öffnen.
+1. Klicken Sie auf der Seite _[!UICONTROL Fragmente]_-Auflistung auf den Fragmentnamen, um das Fragment zu öffnen.
 
    Eine Vorschau des visuellen Inhalts wird mit den Fragmentdetails auf der rechten Seite angezeigt.
 
@@ -240,13 +240,13 @@ Diese Aktion öffnet ein Bestätigungsdialogfeld. Sie können den Vorgang abbrec
 
    Für ein veröffentlichtes Fragment können alle anderen Details nicht geändert werden.
 
-1. Wenn Sie den Inhalt aktualisieren möchten, klicken Sie oben **[!UICONTROL auf „Entwurfsversion]**&quot;.
+1. Wenn Sie den Inhalt aktualisieren möchten, klicken Sie oben rechts auf **[!UICONTROL Entwurfsversion erstellen]**.
 
-   Klicken Sie **[!UICONTROL Dialogfeld]** OK“, um die Entwurfsversion im visuellen Designer zu öffnen. Sie können die `image source` ändern.
+   Klicken Sie im Dialogfeld auf **[!UICONTROL OK]**, um die Entwurfsversion im visuellen Designer zu öffnen. Sie können `image source` ändern.
 
    ![Dialogfeld „Entwurfsversion erstellen“](assets/fragments-create-draft-version.png){width="300"}
 
-1. Klicken Sie **[!UICONTROL Speichern]** oder **[!UICONTROL Speichern und schließen]** um zu den Fragmentdetails zurückzukehren.
+1. Klicken Sie auf **[!UICONTROL Speichern]** oder **[!UICONTROL Speichern und schließen]**, um zu den Fragmentdetails zurückzukehren.
 
 1. Wenn Sie das Fragment für die Verwendung in einer E-Mail oder E-Mail-Vorlage verfügbar machen möchten, klicken Sie auf **[!UICONTROL Veröffentlichen]**.
 
@@ -256,21 +256,21 @@ Diese Aktion öffnet ein Bestätigungsdialogfeld. Sie können den Vorgang abbrec
 
 >[!TAB Veröffentlicht mit Entwurf]
 
-Es gibt zwei Möglichkeiten, die Entwurfsversion zur Bearbeitung über die Listenseite _[!UICONTROL Fragmente]_ zu öffnen:
+Es gibt zwei Möglichkeiten, die Entwurfsversion zur Bearbeitung über die Seite mit den _[!UICONTROL Fragmenten]_ zu öffnen:
 
-* Klicken Sie auf das _Mehr_-Symbol (**…**) neben dem Fragmentnamen und wählen Sie **[!UICONTROL Entwurfsversion öffnen]**.
+* Klicken Sie auf das Symbol _Mehr_ (**…**) neben dem Fragmentnamen und wählen Sie **[!UICONTROL Entwurfsversion öffnen]**.
 
   ![Entwurfsversion öffnen](assets/fragments-create-draft-version.png){width="300"}
 
-* Klicken Sie auf den Fragmentnamen, um das Fragment zu öffnen. Klicken Sie dann oben **[!UICONTROL auf]** Entwurfsversion öffnen“.
+* Klicken Sie auf den Fragmentnamen, um das Fragment zu öffnen. Klicken Sie dann oben rechts auf **[!UICONTROL Entwurfsversion]** öffnen.
 
 Eine Vorschau des visuellen Inhalts für die Entwurfsversion wird mit den Fragmentdetails auf der rechten Seite angezeigt.
 
 So aktualisieren Sie den Inhalt:
 
-1. Klicken **[!UICONTROL oben]** auf „Fragment bearbeiten“. Klicken Sie auf **Speichern**, wenn Sie fertig sind.
+1. Klicken Sie oben rechts auf Fragment bearbeiten **.** Klicken Sie auf **Speichern**, wenn Sie fertig sind.
 
-1. Klicken Sie **[!UICONTROL Speichern]** oder **[!UICONTROL Speichern und schließen]** um zu den Fragmentdetails zurückzukehren.
+1. Klicken Sie auf **[!UICONTROL Speichern]** oder **[!UICONTROL Speichern und schließen]**, um zu den Fragmentdetails zurückzukehren.
 
 1. Wenn Sie das Fragment für die Verwendung in einer E-Mail oder E-Mail-Vorlage verfügbar machen möchten, klicken Sie auf **[!UICONTROL Veröffentlichen]**.
 
@@ -284,14 +284,14 @@ So aktualisieren Sie den Inhalt:
 
 Sie können ein Fragment mit einer der folgenden Methoden duplizieren:
 
-* Klicken Sie auf _[!UICONTROL Listenseite]_ Fragmente“ auf das Symbol _Mehr_ (**…**) neben dem Fragmentnamen und wählen Sie **[!UICONTROL Duplizieren]**.
-* Klicken Sie oben rechts auf der Seite mit den Fragmentdetails auf **[!UICONTROL … Mehr]** und wählen Sie **[!UICONTROL Duplizieren]**.
+* Klicken Sie auf der Seite _[!UICONTROL Fragmente]_-Auflistung auf das Symbol _Mehr_ (**…**) neben dem Fragmentnamen und wählen Sie **[!UICONTROL Duplizieren]**.
+* Klicken Sie oben rechts auf der Seite mit den Fragmentdetails auf **[!UICONTROL . Mehr]** und **[!UICONTROL Duplizieren]** auswählen.
 
-![Duplizieren Sie das Fragment](assets/fragment-details-duplicate.png){width="600" zoomable="yes"}
+![Fragment duplizieren](assets/fragment-details-duplicate.png){width="600" zoomable="yes"}
 
 Geben Sie im Dialogfeld einen eindeutigen Namen und optional eine Beschreibung ein. Klicken Sie auf **[!UICONTROL Duplizieren]**.
 
-![Geben Sie einen Namen und eine Beschreibung für das duplizierte Fragment ein](assets/fragment-duplicate-dialog.png){width="400"}
+![Namen und Beschreibung für das duplizierte Fragment eingeben](assets/fragment-duplicate-dialog.png){width="400"}
 
 Das duplizierte Fragment wird dann in der Liste _Fragmente_ angezeigt.
 
@@ -299,15 +299,15 @@ Das duplizierte Fragment wird dann in der Liste _Fragmente_ angezeigt.
 
 Wenn Sie eine E-Mail- oder E-Mail-Vorlage im visuellen Inhaltseditor erstellen/bearbeiten, können Sie den gesamten Inhalt oder einen Teil davon zur Wiederverwendung als Fragment speichern.
 
-1. Um Inhalte als Fragment zu speichern, klicken Sie auf **[!UICONTROL Mehr]** und wählen Sie **[!UICONTROL Als Fragment speichern]**.
+1. Um Inhalt als Fragment zu speichern, klicken Sie auf **[!UICONTROL Mehr]** und wählen Sie **[!UICONTROL Als Fragment speichern]**.
 
-1. Wählen Sie die verschiedenen Elemente aus, die in das Fragment aufgenommen werden sollen.
+1. Select legt die verschiedenen Elemente fest, die in das Fragment aufgenommen werden sollen.
 
-   Wählen Sie mehrere Strukturen aus, indem Sie die Umschalt- oder die Strg-Taste gedrückt halten.
+   Halten Sie die Umschalt- oder die Strg-Taste gedrückt, um mehrere Strukturen in Select zu erstellen.
 
    Sie können nur nebeneinander liegende Strukturen auswählen.
 
-1. Klicken Sie bei ausgewähltem Inhalt oben **[!UICONTROL auf]** Erstellen“.
+1. Klicken Sie bei ausgewähltem Inhalt oben rechts auf **[!UICONTROL Erstellen]**.
 
 1. Geben Sie im Dialogfeld einen Namen und eine optionale Beschreibung für das Fragment ein und klicken Sie auf **[!UICONTROL Erstellen]**.
 
@@ -325,7 +325,7 @@ Der Inhalt des Fragments wird innerhalb der Struktur dynamisch aktualisiert, um 
 
 >[!TIP]
 >
->Wenn Sie möchten, dass das Fragment das gesamte horizontale Layout in der E-Mail einnimmt, fügen Sie eine [!UICONTROL 1:1-] hinzu und ziehen Sie das Fragment dann per Drag-and-Drop hinein.
+>Wenn Sie möchten, dass das Fragment das gesamte horizontale Layout in der E-Mail einnimmt, fügen Sie eine [!UICONTROL 1:1-Spaltenstruktur] hinzu und ziehen Sie das Fragment dann per Drag-and-Drop hinein.
 
 Nachdem die E-Mail-/E-Mail-Vorlage gespeichert wurde, wird sie auf der Seite mit den Fragmentdetails angezeigt, wenn die Registerkarte _[!UICONTROL Verwendet von]_ ausgewählt ist. Hinzugefügte Fragmente können innerhalb der E-Mail oder Vorlage nicht bearbeitet werden. Das veröffentlichte Quellfragment definiert den Inhalt.
 
@@ -333,15 +333,15 @@ Nachdem die E-Mail-/E-Mail-Vorlage gespeichert wurde, wird sie auf der Seite mit
 
 Wenn ein Fragment zu einer E-Mail oder E-Mail-Vorlage hinzugefügt wird, kann sein Inhalt nicht innerhalb der E-Mail oder Vorlage bearbeitet werden. Sie können jedoch die folgenden Aktionen anwenden:
 
-* **[!UICONTROL Löschen]** - Dadurch wird das Fragment aus dem aktuellen Inhalt der E-Mail oder E-Mail-Vorlage entfernt (die Fragmentquelle ist nicht betroffen).
-* **[!UICONTROL Aktualisieren]** - aktualisiert den Inhalt des Fragments in der aktuellen E-Mail oder E-Mail-Vorlage. Eine Aktualisierung ist nützlich, wenn Sie die letzten Änderungen am Fragment nach dem Hinzufügen zur E-Mail- oder E-Mail-Vorlage berücksichtigen möchten.
-* **[!UICONTROL Duplizieren]** - Dadurch wird das Fragment in derselben E-Mail oder E-Mail-Vorlage im Editor dupliziert. Das duplizierte Fragment wird direkt unter dem Original hinzugefügt.
+* **[!UICONTROL Löschen]**: Dadurch wird das Fragment aus dem aktuellen Inhalt der E-Mail oder E-Mail-Vorlage entfernt (die Fragmentquelle ist nicht betroffen).
+* **[!UICONTROL Aktualisieren]** - Dadurch wird der Inhalt des Fragments in der aktuellen E-Mail- oder E-Mail-Vorlage aktualisiert. Eine Aktualisierung ist nützlich, wenn Sie die letzten Änderungen am Fragment nach dem Hinzufügen zur E-Mail- oder E-Mail-Vorlage berücksichtigen möchten.
+* **[!UICONTROL Duplizieren]** - Dies dupliziert das Fragment in derselben E-Mail oder E-Mail-Vorlage im Editor. Das duplizierte Fragment wird direkt unter dem Original hinzugefügt.
 * **[!UICONTROL Fragment öffnen]** - Dadurch wird eine neue Browser-Registerkarte mit der Fragment-Editor-Seite und Details geöffnet.
-* **[!UICONTROL Vererbung unterbrechen]** - Hiermit wird die Vererbung des Fragments (und seiner Änderungen) von der Quelle unterbrochen. Verwenden Sie diese Aktion, um den Fragmentinhalt als unabhängigen und bearbeitbaren Inhalt in der E-Mail- oder E-Mail-Vorlage verfügbar zu machen. Diese Aktion entfernt auch die E-Mail- oder E-Mail-Vorlage aus der Referenz _Verwendet von_ für das ursprüngliche Fragment.
+* **[!UICONTROL Vererbung unterbrechen]** - Dadurch wird die Vererbung des Fragments (und seiner Änderungen) von der Quelle unterbrochen. Verwenden Sie diese Aktion, um den Fragmentinhalt als unabhängigen und bearbeitbaren Inhalt in der E-Mail- oder E-Mail-Vorlage verfügbar zu machen. Diese Aktion entfernt auch die E-Mail- oder E-Mail-Vorlage aus der Referenz _Verwendet von_ für das ursprüngliche Fragment.
 
 >[!NOTE]
 >
->Wenn _Mit HTML synchronisieren_ in der E-Mail deaktiviert ist, werden vorgenommene Änderungen (einschließlich Unterbrechung der Vererbung) nicht im Textinhalt widergespiegelt.
+>Wenn _Synchronisieren mit HTML_ in der E-Mail deaktiviert ist, werden vorgenommene Änderungen (einschließlich Unterbrechen der Vererbung) nicht im Textinhalt übernommen.
 
 Wenn Sie das Fragment auf der Editor-Seite auswählen, sind diese Aktionen in der Kontextsymbolleiste und im Bedienfeld Eigenschaften auf der rechten Seite verfügbar.
 

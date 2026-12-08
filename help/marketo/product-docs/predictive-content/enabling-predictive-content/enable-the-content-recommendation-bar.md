@@ -30,14 +30,14 @@ Die Inhaltsempfehlungs-Engine verwendet prädiktive Analysen und Algorithmen des
 >* **Prädiktive Inhalte vorbereiten**
 >
 >   * [Prädiktiven Inhalt für E-Mails bearbeiten](/help/marketo/product-docs/predictive-content/working-with-predictive-content/edit-predictive-content-for-emails.md) oder
->   * [Bearbeiten prädiktiver Inhalte für Rich Media](/help/marketo/product-docs/predictive-content/working-with-predictive-content/edit-predictive-content-for-rich-media.md) oder
->   * [Bearbeiten prädiktiver Inhalte für die Empfehlungsleiste](/help/marketo/product-docs/predictive-content/working-with-predictive-content/edit-predictive-content-for-the-recommendation-bar.md)
+>   * [Prädiktiven Inhalt für Rich-Media bearbeiten](/help/marketo/product-docs/predictive-content/working-with-predictive-content/edit-predictive-content-for-rich-media.md) oder
+>   * [Prädiktiven Inhalt für die Empfehlungsleiste bearbeiten](/help/marketo/product-docs/predictive-content/working-with-predictive-content/edit-predictive-content-for-the-recommendation-bar.md)
 >
->* [Genehmigen eines Titels für Prognoseinhalte](/help/marketo/product-docs/predictive-content/working-with-all-content/approve-a-title-for-predictive-content.md)
+>* [Titel für prädiktiven Inhalt genehmigen](/help/marketo/product-docs/predictive-content/working-with-all-content/approve-a-title-for-predictive-content.md)
 
 ## Aktivieren und Anpassen der Inhaltsempfehlungsleiste {#enable-and-customize-the-content-recommendation-bar}
 
-1. Navigieren Sie **[!UICONTROL Inhaltseinstellungen]**.
+1. Zu **[!UICONTROL Inhaltseinstellungen]** wechseln.
 
    ![](assets/settings-dropdown-hand.png)
 
@@ -45,7 +45,7 @@ Die Inhaltsempfehlungs-Engine verwendet prädiktive Analysen und Algorithmen des
 
    ![](assets/content-settings-bar-hand.png)
 
-1. Um die Empfehlungsleiste für eine URL zu aktivieren, klicken Sie einfach auf **[!UICONTROL Ein]** und dann **[!UICONTROL Speichern]**.
+1. Um die Empfehlungsleiste für eine URL zu aktivieren, klicken Sie einfach auf **[!UICONTROL Ein]** und dann auf **[!UICONTROL Speichern]**.
 
    ![](assets/bar-enable.png)
 
@@ -66,7 +66,7 @@ Die Inhaltsempfehlungs-Engine verwendet prädiktive Analysen und Algorithmen des
 
 ## Überlegungen zur Empfehlungsleiste {#recommendation-bar-considerations}
 
-* Sie benötigen mindestens ein Inhaltselement, damit die Empfehlungsleiste auf der Seite „Empfehlungen **[!UICONTROL auf „Ein]** gesetzt wird, damit die Empfehlungs-Engine funktioniert. Wenn kein Inhalt aktiviert ist und die Leiste auf **[!UICONTROL Ein]** eingestellt ist, wird der Pfeileffekt unten rechts auf der Web-Seite angezeigt, es werden jedoch keine empfohlenen Inhalte angezeigt.
+* Sie benötigen mindestens ein Inhaltselement, damit die Empfehlungsleiste auf der Seite „Recommendations“ auf **[!UICONTROL Ein]** gesetzt werden kann. Wenn kein Inhalt aktiviert ist und die Leiste auf **[!UICONTROL Ein]** gesetzt ist, wird der Pfeileffekt unten rechts auf der Web-Seite angezeigt, es werden jedoch keine empfohlenen Inhalte angezeigt.
 
 * Je mehr Inhalte in der Recommendations-Engine ausgeführt werden, desto besser für den Algorithmus, zu testen und zu lernen, welche Inhalte am besten funktionieren. Es wird empfohlen, mit der Ausführung und Aktivierung von 10 bis 20 Inhaltsfragmenten zu beginnen und weitere neue hinzuzufügen.
 * Der Inhalt, den Sie für eine Empfehlung aktivieren, sollte das RTP-JavaScript-Tag enthalten. Dies hilft dem Algorithmus, empfohlene Inhalte zu verfolgen und zu optimieren.

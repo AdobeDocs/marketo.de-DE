@@ -18,27 +18,27 @@ ht-degree: 2%
 ---
 # Erstellen von Inhaltsmustern {#create-content-patterns}
 
-Wenn Sie Inhaltsmuster festlegen, wird der Inhalt automatisch erkannt, wenn ein Web-Besucher auf die für das Inhaltsmuster relevante HTML-Web-Seite klickt. Sie wird verwendet, um HTML-Seiten (Blog-Beiträge, Pressemitteilungen, Nachrichtenartikel) als Inhaltselemente zur Seite „Alle Inhalte“ hinzuzufügen. Wenn die automatische Erkennung auf Inhaltsmustern basiert, werden HTML-Seiten, die mit dem definierten URL-Muster zusammenhängen, erkannt und verfolgt, wenn ein Web-Besucher eine Seite anzeigt oder auf einen Link klickt. Dieser Teil des Inhalts (URL, Seitenname und Metadaten, einschließlich Bild-URL und Beschreibung) wird der Seite „Alle Inhalte“ hinzugefügt, um prädiktive Inhalte vorzubereiten. Für die automatische Erkennung anderer Inhalte, z. B. PDFs und eingebettete Videos, müssen Sie [Inhaltssuche aktivieren](/help/marketo/product-docs/predictive-content/getting-started/enable-content-discovery.md).
+Wenn Sie Inhaltsmuster festlegen, wird der Inhalt automatisch erkannt, wenn ein Web-Besucher auf die für das Inhaltsmuster relevante HTML-Web-Seite klickt. Sie wird verwendet, um HTML-Seiten (Blog-Beiträge, Pressemitteilungen, Nachrichtenartikel) als Inhaltselemente zur Seite „Alle Inhalte“ hinzuzufügen. Wenn die automatische Erkennung auf Inhaltsmustern basiert, werden HTML-Seiten, die mit dem definierten URL-Muster zusammenhängen, erkannt und verfolgt, wenn ein Web-Besucher eine Seite anzeigt oder auf einen Link klickt. Dieser Teil des Inhalts (URL, Seitenname und Metadaten, einschließlich Bild-URL und Beschreibung) wird der Seite „Alle Inhalte“ hinzugefügt, um prädiktive Inhalte vorzubereiten. Für die automatische Erkennung anderer Inhalte, z. B. PDFs und eingebettete Videos, müssen Sie die [Inhaltssuche aktivieren](/help/marketo/product-docs/predictive-content/getting-started/enable-content-discovery.md).
 
-1. Navigieren Sie **[!UICONTROL Inhaltseinstellungen]**.
+1. Zu **[!UICONTROL Inhaltseinstellungen]** wechseln.
 
    ![](assets/settings-dropdown-hand-2.png)
 
-1. Klicken Sie auf **[!UICONTROL URL-Muster]**.
+1. Auf **[!UICONTROL URL-Muster]** klicken.
 
    ![](assets/click-url-patterns-hand.png)
 
-1. Klicken Sie auf das **+**, um eine Zeile zu öffnen, in der Sie Ihre Informationen eingeben können.
+1. Klicken Sie auf **+**, um eine Zeile zu öffnen, in der Sie Ihre Informationen eingeben können.
 
    ![](assets/content-settings-create-patterns-hand.png)
 
-1. Fügen Sie die URL-Erweiterung der Domain hinzu, in der sich die Webseite befindet. Wählen Sie die Kategorie aus (z[!UICONTROL &#x200B; B. &#x200B;], [!UICONTROL Artikel], [!UICONTROL Datenblatt], [!UICONTROL Pressemitteilung]).
+1. Fügen Sie die URL-Erweiterung der Domain hinzu, in der sich die Webseite befindet. Kategorie Select (z. B. [!UICONTROL Blog], [!UICONTROL Artikel], [!UICONTROL Datenblatt], [!UICONTROL Pressemitteilung]).
 
    ![](assets/content-settings-create-content-patterns-dm-hands.png)
 
    >[!NOTE]
    >
-   >Die Elemente in der Dropdown-Liste auf der rechten Seite spiegeln die Kategorien wider, die Sie beim Erstellen [&#x200B; Kategorien festgelegt &#x200B;](/help/marketo/product-docs/predictive-content/getting-started/set-up-categories.md).
+   >Die Elemente in der Dropdown-Liste rechts spiegeln die Kategorien wider, die Sie eingerichtet haben, als Sie [Kategorien erstellt haben](/help/marketo/product-docs/predictive-content/getting-started/set-up-categories.md).
 
 1. Klicken Sie auf **+**, um einen weiteren Pfad hinzuzufügen.
 

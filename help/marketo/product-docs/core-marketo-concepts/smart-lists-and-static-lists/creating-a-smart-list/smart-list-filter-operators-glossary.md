@@ -110,7 +110,7 @@ Wenn Sie einen Operator wählen, ändert sich die rechte Seite dynamisch.
   </tr>
 </tbody></table>
 
-**&#42;** Eingabe in natürlicher Sprache verwendet die folgenden Muster:
+**&#42;** Die Eingabe in natürlicher Sprache verwendet die folgenden Muster:
 
 * 1 Stunde
 * 82 Tage

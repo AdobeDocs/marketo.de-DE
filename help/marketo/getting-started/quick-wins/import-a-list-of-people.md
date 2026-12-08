@@ -132,7 +132,7 @@ In diesem Tutorial erfahren Sie, wie Sie Personen aus einer Tabellenkalkulations
 
    >[!TIP]
    >
-   >Spaltenüberschriften sollten immer genau mit dem Feld übereinstimmen (Groß- und Kleinschreibung berücksichtigen), damit bei der automatischen Zuordnung optimale Ergebnisse erzielt werden. Wenn Sie benutzerdefinierte Felder verwenden, die in der Dropdown-Liste nicht angezeigt werden, gehen Sie zurück und [erstellen](/help/marketo/product-docs/administration/field-management/create-a-custom-field-in-marketo.md){target="_blank"} damit sie zu Optionen werden.
+   >Spaltenüberschriften sollten immer genau mit dem Feld übereinstimmen (Groß- und Kleinschreibung berücksichtigen), damit bei der automatischen Zuordnung optimale Ergebnisse erzielt werden. Wenn Sie benutzerdefinierte Felder verwenden, die in der Dropdown-Liste nicht angezeigt werden, gehen Sie zurück und [erstellen Sie sie](/help/marketo/product-docs/administration/field-management/create-a-custom-field-in-marketo.md){target="_blank"}, damit sie zu Optionen werden können.
 
    >[!NOTE]
    >

@@ -27,15 +27,15 @@ Unter der Seite Kampagne festlegen befindet sich eine Ziel-URL, die die spezifis
 
 ## Hinzufügen einer Ziel-URL für Dialog- oder Widget-Web-Kampagnen {#adding-a-target-url-for-dialog-or-widget-web-campaigns}
 
-1. Gehen Sie zu **[!UICONTROL Web-Kampagnen]**.
+1. Zu **[!UICONTROL Web-Kampagnen]** wechseln.
 
    ![](assets/web-campaigns-hand-5.jpg)
 
-1. Wählen **[!UICONTROL Neue Web-Kampagne erstellen]**.
+1. Select **[!UICONTROL Neue Web-Kampagne erstellen]**.
 
    ![](assets/create-new-web-campaign-hand.jpg)
 
-1. Fügen Sie einen **[!UICONTROL Kampagnennamen“]**. Wählen Sie ein **[!UICONTROL Zielsegment]** aus. Fügen Sie **[!UICONTROL Target-URL]** hinzu.
+1. Fügen Sie einen **[!UICONTROL Kampagnennamen]** hinzu. Select: ein **[!UICONTROL Zielsegment]**. **[!UICONTROL Ziel-URL]** hinzufügen.
 
    ![](assets/set-web-campaign-hands.jpg)
 
@@ -60,27 +60,27 @@ Unter der Seite Kampagne festlegen befindet sich eine Ziel-URL, die die spezifis
 
 ## Hinzufügen mehrerer URLs zur Ziel-URL {#adding-multiple-urls-to-target-url}
 
-Durch Klicken auf das Pluszeichen (![—](assets/image2015-2-18-8-3a40-3a59.png)) wird das Dialogfeld [!UICONTROL Eingabe mehrerer Werte] geöffnet, um mehrere URLs hinzuzufügen. Fügen Sie pro Zeile eine URL hinzu.
+Durch Klicken auf das Pluszeichen (![—](assets/image2015-2-18-8-3a40-3a59.png)) wird das Dialogfeld [!UICONTROL Eintrag mit mehreren Werten] geöffnet, in dem mehrere URLs hinzugefügt werden können. Fügen Sie pro Zeile eine URL hinzu.
 
 ![](assets/image2015-2-23-18-3a15-3a57.png)
 
 >[!NOTE]
 >
->* Web-Kampagnen für Dialogfelder und Widgets können Optionen für beliebige Seiten und Platzhalter (&#42;) verwenden.
+>* Dialog- und Widget-Web-Kampagnen können Optionen für beliebige Seiten und Platzhalter (&#42;) verwenden.
 >* In erweiterten Anwendungsfällen können In-Zone-Web-Kampagnen Platzhalter am Ende des URL-Pfads verwenden. Beispiel: [www.marketo.com/software/personalization/*](https://www.marketo.com/software/web-personalization/)
 >* URL unterscheidet zwischen Groß- und Kleinschreibung
 
 ## Hinzufügen einer Ziel-URL für In-Zone-Web-Kampagnen {#adding-a-target-url-for-in-zone-web-campaigns}
 
-1. Gehen Sie zu **[!UICONTROL Web-Kampagnen]**.
+1. Zu **[!UICONTROL Web-Kampagnen]** wechseln.
 
    ![](assets/web-campaigns-hand-5.jpg)
 
-1. Wählen **[!UICONTROL Neue Web-Kampagne erstellen]**.
+1. Select **[!UICONTROL Neue Web-Kampagne erstellen]**.
 
    ![](assets/create-new-web-campaign-hand.jpg)
 
-1. Fügen Sie einen **[!UICONTROL Kampagnennamen“]**. Wählen Sie ein **[!UICONTROL Zielsegment]** aus. Fügen Sie **[!UICONTROL Target-URL]** hinzu.
+1. Fügen Sie einen **[!UICONTROL Kampagnennamen]** hinzu. Select: ein **[!UICONTROL Zielsegment]**. **[!UICONTROL Ziel-URL]** hinzufügen.
 
    >[!NOTE]
    >
@@ -91,5 +91,5 @@ Durch Klicken auf das Pluszeichen (![—](assets/image2015-2-18-8-3a40-3a59.png)
 >[!MORELIKETHIS]
 >
 >* [Erstellen einer Dialogfeldkampagne](/help/marketo/product-docs/web-personalization/working-with-web-campaigns/create-a-new-dialog-web-campaign.md)
->* [Erstellen einer RTP-Zone in Campaign](/help/marketo/product-docs/web-personalization/working-with-web-campaigns/create-a-new-in-zone-web-campaign.md)
+>* [RTP-Zone in Campaign erstellen](/help/marketo/product-docs/web-personalization/working-with-web-campaigns/create-a-new-in-zone-web-campaign.md)
 >* [Erstellen einer RTP-Widget-Kampagne](/help/marketo/product-docs/web-personalization/working-with-web-campaigns/create-a-new-widget-web-campaign.md)
