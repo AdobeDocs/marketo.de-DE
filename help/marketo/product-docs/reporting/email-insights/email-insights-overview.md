@@ -18,14 +18,12 @@ topic_v2:
     internal-label: Insights
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 234
+source-wordcount: '234'
 ht-degree: 3%
-
 ---
-
 # E-Mail Insights – Überblick {#email-insights-overview}
 
-**[!UICONTROL Email Insights]** bietet E-Mail-Marketern leistungsstarke Einblicke aus historischen Daten. Es besteht aus zwei separaten, aber verknüpften Abschnitten: [!UICONTROL Analytics] und [!UICONTROL Sends].
+**[!UICONTROL E-Mail-Einblicke]** bietet leistungsstarke Einblicke aus historischen Daten für E-Mail-Marketing-Experten. Sie besteht aus zwei separaten, aber verknüpften Abschnitten: [!UICONTROL Analytics] und [!UICONTROL Sendungen].
 
 Um auf **[!UICONTROL E-Mail-Einblicke]** zuzugreifen, klicken Sie einfach auf die entsprechende Kachel in My Marketo (oder auf dem Analytics-Startbildschirm).
 
@@ -43,7 +41,7 @@ Verwenden Sie [[!UICONTROL Analytics]](/help/marketo/product-docs/reporting/emai
 
 **Filter**
 
-Erweiterte [Filter) zur &#x200B;](/help/marketo/product-docs/reporting/email-insights/filtering-in-email-insights.md) der Ergebnisse nach Zielgruppe, Inhalt oder Plattform verwendet. Die gleichen Filter gelten sowohl für [!UICONTROL Analytics] als auch für [!UICONTROL Sendungen].
+Erweiterte [Filter](/help/marketo/product-docs/reporting/email-insights/filtering-in-email-insights.md) werden verwendet, um die Ergebnisse nach Zielgruppe, Inhalt oder Plattform aufzuschlüsseln. Dieselben Filter gelten für [!UICONTROL Analytics] und [!UICONTROL Sendungen].
 
 ![](assets/filter.png)
 
@@ -53,9 +51,9 @@ Erweiterte [Filter) zur &#x200B;](/help/marketo/product-docs/reporting/email-ins
 
 ![](assets/three.png)
 
-## [!UICONTROL sendet] {#sends}
+## [!UICONTROL Sendungen] {#sends}
 
-Untersuchen Sie auf [[!UICONTROL &#x200B; Seite &#x200B;]](/help/marketo/product-docs/reporting/email-insights/email-insights-sends-overview.md)Sendungen“ die Eigenschaften der letzten E-Mail-Kommunikation.
+Untersuchen Sie auf der Seite [[!UICONTROL Sendungen]](/help/marketo/product-docs/reporting/email-insights/email-insights-sends-overview.md) die Eigenschaften der letzten E-Mail-Kommunikation.
 
 ![](assets/two.png)
 
@@ -67,7 +65,7 @@ Klicken Sie auf die Metrikleisten, um die Farben in Zahlen zu übersetzen.
 
 >[!NOTE]
 >
->Es kann bis zu 8 Stunden dauern, bis die Daten in „E-**[!UICONTROL -Insights“]** werden.
+>Es kann bis zu 8 Stunden dauern, bis die Daten in **[!UICONTROL E-Mail-Einblicken]** dargestellt werden.
 
 ## Benutzerdefinierte Dimensionen {#custom-dimensions}
 
@@ -75,5 +73,5 @@ Alle standardmäßigen Marketo-Dimensionen sind enthalten, Sie haben jedoch die 
 
 >[!MORELIKETHIS]
 >
->* [Email Insights Analytics-Übersicht](/help/marketo/product-docs/reporting/email-insights/email-insights-analytics-overview.md)
->* [Email Insights - Sendeübersicht](/help/marketo/product-docs/reporting/email-insights/email-insights-sends-overview.md)
+>* [Übersicht über Email Insights Analytics](/help/marketo/product-docs/reporting/email-insights/email-insights-analytics-overview.md)
+>* [Übersicht über E-Mail-Insights-Sendungen](/help/marketo/product-docs/reporting/email-insights/email-insights-sends-overview.md)
