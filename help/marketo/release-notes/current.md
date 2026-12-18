@@ -26,7 +26,7 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
 source-wordcount: '604'
 ht-degree: 9%
@@ -49,7 +49,7 @@ Die folgenden Funktionen fallen unter den standardmäßigen Veröffentlichungszy
    <th style="width:25%">Dokumentation</th>
   </tr>
   <tr>
-   <td><strong>E-Mail-Tracking auf Personenebene</strong>: Mit Überschreibungen der E-Mail-Tracking-Funktion auf Personenebene können Sie das E-Mail-Öffnungs- und Klick-Tracking für eine einzelne Person steuern und so Einverständnis- und Datenschutzanforderungen unterstützen.</td>
+   <td><strong>E-Mail-Tracking auf Personenebene</strong>: Mit Überschreibungen der E-Mail-Tracking-Funktion auf Personenebene können Sie das E-Mail-, Öffnungs- und Klick-Tracking für eine einzelne Person steuern und so Einverständnis- und Datenschutzanforderungen unterstützen.</td>
    <td>Freigegeben</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">E-Mail-Tracking auf Personenebene</a></td>
   </tr>

@@ -16,14 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
-source-wordcount: '191'
-ht-degree: 10%
+source-wordcount: '242'
+ht-degree: 8%
 ---
 # Erstellen eines Segments mithilfe einer statischen Liste {#create-a-segment-using-a-static-list}
 
-Segmentieren Sie bekannte Web-Besucher, wenn sie Ihre Website besuchen, je nachdem, ob sie sich in einer Ihrer Marketo-[&#x200B; befinden oder nicht (statische Listen](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists.md).
+Segmentieren Sie bekannte Web-Besucher, wenn sie Ihre Website besuchen, je nachdem, ob sie sich in einer Ihrer [statischen Marketo-Listen](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists.md) befinden oder nicht.
+
+>[!IMPORTANT]
+>
+>Die Synchronisierung der Mitgliedschaften statischer Listen ist eine freigegebene Ressource. Obwohl die Synchronisierung so geplant ist, dass sie alle 10 Minuten ausgeführt wird, kann es bis zu 12 Stunden dauern, bis Mitgliedschaftsänderungen in RTP angezeigt werden. Daher werden Personen in Marketo möglicherweise nicht sofort in RTP angezeigt, wenn sie zu einer statischen Liste hinzugefügt oder daraus entfernt werden.
 
 1. Navigieren Sie zu **[!UICONTROL Segmente]**.
 
@@ -37,7 +41,7 @@ Segmentieren Sie bekannte Web-Besucher, wenn sie Ihre Website besuchen, je nachd
 
    ![](assets/three.png)
 
-1. Ziehen Sie in Bekannte Leads **[!UICONTROL Statische Listen]** auf die Arbeitsfläche.
+1. Ziehen Sie bei bekannten Leads **[!UICONTROL Statische Listen]** auf die Arbeitsfläche.
 
    ![](assets/four-2.png)
 
@@ -45,18 +49,18 @@ Segmentieren Sie bekannte Web-Besucher, wenn sie Ihre Website besuchen, je nachd
 
    ![](assets/five-2.png)
 
-1. Wenn Sie mehrere Listen hinzufügen möchten, müssen Sie für jede Zeile eine neue Zeile erstellen, indem Sie auf das **+** klicken. Wenn Sie nur eine Liste wünschen, fahren Sie mit [Schritt 8](#eight) fort.
+1. Wenn Sie mehrere Listen hinzufügen möchten, müssen Sie für jede Zeile eine neue Zeile erstellen, indem Sie auf **+** klicken. Wenn Sie nur eine Liste benötigen, fahren Sie mit [Schritt 8](#eight) fort.
 
    ![](assets/six-1.png)
 
-1. Wiederholen Sie bei mehreren Listen (oder mehreren Listen mit „ist nicht„) die Schritte, die Sie in [Schritt 5) &#x200B;](#five) haben.
+1. Wiederholen Sie für mehrere Listen (oder mehrere Listen mit „ist nicht„) die Schritte, die Sie in [Schritt 5](#five) gelernt haben.
 
    ![](assets/seven-2.png)
 
    >[!NOTE]
    >
-   >Die Dropdown-Liste und/oder ist genau das. Klicken Sie darauf, um **[!UICONTROL und]**, **[!UICONTROL oder]** oder **[!UICONTROL und/oder]** auszuwählen.
+   >Die Dropdown-Liste und/oder ist genau das. Klicken Sie darauf, um **[!UICONTROL und]**, **[!UICONTROL oder]**, oder **[!UICONTROL und/oder]** auszuwählen.
 
-1. Klicken Sie auf **[!UICONTROL Speichern]**, um das Segment zu speichern, oder **[!UICONTROL Speichern und Kampagne definieren]**, um es zu speichern und zur Seite [!UICONTROL Kampagnen] zu wechseln.
+1. Klicken Sie auf **[!UICONTROL Speichern]**, um das Segment zu speichern, oder auf **[!UICONTROL Speichern und definieren]**, um es zu speichern und zur Seite [!UICONTROL Kampagnen] zu wechseln.
 
    ![](assets/eight-1.png)
